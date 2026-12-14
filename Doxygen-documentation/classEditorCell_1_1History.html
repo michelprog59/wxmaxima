@@ -102,9 +102,9 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a4a0ccc7b387a50508260b8b17a76af2c"><td class="memItemLeft" align="right" valign="top"><a id="a4a0ccc7b387a50508260b8b17a76af2c" name="a4a0ccc7b387a50508260b8b17a76af2c"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>AddState</b> (<a class="el" href="classEditorCell_1_1History_1_1HistoryEntry.html">HistoryEntry</a> entry, Action action=any)</td></tr>
-<tr class="separator:a4a0ccc7b387a50508260b8b17a76af2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf57bea7a5f96a03869431a899b952f8"><td class="memItemLeft" align="right" valign="top"><a id="acf57bea7a5f96a03869431a899b952f8" name="acf57bea7a5f96a03869431a899b952f8"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>AddState</b> (const <a class="el" href="classEditorCell_1_1History_1_1HistoryEntry.html">HistoryEntry</a> &amp;entry, Action action=any)</td></tr>
+<tr class="separator:acf57bea7a5f96a03869431a899b952f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a75822c7dafafef0915341f01b6514bc0"><td class="memItemLeft" align="right" valign="top"><a id="a75822c7dafafef0915341f01b6514bc0" name="a75822c7dafafef0915341f01b6514bc0"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>AddState</b> (const wxString &amp;text, long long selStart, long long selEnd, Action action=any, <a class="el" href="TextFormat_8h.html#a13862239022d9d562b6551674458be17">TextFormat::Formats</a> formats={})</td></tr>
 <tr class="separator:a75822c7dafafef0915341f01b6514bc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -117,6 +117,10 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>Redo</b> ()</td></tr>
 <tr class="memitem:a933d5e575acbec33ba9e433d53e94e7d"><td class="memItemLeft" align="right" valign="top"><a id="a933d5e575acbec33ba9e433d53e94e7d" name="a933d5e575acbec33ba9e433d53e94e7d"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanUndo</b> () const</td></tr>
 <tr class="separator:a933d5e575acbec33ba9e433d53e94e7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37ecdca8707b4f0bbb69d5ef537e33de"><td class="memItemLeft" align="right" valign="top"><a id="a37ecdca8707b4f0bbb69d5ef537e33de" name="a37ecdca8707b4f0bbb69d5ef537e33de"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanUndoTo</b> (const <a class="el" href="classEditorCell_1_1History_1_1HistoryEntry.html">HistoryEntry</a> &amp;current) const</td></tr>
+<tr class="memdesc:a37ecdca8707b4f0bbb69d5ef537e33de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is there an entry before the current position that differs from current? <br /></td></tr>
+<tr class="separator:a37ecdca8707b4f0bbb69d5ef537e33de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a38f9b292a5ddcbe7ac3aef97b490294d"><td class="memItemLeft" align="right" valign="top"><a id="a38f9b292a5ddcbe7ac3aef97b490294d" name="a38f9b292a5ddcbe7ac3aef97b490294d"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanRedo</b> () const</td></tr>
 <tr class="separator:a38f9b292a5ddcbe7ac3aef97b490294d"><td class="memSeparator" colspan="2">&#160;</td></tr>

@@ -72,6 +72,7 @@ $(function() {
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a>  </div>
   <div class="headertitle"><div class="title">TextEditorCell Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
@@ -208,7 +209,7 @@ const auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetWordLi
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetCurrentPoint</b> (int x, int y) const</td></tr>
 <tr class="memdesc:a7fe7fb3d919065acb6827a1f971703b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the position for the cell and convenience overload. <br /></td></tr>
 <tr class="separator:a7fe7fb3d919065acb6827a1f971703b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae1ea47fbaf84aa982f91f717101d743f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#ae1ea47fbaf84aa982f91f717101d743f">Draw</a> (wxDC *dc, wxDC *antialiassingDC) override</td></tr>
+<tr class="memitem:ae1ea47fbaf84aa982f91f717101d743f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#ae1ea47fbaf84aa982f91f717101d743f">Draw</a> (wxDC *dc, wxDC *antialiassingDC) override</td></tr>
 <tr class="memdesc:ae1ea47fbaf84aa982f91f717101d743f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pass 3 (Paint): Renders the cell using pre-calculated coordinates.  <br /></td></tr>
 <tr class="separator:ae1ea47fbaf84aa982f91f717101d743f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aed3052a00d00db12a91fa0613c72adfd"><td class="memItemLeft" align="right" valign="top"><a id="aed3052a00d00db12a91fa0613c72adfd" name="aed3052a00d00db12a91fa0613c72adfd"></a>
@@ -233,6 +234,9 @@ wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ToString</b> (boo
 <tr class="memitem:a6d632aeeaaa9a69dd7f82fdb693ed1a9"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a6d632aeeaaa9a69dd7f82fdb693ed1a9">ToTeX</a> () const override</td></tr>
 <tr class="memdesc:a6d632aeeaaa9a69dd7f82fdb693ed1a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert the current cell to LaTeX code.  <br /></td></tr>
 <tr class="separator:a6d632aeeaaa9a69dd7f82fdb693ed1a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6124bc280c47fb96cc002f7750869e9"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#aa6124bc280c47fb96cc002f7750869e9">ToTypst</a> () const override</td></tr>
+<tr class="memdesc:aa6124bc280c47fb96cc002f7750869e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this cell to Typst maths (GH #2687)  <br /></td></tr>
+<tr class="separator:aa6124bc280c47fb96cc002f7750869e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a24abc47fc2fb20832d7c30f850936357"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a24abc47fc2fb20832d7c30f850936357">ToXML</a> () const override</td></tr>
 <tr class="memdesc:a24abc47fc2fb20832d7c30f850936357"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert the current cell to XML code for inclusion in a .wxmx file.  <br /></td></tr>
 <tr class="separator:a24abc47fc2fb20832d7c30f850936357"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -270,6 +274,28 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetForeground</b> (wx
 const std::vector&lt; std::pair&lt; std::size_t, std::size_t &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetDiffHighlights</b> () const</td></tr>
 <tr class="memdesc:a79b7b9b2e0391a2574f2d4e1aa15cf83"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ranges set by <a class="el" href="classEditorCell.html#a2618523b3432e1d877422cc02e621210" title="Sets the character ranges of this cell&#39;s text the diff viewer wants painted with the TS_DIFF_CHANGED ...">SetDiffHighlights()</a> (empty outside the diff viewer). <br /></td></tr>
 <tr class="separator:a79b7b9b2e0391a2574f2d4e1aa15cf83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebb1993fc7d218dace040d0bfc81b49e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#aebb1993fc7d218dace040d0bfc81b49e">AddErrorStatement</a> (std::size_t start, std::size_t end)</td></tr>
+<tr class="memdesc:aebb1993fc7d218dace040d0bfc81b49e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks a statement <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> reported an error for (GH #289)  <br /></td></tr>
+<tr class="separator:aebb1993fc7d218dace040d0bfc81b49e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab719c4097bae6622f52f93b5e28b7501"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#ab719c4097bae6622f52f93b5e28b7501">AddErrorSpot</a> (std::size_t start, std::size_t end)</td></tr>
+<tr class="memdesc:ab719c4097bae6622f52f93b5e28b7501"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the place in a failing statement <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s syntax error points at.  <br /></td></tr>
+<tr class="separator:ab719c4097bae6622f52f93b5e28b7501"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b48fcaad813abf3efdd1edb01cb1d3d"><td class="memItemLeft" align="right" valign="top"><a id="a7b48fcaad813abf3efdd1edb01cb1d3d" name="a7b48fcaad813abf3efdd1edb01cb1d3d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearErrorMarks</b> ()</td></tr>
+<tr class="memdesc:a7b48fcaad813abf3efdd1edb01cb1d3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drops all marks <a class="el" href="classEditorCell.html#aebb1993fc7d218dace040d0bfc81b49e" title="Marks a statement Maxima reported an error for (GH #289)">AddErrorStatement()</a> and <a class="el" href="classEditorCell.html#ab719c4097bae6622f52f93b5e28b7501" title="Marks the place in a failing statement Maxima&#39;s syntax error points at.">AddErrorSpot()</a> have set. <br /></td></tr>
+<tr class="separator:a7b48fcaad813abf3efdd1edb01cb1d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9fe1059832fad5a572305ee39c46067"><td class="memItemLeft" align="right" valign="top"><a id="ad9fe1059832fad5a572305ee39c46067" name="ad9fe1059832fad5a572305ee39c46067"></a>
+const std::vector&lt; std::pair&lt; std::size_t, std::size_t &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetErrorStatements</b> () const</td></tr>
+<tr class="memdesc:ad9fe1059832fad5a572305ee39c46067"><td class="mdescLeft">&#160;</td><td class="mdescRight">The statements <a class="el" href="classEditorCell.html#aebb1993fc7d218dace040d0bfc81b49e" title="Marks a statement Maxima reported an error for (GH #289)">AddErrorStatement()</a> has marked (for tests and inspection). <br /></td></tr>
+<tr class="separator:ad9fe1059832fad5a572305ee39c46067"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a542b41905ca70c9049103f1856ad6b85"><td class="memItemLeft" align="right" valign="top"><a id="a542b41905ca70c9049103f1856ad6b85" name="a542b41905ca70c9049103f1856ad6b85"></a>
+const std::vector&lt; std::pair&lt; std::size_t, std::size_t &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetErrorSpots</b> () const</td></tr>
+<tr class="memdesc:a542b41905ca70c9049103f1856ad6b85"><td class="mdescLeft">&#160;</td><td class="mdescRight">The spots <a class="el" href="classEditorCell.html#ab719c4097bae6622f52f93b5e28b7501" title="Marks the place in a failing statement Maxima&#39;s syntax error points at.">AddErrorSpot()</a> has marked (for tests and inspection). <br /></td></tr>
+<tr class="separator:a542b41905ca70c9049103f1856ad6b85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa958dca5a86e91218c4e8f991a21fcc3"><td class="memItemLeft" align="right" valign="top"><a id="aa958dca5a86e91218c4e8f991a21fcc3" name="aa958dca5a86e91218c4e8f991a21fcc3"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ErrorMarksValid</b> () const</td></tr>
+<tr class="memdesc:aa958dca5a86e91218c4e8f991a21fcc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if there are error marks that still match the text. <br /></td></tr>
+<tr class="separator:aa958dca5a86e91218c4e8f991a21fcc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a882a1f44fe7b82bb0db6dc312d23bd15"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a882a1f44fe7b82bb0db6dc312d23bd15">StyleText</a> () const</td></tr>
 <tr class="memdesc:a882a1f44fe7b82bb0db6dc312d23bd15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts m_text to a list of styled text snippets that will later be displayed by draw().  <br /></td></tr>
 <tr class="separator:a882a1f44fe7b82bb0db6dc312d23bd15"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -395,6 +421,13 @@ wxCoord&#160;</td><td class="memItemRight" valign="bottom"><b>GetLineWidth</b> (
 <tr class="memitem:aa4c30056412188aac10dd2dc97df4020"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#aa4c30056412188aac10dd2dc97df4020">GetLineWidth</a> () const</td></tr>
 <tr class="memdesc:aa4c30056412188aac10dd2dc97df4020"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many pixels is the current line of this list of cells wide?  <br /></td></tr>
 <tr class="separator:aa4c30056412188aac10dd2dc97df4020"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38e65dd7166909fbaf45a770c9e84c9f"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a38e65dd7166909fbaf45a770c9e84c9f">DigitGroupGapWidth</a> () const</td></tr>
+<tr class="memdesc:a38e65dd7166909fbaf45a770c9e84c9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The width of one digit-group gap in a number (GH #192)  <br /></td></tr>
+<tr class="separator:a38e65dd7166909fbaf45a770c9e84c9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a622a7bf6e7d27c8c5f1b9bda8b0da12f"><td class="memItemLeft" align="right" valign="top"><a id="a622a7bf6e7d27c8c5f1b9bda8b0da12f" name="a622a7bf6e7d27c8c5f1b9bda8b0da12f"></a>
+wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>GetTextSize</b> (const wxString &amp;text) const</td></tr>
+<tr class="memdesc:a622a7bf6e7d27c8c5f1b9bda8b0da12f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the size of a text snippet. <br /></td></tr>
+<tr class="separator:a622a7bf6e7d27c8c5f1b9bda8b0da12f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1449c2bc0308ca9fbe0378dbc62881b3"><td class="memItemLeft" align="right" valign="top"><a id="a1449c2bc0308ca9fbe0378dbc62881b3" name="a1449c2bc0308ca9fbe0378dbc62881b3"></a>
 wxCoord&#160;</td><td class="memItemRight" valign="bottom"><b>NextTabStop</b> (wxCoord startX) const</td></tr>
 <tr class="memdesc:a1449c2bc0308ca9fbe0378dbc62881b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pixel x of the next 4-column tab stop at or after startX, where one column is the width of a space glyph in the current font. startX is relative to the current line's own start (post-indentation), matching how GetLineWidth()/Recalculate() already track their x accumulators. <br /></td></tr>
@@ -466,9 +499,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>CaretToEnd</b> ()</td
 void&#160;</td><td class="memItemRight" valign="bottom"><b>CaretToPosition</b> (size_t pos)</td></tr>
 <tr class="memdesc:ad42c365579d28493d633fdae6f4f72c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the cursor to a certain position in the cell. <br /></td></tr>
 <tr class="separator:ad42c365579d28493d633fdae6f4f72c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac2e74af8c7c80f0f3490a133e2bb84ce"><td class="memItemLeft" align="right" valign="top"><a id="ac2e74af8c7c80f0f3490a133e2bb84ce" name="ac2e74af8c7c80f0f3490a133e2bb84ce"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanUndo</b> () const</td></tr>
-<tr class="memdesc:ac2e74af8c7c80f0f3490a133e2bb84ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">True, if there is undo information for this cell. <br /></td></tr>
+<tr class="memitem:ac2e74af8c7c80f0f3490a133e2bb84ce"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#ac2e74af8c7c80f0f3490a133e2bb84ce">CanUndo</a> () const</td></tr>
+<tr class="memdesc:ac2e74af8c7c80f0f3490a133e2bb84ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">True, if an undo would change this cell's contents.  <br /></td></tr>
 <tr class="separator:ac2e74af8c7c80f0f3490a133e2bb84ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf1d96e92d05bf269423e42aa6d5b13c"><td class="memItemLeft" align="right" valign="top"><a id="aaf1d96e92d05bf269423e42aa6d5b13c" name="aaf1d96e92d05bf269423e42aa6d5b13c"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>Undo</b> ()</td></tr>
@@ -514,9 +546,9 @@ size_t&#160;</td><td class="memItemRight" valign="bottom"><b>ReplaceAll_RegEx</b
 <tr class="memitem:aca3068e7b6ecd6db4cbfb168cf070b09"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#aca3068e7b6ecd6db4cbfb168cf070b09">FindNext</a> (wxString str, const bool &amp;down, const bool &amp;ignoreCase)</td></tr>
 <tr class="memdesc:aca3068e7b6ecd6db4cbfb168cf070b09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the next occurrences of a string.  <br /></td></tr>
 <tr class="separator:aca3068e7b6ecd6db4cbfb168cf070b09"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a67ffa7d22229e404aaf3f5d8d0fb7483"><td class="memItemLeft" align="right" valign="top"><a id="a67ffa7d22229e404aaf3f5d8d0fb7483" name="a67ffa7d22229e404aaf3f5d8d0fb7483"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>FindNext_RegEx</b> (wxString str, const bool &amp;down)</td></tr>
-<tr class="separator:a67ffa7d22229e404aaf3f5d8d0fb7483"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99d66b3ecd0547ccaf529e0a42bbb3ff"><td class="memItemLeft" align="right" valign="top"><a id="a99d66b3ecd0547ccaf529e0a42bbb3ff" name="a99d66b3ecd0547ccaf529e0a42bbb3ff"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>FindNext_RegEx</b> (const wxString &amp;str, const bool &amp;down)</td></tr>
+<tr class="separator:a99d66b3ecd0547ccaf529e0a42bbb3ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8025128ab716bb0a07a0fddd766f833c"><td class="memItemLeft" align="right" valign="top"><a id="a8025128ab716bb0a07a0fddd766f833c" name="a8025128ab716bb0a07a0fddd766f833c"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSelectionChanged</b> () const</td></tr>
 <tr class="separator:a8025128ab716bb0a07a0fddd766f833c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -657,6 +689,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>BreakLineHere</b> () 
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasHardLineBreak</b> () const</td></tr>
 <tr class="memdesc:a5a5d819c65594c03a045838db113a1eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does this cell begin with a manual linebreak? <br /></td></tr>
 <tr class="separator:a5a5d819c65594c03a045838db113a1eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0d3df506e5cf07153fdf94fbedb1d4a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#aa0d3df506e5cf07153fdf94fbedb1d4a">IsTextContinuation</a> () const</td></tr>
+<tr class="memdesc:aa0d3df506e5cf07153fdf94fbedb1d4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does this cell continue the line of text the cell before it holds?  <br /></td></tr>
+<tr class="separator:aa0d3df506e5cf07153fdf94fbedb1d4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5fc9b5019de78ee13826f00876c2d726"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a5fc9b5019de78ee13826f00876c2d726">IsAtLineBreak</a> () const</td></tr>
 <tr class="memdesc:a5fc9b5019de78ee13826f00876c2d726"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this cell directly before or after a line break <a class="el" href="classCell.html#a81b738e213a8390ed10aefe8d286ce9d" title="Break lines in this list of cells.">BreakLines_List()</a> added?  <br /></td></tr>
 <tr class="separator:a5fc9b5019de78ee13826f00876c2d726"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -675,6 +710,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasHardLineBreak</b> 
 <tr class="memitem:ad3bba95038366ea5bccefa8f76e1571e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ad3bba95038366ea5bccefa8f76e1571e">BreakUp</a> () const</td></tr>
 <tr class="memdesc:ad3bba95038366ea5bccefa8f76e1571e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try to split this command into lines to make it fit on the screen.  <br /></td></tr>
 <tr class="separator:ad3bba95038366ea5bccefa8f76e1571e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53d97c075adcb3d66492bbaa1b8b8d48"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a53d97c075adcb3d66492bbaa1b8b8d48">PageBreakCandidates</a> () const</td></tr>
+<tr class="memdesc:a53d97c075adcb3d66492bbaa1b8b8d48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a printed page may cut through this cell, if anywhere.  <br /></td></tr>
+<tr class="separator:a53d97c075adcb3d66492bbaa1b8b8d48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9a548e6a31266214d7ea370fb913d6e3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a9a548e6a31266214d7ea370fb913d6e3">ContainsRect</a> (const wxRect &amp;sm, bool all=true) const</td></tr>
 <tr class="memdesc:a9a548e6a31266214d7ea370fb913d6e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is a part of this cell inside a certain rectangle?  <br /></td></tr>
 <tr class="separator:a9a548e6a31266214d7ea370fb913d6e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -732,6 +770,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetUUID</b> (const wx
 void&#160;</td><td class="memItemRight" valign="bottom"><b>GenerateUUID</b> ()</td></tr>
 <tr class="memdesc:aba4bda7be8968ebd8329c39ad54679a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates a new UUID for this cell. <br /></td></tr>
 <tr class="separator:aba4bda7be8968ebd8329c39ad54679a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29b921c2bfe452dbe586b286af1ab46e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a29b921c2bfe452dbe586b286af1ab46e">HasRareCellData</a> () const</td></tr>
+<tr class="memdesc:a29b921c2bfe452dbe586b286af1ab46e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this cell carries a UUID or unknown XML attributes.  <br /></td></tr>
+<tr class="separator:a29b921c2bfe452dbe586b286af1ab46e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abf50cf5df8baba2c5441eb36321b5f96"><td class="memItemLeft" align="right" valign="top"><a id="abf50cf5df8baba2c5441eb36321b5f96" name="abf50cf5df8baba2c5441eb36321b5f96"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetExtraXMLAttributes</b> () const</td></tr>
 <tr class="memdesc:abf50cf5df8baba2c5441eb36321b5f96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string containing all extra XML attributes. <br /></td></tr>
@@ -759,7 +800,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasStaleSize</b> () c
 <tr class="separator:a70b593c2c5f2a998f00810e09e4a614c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4656062552dad1dda4b9d5620760d35f"><td class="memItemLeft" align="right" valign="top"><a id="a4656062552dad1dda4b9d5620760d35f" name="a4656062552dad1dda4b9d5620760d35f"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasValidPosition</b> () const</td></tr>
-<tr class="memdesc:a4656062552dad1dda4b9d5620760d35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the position valid? <br /></td></tr>
+<tr class="memdesc:a4656062552dad1dda4b9d5620760d35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Has this cell been given a position yet? <a class="el" href="classA.html">A</a> negative one counts, too. <br /></td></tr>
 <tr class="separator:a4656062552dad1dda4b9d5620760d35f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae178639e3a07cafe420855d48f4b9a27"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ae178639e3a07cafe420855d48f4b9a27">GetDrop</a> () const</td></tr>
 <tr class="memdesc:ae178639e3a07cafe420855d48f4b9a27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the distance between the center and the bottom of this cell.  <br /></td></tr>
@@ -777,9 +818,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasValidPosition</b> 
 <tr class="memitem:a351fb091b88d97bf44c95505b0198bfd"><td class="memItemLeft" align="right" valign="top">virtual wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a351fb091b88d97bf44c95505b0198bfd">GetHeightList</a> () const</td></tr>
 <tr class="memdesc:a351fb091b88d97bf44c95505b0198bfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the total height of this line.  <br /></td></tr>
 <tr class="separator:a351fb091b88d97bf44c95505b0198bfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9c188747e83c42019f7d8c6e87e9829f"><td class="memItemLeft" align="right" valign="top"><a id="a9c188747e83c42019f7d8c6e87e9829f" name="a9c188747e83c42019f7d8c6e87e9829f"></a>
-wxCoord&#160;</td><td class="memItemRight" valign="bottom"><b>SumOfWidths</b> () const</td></tr>
-<tr class="memdesc:a9c188747e83c42019f7d8c6e87e9829f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many pixels is this list of cells wide, if we don't break it into lines? <br /></td></tr>
+<tr class="memitem:a9c188747e83c42019f7d8c6e87e9829f"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a9c188747e83c42019f7d8c6e87e9829f">SumOfWidths</a> () const</td></tr>
+<tr class="memdesc:a9c188747e83c42019f7d8c6e87e9829f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many pixels is this list of cells wide, if we don't break it into lines?  <br /></td></tr>
 <tr class="separator:a9c188747e83c42019f7d8c6e87e9829f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac8d6edb789bd629e144ea0a06daac13a"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ac8d6edb789bd629e144ea0a06daac13a">GetCurrentX</a> () const</td></tr>
 <tr class="memdesc:ac8d6edb789bd629e144ea0a06daac13a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the x position of the top left of this cell.  <br /></td></tr>
@@ -849,6 +889,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPen</b> (wxDC *dc,
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetBrush</b> (wxDC *dc) const</td></tr>
 <tr class="memdesc:af4b5a4c257d98355e4ccfb8436f1018d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the fill brush to the cell's default foreground color. <br /></td></tr>
 <tr class="separator:af4b5a4c257d98355e4ccfb8436f1018d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66deee00d9bdf04fd8615da437f88945"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a66deee00d9bdf04fd8615da437f88945">DrawAngleBracketsAround</a> (wxDC *dc, wxDC *antialiassingDC, <a class="el" href="classCell.html">Cell</a> *openCell, <a class="el" href="classCell.html">Cell</a> *closeCell, const <a class="el" href="classCell.html">Cell</a> *contents) const</td></tr>
+<tr class="memdesc:a66deee00d9bdf04fd8615da437f88945"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws the angle brackets of a matrix power (A^⟨n⟩) around its exponent.  <br /></td></tr>
+<tr class="separator:a66deee00d9bdf04fd8615da437f88945"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e49885d5ac867573f7487823cf01254"><td class="memItemLeft" align="right" valign="top"><a id="a2e49885d5ac867573f7487823cf01254" name="a2e49885d5ac867573f7487823cf01254"></a>
 wxColour&#160;</td><td class="memItemRight" valign="bottom"><b>GetForegroundColor</b> () const</td></tr>
 <tr class="separator:a2e49885d5ac867573f7487823cf01254"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -917,6 +960,9 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToMat
 virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToTeX</b> () const</td></tr>
 <tr class="memdesc:a53e936f39dbadd77e21fc51f91d0d14c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to its LaTeX representation. <br /></td></tr>
 <tr class="separator:a53e936f39dbadd77e21fc51f91d0d14c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a722cc013eb1426022b7dd61034012366"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a722cc013eb1426022b7dd61034012366">ListToTypst</a> () const</td></tr>
+<tr class="memdesc:a722cc013eb1426022b7dd61034012366"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to Typst maths (GH #2687)  <br /></td></tr>
+<tr class="separator:a722cc013eb1426022b7dd61034012366"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a761c4a922949226d09e6c69f0a43f7d9"><td class="memItemLeft" align="right" valign="top"><a id="a761c4a922949226d09e6c69f0a43f7d9" name="a761c4a922949226d09e6c69f0a43f7d9"></a>
 virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToXML</b> () const</td></tr>
 <tr class="memdesc:a761c4a922949226d09e6c69f0a43f7d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to a representation fit for saving in a .wxmx file. <br /></td></tr>
@@ -936,6 +982,9 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToRTF
 <tr class="memitem:a1841a0db474c9fb662e64fc970f1cc88"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a1841a0db474c9fb662e64fc970f1cc88">ToOMML</a> () const</td></tr>
 <tr class="memdesc:a1841a0db474c9fb662e64fc970f1cc88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the cell's representation as OMML.  <br /></td></tr>
 <tr class="separator:a1841a0db474c9fb662e64fc970f1cc88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae49c7ac1f070e992058117f2b1e34ff1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ae49c7ac1f070e992058117f2b1e34ff1">TeXLinear</a> () const</td></tr>
+<tr class="memdesc:ae49c7ac1f070e992058117f2b1e34ff1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this cell is exported in the linear form the export's layout chose.  <br /></td></tr>
+<tr class="separator:ae49c7ac1f070e992058117f2b1e34ff1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8c533b16aad3335b0c98c5c37ed60b59"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8c533b16aad3335b0c98c5c37ed60b59">GetXMLFlags</a> () const</td></tr>
 <tr class="separator:a8c533b16aad3335b0c98c5c37ed60b59"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a986122b0a11dcba1aff6480733bd650c"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a986122b0a11dcba1aff6480733bd650c">ToMathML</a> () const</td></tr>
@@ -974,6 +1023,12 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToRTF
 <tr class="memitem:ab174dde90689c2e00feba8ee568048a8"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8">GnuplotSource</a> () const</td></tr>
 <tr class="memdesc:ab174dde90689c2e00feba8ee568048a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve the gnuplot source data for this image.  <br /></td></tr>
 <tr class="separator:ab174dde90689c2e00feba8ee568048a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63fc84744d4712a06e06cf89385aa656"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a63fc84744d4712a06e06cf89385aa656">GnuplotSourceNeedsApproval</a> () const</td></tr>
+<tr class="memdesc:a63fc84744d4712a06e06cf89385aa656"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does running <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a> need the user's OK first?  <br /></td></tr>
+<tr class="separator:a63fc84744d4712a06e06cf89385aa656"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af47a8ae0e8d28096c60b54599501aca3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#af47a8ae0e8d28096c60b54599501aca3">ApproveGnuplotSource</a> ()</td></tr>
+<tr class="memdesc:af47a8ae0e8d28096c60b54599501aca3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The user agreed to run <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a>  <br /></td></tr>
+<tr class="separator:af47a8ae0e8d28096c60b54599501aca3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4e33d352bc051f63e64093a2cbd3eea2"><td class="memItemLeft" align="right" valign="top"><a id="a4e33d352bc051f63e64093a2cbd3eea2" name="a4e33d352bc051f63e64093a2cbd3eea2"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTextColor</b> (wxDC *dc)</td></tr>
 <tr class="memdesc:a4e33d352bc051f63e64093a2cbd3eea2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the text color. <br /></td></tr>
@@ -1044,34 +1099,6 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasControlBlock</b> (
 <tr class="memitem:a51973edd395e7418e299006b534bee70"><td class="memItemLeft" align="right" valign="top"><a id="a51973edd395e7418e299006b534bee70" name="a51973edd395e7418e299006b534bee70"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasOneCellPtr</b> () const</td></tr>
 <tr class="separator:a51973edd395e7418e299006b534bee70"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr><td colspan="2"><div class="groupHeader">Character formatting (bold, italic, ...) of a text cell (GH #492)</div></td></tr>
-<tr><td colspan="2"><div class="groupText"><p>One <a class="el" href="TextFormat_8h.html#a5f5bc96d42493f3c4209d77ec9ab6952" title="The formatting of one character: a combination of the flags below.">TextFormat::Format</a> per character of <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>; see <a class="el" href="TextFormat_8h.html" title="Character formatting (bold, italic, superscript, ...) of the text in a text cell (GH #492).">TextFormat.h</a>.</p>
-<p>Code cells have syntax highlighting instead and are never formatted.</p>
-<p>The formats are not updated by each of the many places that edit the text. Instead they remember the text they were made for, and whenever they are needed and the text has changed since, <a class="el" href="TextFormat_8cpp.html#a0bde2a2b15a3b4b8f670a77fa7b477f4" title="The formatting of newText, given that it came from oldText by editing.">TextFormat::Reconcile()</a> works out which characters survived the edit (SyncFormats()). That way no edit, present or future, can leave them out of step with the text. </p>
-</div></td></tr>
-<tr class="memitem:a74b6f69e4d3c6c3f7f2b3ce4650d8698"><td class="memItemLeft" align="right" valign="top"><a id="a74b6f69e4d3c6c3f7f2b3ce4650d8698" name="a74b6f69e4d3c6c3f7f2b3ce4650d8698"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanFormat</b> () const</td></tr>
-<tr class="memdesc:a74b6f69e4d3c6c3f7f2b3ce4650d8698"><td class="mdescLeft">&#160;</td><td class="mdescRight">Can this cell's text be formatted at all? (Not if it is code.) <br /></td></tr>
-<tr class="separator:a74b6f69e4d3c6c3f7f2b3ce4650d8698"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2a2a310195089a5560086d9c011208e4"><td class="memItemLeft" align="right" valign="top"><a id="a2a2a310195089a5560086d9c011208e4" name="a2a2a310195089a5560086d9c011208e4"></a>
-const <a class="el" href="TextFormat_8h.html#a13862239022d9d562b6551674458be17">TextFormat::Formats</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetFormats</b> () const</td></tr>
-<tr class="memdesc:a2a2a310195089a5560086d9c011208e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The formats of <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>, one per character; empty if it is plain. <br /></td></tr>
-<tr class="separator:a2a2a310195089a5560086d9c011208e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae9a60f0fd3faf1537249e49c7de662bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#ae9a60f0fd3faf1537249e49c7de662bf">SetFormats</a> (<a class="el" href="TextFormat_8h.html#a13862239022d9d562b6551674458be17">TextFormat::Formats</a> formats)</td></tr>
-<tr class="memdesc:ae9a60f0fd3faf1537249e49c7de662bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the formats; one per character of <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>, or empty.  <br /></td></tr>
-<tr class="separator:ae9a60f0fd3faf1537249e49c7de662bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afdae731203716ebb74b4d4c68df1f9a4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#afdae731203716ebb74b4d4c68df1f9a4">HasFormat</a> (<a class="el" href="TextFormat_8h.html#a5f5bc96d42493f3c4209d77ec9ab6952">TextFormat::Format</a> flag) const</td></tr>
-<tr class="memdesc:afdae731203716ebb74b4d4c68df1f9a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this format on where the user is?  <br /></td></tr>
-<tr class="separator:afdae731203716ebb74b4d4c68df1f9a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2e8006cd09a17d8dace66781ffd9fbc0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a2e8006cd09a17d8dace66781ffd9fbc0">ToggleFormat</a> (<a class="el" href="TextFormat_8h.html#a5f5bc96d42493f3c4209d77ec9ab6952">TextFormat::Format</a> flag)</td></tr>
-<tr class="memdesc:a2e8006cd09a17d8dace66781ffd9fbc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Switch a format on or off, as the toolbar's buttons do.  <br /></td></tr>
-<tr class="separator:a2e8006cd09a17d8dace66781ffd9fbc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47c6e9c06a496670fa8bcd7dc747bc0d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a47c6e9c06a496670fa8bcd7dc747bc0d">SetUnknownLineAttributes</a> (std::vector&lt; std::pair&lt; wxString, wxString &gt; &gt; attributes)</td></tr>
-<tr class="memdesc:a47c6e9c06a496670fa8bcd7dc747bc0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The attributes of the &lt;line&gt; elements of a loaded file this version doesn't understand, each with the text of the line it was on.  <br /></td></tr>
-<tr class="separator:a47c6e9c06a496670fa8bcd7dc747bc0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7971f77aa5a1740f3973229dbd171eec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a7971f77aa5a1740f3973229dbd171eec">CopyFormatsFrom</a> (const <a class="el" href="classEditorCell.html">EditorCell</a> &amp;source)</td></tr>
-<tr class="memdesc:a7971f77aa5a1740f3973229dbd171eec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take over another cell's formatting, for a cell that took over its text.  <br /></td></tr>
-<tr class="separator:a7971f77aa5a1740f3973229dbd171eec"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader">Layout Engine (3-Pass Pipeline)</div></td></tr>
 <tr><td colspan="2"><div class="groupText"><p>The layout engine follows a strict 3-pass process to ensure a single source of truth for cell geometry and positioning:</p>
 <ol type="1">
@@ -1126,6 +1153,15 @@ static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>OMML2RTF</
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>OMML2RTF</b> (wxString ommltext)</td></tr>
 <tr class="memdesc:aa4c2fdc2b97dd0f35e0063783623693a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts OMML math to RTF math. <br /></td></tr>
 <tr class="separator:aa4c2fdc2b97dd0f35e0063783623693a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c92ad0dd368c30fe13061544187b773"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a7c92ad0dd368c30fe13061544187b773">TeXGroup</a> (const wxString &amp;tex)</td></tr>
+<tr class="memdesc:a7c92ad0dd368c30fe13061544187b773"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a piece of LaTeX usable as the base or the argument of ^ or _.  <br /></td></tr>
+<tr class="separator:a7c92ad0dd368c30fe13061544187b773"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f041dd6aa0665df08a23e570b0f858c"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8f041dd6aa0665df08a23e570b0f858c">TeXNeedsGrowingDelimiters</a> (const wxString &amp;tex)</td></tr>
+<tr class="memdesc:a8f041dd6aa0665df08a23e570b0f858c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether delimiters around this LaTeX need to grow with their contents.  <br /></td></tr>
+<tr class="separator:a8f041dd6aa0665df08a23e570b0f858c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae583b5e7b2ef32efd2bff12258a6c4f1"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ae583b5e7b2ef32efd2bff12258a6c4f1">TeXLineBreaks</a> (const wxString &amp;tex, bool *broken=nullptr)</td></tr>
+<tr class="memdesc:ae583b5e7b2ef32efd2bff12258a6c4f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the texSoftBreak marks of an equation by line breaks.  <br /></td></tr>
+<tr class="separator:ae583b5e7b2ef32efd2bff12258a6c4f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ea50434cf209c0179201dfaae87cb5c"><td class="memItemLeft" align="right" valign="top"><a id="a6ea50434cf209c0179201dfaae87cb5c" name="a6ea50434cf209c0179201dfaae87cb5c"></a>
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>RTFescape</b> (wxString, bool MarkDown=false)</td></tr>
 <tr class="memdesc:a6ea50434cf209c0179201dfaae87cb5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escape a string for RTF. <br /></td></tr>
@@ -1150,6 +1186,12 @@ static size_t&#160;</td><td class="memItemRight" valign="bottom"><b>GetLiveInsta
 <tr class="memitem:a8bfda3eea863ca19ba9e99c0e8131ff5"><td class="memItemLeft" align="right" valign="top"><a id="a8bfda3eea863ca19ba9e99c0e8131ff5" name="a8bfda3eea863ca19ba9e99c0e8131ff5"></a>
 static size_t&#160;</td><td class="memItemRight" valign="bottom"><b>GetLiveControlBlockInstanceCount</b> ()</td></tr>
 <tr class="separator:a8bfda3eea863ca19ba9e99c0e8131ff5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a26dd1408ccf26fa099468b1cbe6cd3ca"><td class="memItemLeft" align="right" valign="top">static constexpr wxChar&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a26dd1408ccf26fa099468b1cbe6cd3ca">texSoftBreak</a> = 0xE000</td></tr>
+<tr class="memdesc:a26dd1408ccf26fa099468b1cbe6cd3ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks a line break the export's layout made, in the middle of TeX code.  <br /></td></tr>
+<tr class="separator:a26dd1408ccf26fa099468b1cbe6cd3ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -1228,10 +1270,6 @@ const wxString *&#160;</td><td class="memItemRight" valign="bottom"><b>m_toolTip
 <a class="el" href="classCachedInteger.html">CachedInteger</a>&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedCenterList</b></td></tr>
 <tr class="memdesc:ad5ee2d5c4a3eb9f01e4122f619bbd7c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for <a class="el" href="classCell.html#a3b385281e2cb77ffa5dfd902802ac692" title="Returns the maximum distance between top and center of this line.">GetCenterList()</a>: the largest center (height above the center) of the cells on the first display line of the list starting at this cell. <br /></td></tr>
 <tr class="separator:ad5ee2d5c4a3eb9f01e4122f619bbd7c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8eda07b71b0eed1e02795f6fd26a6aa5"><td class="memItemLeft" align="right" valign="top"><a id="a8eda07b71b0eed1e02795f6fd26a6aa5" name="a8eda07b71b0eed1e02795f6fd26a6aa5"></a>
-<a class="el" href="classCachedInteger.html">CachedInteger</a>&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedSumOfWidths</b></td></tr>
-<tr class="memdesc:a8eda07b71b0eed1e02795f6fd26a6aa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for <a class="el" href="classCell.html#a9c188747e83c42019f7d8c6e87e9829f" title="How many pixels is this list of cells wide, if we don&#39;t break it into lines?">SumOfWidths()</a>: the summed width of all cells of the draw list starting at this cell (the whole list, across line breaks). <br /></td></tr>
-<tr class="separator:a8eda07b71b0eed1e02795f6fd26a6aa5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a47af3705082d12b7645342c651c0de33"><td class="memItemLeft" align="right" valign="top"><a id="a47af3705082d12b7645342c651c0de33" name="a47af3705082d12b7645342c651c0de33"></a>
 <a class="el" href="classCachedInteger.html">CachedInteger</a>&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedLineWidth</b></td></tr>
 <tr class="memdesc:a47af3705082d12b7645342c651c0de33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for <a class="el" href="classCell.html#aa4c30056412188aac10dd2dc97df4020" title="How many pixels is the current line of this list of cells wide?">GetLineWidth()</a>: the width of only the first display line of the list starting at this cell (the widths summed up to the first line break). <br /></td></tr>
@@ -1253,20 +1291,67 @@ const wxString *&#160;</td><td class="memItemRight" valign="bottom"><b>m_toolTip
 <tr class="memitem:ae03803790faeaa324ae8c51eb1e96d03"><td class="memItemLeft" align="right" valign="top"><a id="ae03803790faeaa324ae8c51eb1e96d03" name="ae03803790faeaa324ae8c51eb1e96d03"></a>
 <a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_textStyle</b> = TS_MATH</td></tr>
 <tr class="separator:ae03803790faeaa324ae8c51eb1e96d03"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ade56a5811726f75868bc676963114cd1"><td class="memItemLeft" align="right" valign="top"><a id="ade56a5811726f75868bc676963114cd1" name="ade56a5811726f75868bc676963114cd1"></a>
-wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_uuid</b></td></tr>
-<tr class="memdesc:ade56a5811726f75868bc676963114cd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The UUID of this cell. <br /></td></tr>
-<tr class="separator:ade56a5811726f75868bc676963114cd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0b6bb30cecbaf8f384ba0cdfb656edcf"><td class="memItemLeft" align="right" valign="top"><a id="a0b6bb30cecbaf8f384ba0cdfb656edcf" name="a0b6bb30cecbaf8f384ba0cdfb656edcf"></a>
-std::map&lt; wxString, wxString &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_extraAttributes</b></td></tr>
-<tr class="memdesc:a0b6bb30cecbaf8f384ba0cdfb656edcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extra XML attributes we don't know yet. <br /></td></tr>
-<tr class="separator:a0b6bb30cecbaf8f384ba0cdfb656edcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e69a7c575694780a337056791b70c37"><td class="memItemLeft" align="right" valign="top"><a id="a7e69a7c575694780a337056791b70c37" name="a7e69a7c575694780a337056791b70c37"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_forceBreakLine</b>: 1 = false</td></tr>
 <tr class="separator:a7e69a7c575694780a337056791b70c37"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a85db96d7703ebbd7bc40ddf6ef0e8c75"><td class="memItemLeft" align="right" valign="top"><a id="a85db96d7703ebbd7bc40ddf6ef0e8c75" name="a85db96d7703ebbd7bc40ddf6ef0e8c75"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = false</td></tr>
 <tr class="separator:a85db96d7703ebbd7bc40ddf6ef0e8c75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader">Character formatting (bold, italic, ...) of a text cell (GH #492)</h2></td></tr>
+<tr><td class="ititle" colspan="2"><p>One <a class="el" href="TextFormat_8h.html#a5f5bc96d42493f3c4209d77ec9ab6952" title="The formatting of one character: a combination of the flags below.">TextFormat::Format</a> per character of <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>; see <a class="el" href="TextFormat_8h.html" title="Character formatting (bold, italic, superscript, ...) of the text in a text cell (GH #492).">TextFormat.h</a>.</p>
+<p>Code cells have syntax highlighting instead and are never formatted.</p>
+<p>The formats are not updated by each of the many places that edit the text. Instead they remember the text they were made for, and whenever they are needed and the text has changed since, <a class="el" href="TextFormat_8cpp.html#a0bde2a2b15a3b4b8f670a77fa7b477f4" title="The formatting of newText, given that it came from oldText by editing.">TextFormat::Reconcile()</a> works out which characters survived the edit (SyncFormats()). That way no edit, present or future, can leave them out of step with the text. </p>
+</td></tr>
+<tr class="memitem:a74b6f69e4d3c6c3f7f2b3ce4650d8698"><td class="memItemLeft" align="right" valign="top"><a id="a74b6f69e4d3c6c3f7f2b3ce4650d8698" name="a74b6f69e4d3c6c3f7f2b3ce4650d8698"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanFormat</b> () const</td></tr>
+<tr class="memdesc:a74b6f69e4d3c6c3f7f2b3ce4650d8698"><td class="mdescLeft">&#160;</td><td class="mdescRight">Can this cell's text be formatted at all? (Not if it is code.) <br /></td></tr>
+<tr class="separator:a74b6f69e4d3c6c3f7f2b3ce4650d8698"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a2a310195089a5560086d9c011208e4"><td class="memItemLeft" align="right" valign="top"><a id="a2a2a310195089a5560086d9c011208e4" name="a2a2a310195089a5560086d9c011208e4"></a>
+const <a class="el" href="TextFormat_8h.html#a13862239022d9d562b6551674458be17">TextFormat::Formats</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetFormats</b> () const</td></tr>
+<tr class="memdesc:a2a2a310195089a5560086d9c011208e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The formats of <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>, one per character; empty if it is plain. <br /></td></tr>
+<tr class="separator:a2a2a310195089a5560086d9c011208e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9a60f0fd3faf1537249e49c7de662bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#ae9a60f0fd3faf1537249e49c7de662bf">SetFormats</a> (<a class="el" href="TextFormat_8h.html#a13862239022d9d562b6551674458be17">TextFormat::Formats</a> formats)</td></tr>
+<tr class="memdesc:ae9a60f0fd3faf1537249e49c7de662bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the formats; one per character of <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>, or empty.  <br /></td></tr>
+<tr class="separator:ae9a60f0fd3faf1537249e49c7de662bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdae731203716ebb74b4d4c68df1f9a4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#afdae731203716ebb74b4d4c68df1f9a4">HasFormat</a> (<a class="el" href="TextFormat_8h.html#a5f5bc96d42493f3c4209d77ec9ab6952">TextFormat::Format</a> flag) const</td></tr>
+<tr class="memdesc:afdae731203716ebb74b4d4c68df1f9a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this format on where the user is?  <br /></td></tr>
+<tr class="separator:afdae731203716ebb74b4d4c68df1f9a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e8006cd09a17d8dace66781ffd9fbc0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a2e8006cd09a17d8dace66781ffd9fbc0">ToggleFormat</a> (<a class="el" href="TextFormat_8h.html#a5f5bc96d42493f3c4209d77ec9ab6952">TextFormat::Format</a> flag)</td></tr>
+<tr class="memdesc:a2e8006cd09a17d8dace66781ffd9fbc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Switch a format on or off, as the toolbar's buttons do.  <br /></td></tr>
+<tr class="separator:a2e8006cd09a17d8dace66781ffd9fbc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47c6e9c06a496670fa8bcd7dc747bc0d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a47c6e9c06a496670fa8bcd7dc747bc0d">SetUnknownLineAttributes</a> (std::vector&lt; std::pair&lt; wxString, wxString &gt; &gt; attributes)</td></tr>
+<tr class="memdesc:a47c6e9c06a496670fa8bcd7dc747bc0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The attributes of the &lt;line&gt; elements of a loaded file this version doesn't understand, each with the text of the line it was on.  <br /></td></tr>
+<tr class="separator:a47c6e9c06a496670fa8bcd7dc747bc0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7971f77aa5a1740f3973229dbd171eec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a7971f77aa5a1740f3973229dbd171eec">CopyFormatsFrom</a> (const <a class="el" href="classEditorCell.html">EditorCell</a> &amp;source)</td></tr>
+<tr class="memdesc:a7971f77aa5a1740f3973229dbd171eec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take over another cell's formatting, for a cell that took over its text.  <br /></td></tr>
+<tr class="separator:a7971f77aa5a1740f3973229dbd171eec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a27ab59bc0c35062fcef42734b7930a"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a9a27ab59bc0c35062fcef42734b7930a">SelectionToXML</a> () const</td></tr>
+<tr class="memdesc:a9a27ab59bc0c35062fcef42734b7930a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The selected text with its formatting, for the clipboard.  <br /></td></tr>
+<tr class="separator:a9a27ab59bc0c35062fcef42734b7930a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7098eaac4766cd8b467e684a1849b34"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#af7098eaac4766cd8b467e684a1849b34">FormattedRTF</a> (size_t start, size_t end, bool markDown) const</td></tr>
+<tr class="memdesc:af7098eaac4766cd8b467e684a1849b34"><td class="mdescLeft">&#160;</td><td class="mdescRight">[start, end) of the text as RTF, with its formatting.  <br /></td></tr>
+<tr class="separator:af7098eaac4766cd8b467e684a1849b34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7186053c6e966ae70843f98c2b45fae2"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a7186053c6e966ae70843f98c2b45fae2">FormattedHTML</a> (size_t start, size_t end) const</td></tr>
+<tr class="memdesc:a7186053c6e966ae70843f98c2b45fae2"><td class="mdescLeft">&#160;</td><td class="mdescRight">[start, end) of the text as HTML, with its formatting.  <br /></td></tr>
+<tr class="separator:a7186053c6e966ae70843f98c2b45fae2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a746aadbb0838c16038ca27fd648e1482"><td class="memItemLeft" align="right" valign="top"><a id="a746aadbb0838c16038ca27fd648e1482" name="a746aadbb0838c16038ca27fd648e1482"></a>
+wxString&#160;</td><td class="memItemRight" valign="bottom"><b>SelectionToRTF</b> () const</td></tr>
+<tr class="memdesc:a746aadbb0838c16038ca27fd648e1482"><td class="mdescLeft">&#160;</td><td class="mdescRight">The selected text as a whole RTF document, for other programs. <br /></td></tr>
+<tr class="separator:a746aadbb0838c16038ca27fd648e1482"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b980fb4ec3295f549c7e9d17fd86c8d"><td class="memItemLeft" align="right" valign="top"><a id="a2b980fb4ec3295f549c7e9d17fd86c8d" name="a2b980fb4ec3295f549c7e9d17fd86c8d"></a>
+wxString&#160;</td><td class="memItemRight" valign="bottom"><b>SelectionToHTML</b> () const</td></tr>
+<tr class="memdesc:a2b980fb4ec3295f549c7e9d17fd86c8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The selected text as a whole HTML document, for other programs. <br /></td></tr>
+<tr class="separator:a2b980fb4ec3295f549c7e9d17fd86c8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa5e5632df69955da616d63d5938f5c2d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#aa5e5632df69955da616d63d5938f5c2d">InsertXML</a> (const wxString &amp;xml)</td></tr>
+<tr class="memdesc:aa5e5632df69955da616d63d5938f5c2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert what <a class="el" href="classEditorCell.html#a9a27ab59bc0c35062fcef42734b7930a" title="The selected text with its formatting, for the clipboard.">SelectionToXML()</a> made, formatting included.  <br /></td></tr>
+<tr class="separator:aa5e5632df69955da616d63d5938f5c2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a46fa6e9f87d98174aa5d49d7521f4e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a1a46fa6e9f87d98174aa5d49d7521f4e">InsertHTML</a> (const wxString &amp;html, wxString plainText=wxEmptyString)</td></tr>
+<tr class="memdesc:a1a46fa6e9f87d98174aa5d49d7521f4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert HTML another program put on the clipboard, formatting included.  <br /></td></tr>
+<tr class="separator:a1a46fa6e9f87d98174aa5d49d7521f4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4291ef66b99c7f9359332c4201f7ba49"><td class="memItemLeft" align="right" valign="top">static wxDataFormat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEditorCell.html#a4291ef66b99c7f9359332c4201f7ba49">FormattedTextDataFormat</a> ()</td></tr>
+<tr class="memdesc:a4291ef66b99c7f9359332c4201f7ba49"><td class="mdescLeft">&#160;</td><td class="mdescRight">The private clipboard format <a class="el" href="classEditorCell.html#a9a27ab59bc0c35062fcef42734b7930a" title="The selected text with its formatting, for the clipboard.">SelectionToXML()</a>'s result travels in.  <br /></td></tr>
+<tr class="separator:a4291ef66b99c7f9359332c4201f7ba49"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
 <a id="ac3aaa6e05945f0185ff534a310d94e99" name="ac3aaa6e05945f0185ff534a310d94e99"></a>
@@ -1324,6 +1409,114 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Adds a ";" to the end of the last command in this cell in case that it doesn't end in $ or ;. </p>
 
 <p>Reimplemented from <a class="el" href="classCell.html#af0f18ef99c280e60940d94cd55143cd1">Cell</a>.</p>
+
+</div>
+</div>
+<a id="ab719c4097bae6622f52f93b5e28b7501" name="ab719c4097bae6622f52f93b5e28b7501"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab719c4097bae6622f52f93b5e28b7501">&#9670;&#160;</a></span>AddErrorSpot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void EditorCell::AddErrorSpot </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>start</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>end</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks the place in a failing statement <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s syntax error points at. </p>
+<p>Painted with the TS_ERROR_SPOT background, over the statement's own mark. Same lifetime as the marks <a class="el" href="classEditorCell.html#aebb1993fc7d218dace040d0bfc81b49e" title="Marks a statement Maxima reported an error for (GH #289)">AddErrorStatement()</a> sets. </p>
+
+</div>
+</div>
+<a id="aebb1993fc7d218dace040d0bfc81b49e" name="aebb1993fc7d218dace040d0bfc81b49e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aebb1993fc7d218dace040d0bfc81b49e">&#9670;&#160;</a></span>AddErrorStatement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void EditorCell::AddErrorStatement </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>start</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>end</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks a statement <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> reported an error for (GH #289) </p>
+<p>The range is half-open ([start, end)) and indexes into <a class="el" href="classEditorCell.html#a7567a287678df7003b301c1a93901b03" title="Returns the text contained in this cell.">GetValue()</a>; it is painted with the TS_ERROR_STATEMENT background. More than one statement of a cell can fail if evaluation doesn't stop at the first error.</p>
+<p>The marks belong to the text they were set for: as soon as the text differs from it, <a class="el" href="classEditorCell.html#ae1ea47fbaf84aa982f91f717101d743f" title="Pass 3 (Paint): Renders the cell using pre-calculated coordinates.">Draw()</a> stops painting them. They are dropped by <a class="el" href="classEditorCell.html#a7b48fcaad813abf3efdd1edb01cb1d3d" title="Drops all marks AddErrorStatement() and AddErrorSpot() have set.">ClearErrorMarks()</a> when the cell is evaluated again, and by <a class="el" href="classEditorCell.html#a06fb7e24c57d9cdfd8146539228b50e7" title="Sets the text that is to be displayed.">SetValue()</a>. </p>
+
+</div>
+</div>
+<a id="af47a8ae0e8d28096c60b54599501aca3" name="af47a8ae0e8d28096c60b54599501aca3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af47a8ae0e8d28096c60b54599501aca3">&#9670;&#160;</a></span>ApproveGnuplotSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Cell::ApproveGnuplotSource </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The user agreed to run <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a> </p>
+
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a4e3036c5feeb17f7052227bf7debaa32">AnimationCell</a>, and <a class="el" href="classImgCell.html#a7ca85da7a53099c90417b19bff2457ae">ImgCell</a>.</p>
 
 </div>
 </div>
@@ -1513,7 +1706,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Can this cell be popped out interactively in gnuplot? </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a3a54518c72ccde277cab0ca6ba201261">AnimationCell</a>, <a class="el" href="classImgCell.html#a08f0cf0de0964e392aefc3c12cabd5c2">ImgCell</a>, and <a class="el" href="classImgCellBase.html#af913972c17a207f578cea0e2212e01a4">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a3a54518c72ccde277cab0ca6ba201261">AnimationCell</a>, <a class="el" href="classImgCell.html#a08f0cf0de0964e392aefc3c12cabd5c2">ImgCell</a>, and <a class="el" href="classImgCellBase.html#ac44e335536d914feb91616fdbc9ee4c0">ImgCellBase</a>.</p>
+
+</div>
+</div>
+<a id="ac2e74af8c7c80f0f3490a133e2bb84ce" name="ac2e74af8c7c80f0f3490a133e2bb84ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2e74af8c7c80f0f3490a133e2bb84ce">&#9670;&#160;</a></span>CanUndo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool EditorCell::CanUndo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True, if an undo would change this cell's contents. </p>
+<p>The history also records the text a cell had when the cursor entered it (<a class="el" href="classEditorCell.html#ac3aaa6e05945f0185ff534a310d94e99" title="Activate the blinking cursor in this cell.">ActivateCursor()</a> saves it), so it is rarely empty; an entry that only repeats the current contents is nothing to undo. Counting it made Worksheet::Undo() hand Ctrl+Z to the cell, which then changed nothing, instead of to the worksheet &ndash; so a cell type conversion, a deletion or any other worksheet-level change could not be undone while the cursor was in a cell that hadn't been edited. </p>
 
 </div>
 </div>
@@ -1571,7 +1792,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Clears memory from cached items automatically regenerated when the cell is drawn. </p>
 <p>The scaled version of the image will be recreated automatically once it is needed. </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a2893311cf335b9dc422fd22fcc6a0de8">AnimationCell</a>, <a class="el" href="classImgCell.html#a8c135754a4cc68973350f5e19919d6c4">ImgCell</a>, and <a class="el" href="classImgCellBase.html#af9116af932218080982a58320a64bffd">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a2893311cf335b9dc422fd22fcc6a0de8">AnimationCell</a>, <a class="el" href="classImgCell.html#a8c135754a4cc68973350f5e19919d6c4">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a990e7a8593a4fe92513fbdd16c7eb6c4">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -1911,6 +2132,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a38e65dd7166909fbaf45a770c9e84c9f" name="a38e65dd7166909fbaf45a770c9e84c9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38e65dd7166909fbaf45a770c9e84c9f">&#9670;&#160;</a></span>DigitGroupGapWidth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxCoord EditorCell::DigitGroupGapWidth </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The width of one digit-group gap in a number (GH #192) </p>
+<p>Public, like <a class="el" href="classEditorCell.html#a622a7bf6e7d27c8c5f1b9bda8b0da12f" title="Determines the size of a text snippet.">GetTextSize()</a>, so tests can work out the exact width a grouped number should take up on the platform they run on. </p>
+
+</div>
+</div>
 <a id="ae1ea47fbaf84aa982f91f717101d743f" name="ae1ea47fbaf84aa982f91f717101d743f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae1ea47fbaf84aa982f91f717101d743f">&#9670;&#160;</a></span>Draw()</h2>
 
@@ -1953,6 +2202,63 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>This method uses the pre-calculated worksheet coordinates (Pass 2). It is a fast, rendering-only pass. </p>
 
 <p>Reimplemented from <a class="el" href="classCell.html#ab68d11529549439a5e2e1e2aca1a9d30">Cell</a>.</p>
+
+</div>
+</div>
+<a id="a66deee00d9bdf04fd8615da437f88945" name="a66deee00d9bdf04fd8615da437f88945"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66deee00d9bdf04fd8615da437f88945">&#9670;&#160;</a></span>DrawAngleBracketsAround()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::DrawAngleBracketsAround </td>
+          <td>(</td>
+          <td class="paramtype">wxDC *&#160;</td>
+          <td class="paramname"><em>dc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wxDC *&#160;</td>
+          <td class="paramname"><em>antialiassingDC</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>openCell</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>closeCell</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>contents</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draws the angle brackets of a matrix power (A^⟨n⟩) around its exponent. </p>
+<p>openCell and closeCell are the "⟨" and "⟩" TextCells, already positioned left and right of contents. If contents is no taller than they are, they are drawn as they are. Otherwise the glyphs would be a small pair in the middle of, say, a fraction, so brackets spanning the contents' whole height are drawn as lines in the room the glyphs take. </p>
 
 </div>
 </div>
@@ -2256,6 +2562,123 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a7186053c6e966ae70843f98c2b45fae2" name="a7186053c6e966ae70843f98c2b45fae2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7186053c6e966ae70843f98c2b45fae2">&#9670;&#160;</a></span>FormattedHTML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString EditorCell::FormattedHTML </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>start</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>end</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>[start, end) of the text as HTML, with its formatting. </p>
+<p>Only the text, escaped, with &lt;b&gt;, &lt;i&gt;, &lt;u&gt;, &lt;s&gt;, &lt;sup&gt; and &lt;sub&gt; around the formatted runs and a &lt;br&gt; per line break. </p>
+
+</div>
+</div>
+<a id="af7098eaac4766cd8b467e684a1849b34" name="af7098eaac4766cd8b467e684a1849b34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7098eaac4766cd8b467e684a1849b34">&#9670;&#160;</a></span>FormattedRTF()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString EditorCell::FormattedRTF </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>start</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>end</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>markDown</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>[start, end) of the text as RTF, with its formatting. </p>
+<p>Only the text: no document around it and no paragraph style. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">markDown</td><td>Whether a single line break is a soft one, as it is in text cells, where two make a new paragraph (see <a class="el" href="classCell.html#a6ea50434cf209c0179201dfaae87cb5c" title="Escape a string for RTF.">RTFescape()</a>). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4291ef66b99c7f9359332c4201f7ba49" name="a4291ef66b99c7f9359332c4201f7ba49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4291ef66b99c7f9359332c4201f7ba49">&#9670;&#160;</a></span>FormattedTextDataFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxDataFormat EditorCell::FormattedTextDataFormat </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The private clipboard format <a class="el" href="classEditorCell.html#a9a27ab59bc0c35062fcef42734b7930a" title="The selected text with its formatting, for the clipboard.">SelectionToXML()</a>'s result travels in. </p>
+<p>Offered next to the plain text whenever text is copied out of a cell that can be formatted; only a cell that can be formatted reads it back. </p>
+
+</div>
+</div>
 <a id="a031beafed4ea434b408ccb617a13b9fa" name="a031beafed4ea434b408ccb617a13b9fa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a031beafed4ea434b408ccb617a13b9fa">&#9670;&#160;</a></span>GetAllTokens()</h2>
 
@@ -2370,7 +2793,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Defaults to <a class="el" href="classCell.html#a1546dfa78b57d64b5d9e994803a02226" title="The number of inner cells - for use by the iterators.">GetInnerCellCount()</a>/GetInnerCell(), which is correct for every compound cell whose broken (linear/1D) form shows exactly its structural inner cells, in the same order, unconditionally (e.g. <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a>: "(", contents, ")"). <a class="el" href="classA.html">A</a> handful of cells (<a class="el" href="classIntCell.html" title="This class represents an integral.">IntCell</a>, <a class="el" href="classSumCell.html">SumCell</a>, <a class="el" href="classIntervalCell.html" title="The class that represents parenthesis that are wrapped around text.">IntervalCell</a>, <a class="el" href="classLimitCell.html">LimitCell</a>) show a runtime-conditional subset or a different substitute object (e.g. <a class="el" href="classIntCell.html" title="This class represents an integral.">IntCell</a> omits the limits unless HasLimits(); <a class="el" href="classSumCell.html">SumCell</a> displays Base() instead of the <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a> wrapper) and override both this and <a class="el" href="classCell.html#a45b3235bcd1ac8d2de798292b715a99b" title="Retrieve a piece of this cell&#39;s broken (linear/1D) display; see GetBrokenCellCount().">GetBrokenCell()</a> to match their <a class="el" href="classCell.html#ad3bba95038366ea5bccefa8f76e1571e" title="Try to split this command into lines to make it fit on the screen.">BreakUp()</a> logic exactly.</p>
 <p>ORDER IS LOAD-BEARING: this pair is the sole source of the on-screen, left-to-right sequence the draw list (<a class="el" href="classCellDrawListIterator.html" title="Walks the &quot;draw list&quot;: the flattened sequence of cells that make up one displayed line,...">CellDrawListIterator</a>, i.e. <a class="el" href="Cell_8h.html#a9e6fa20089cf63259f71743f096ccd08" title="Returns an iterable that goes over the cell draw list, starting with given, possibly null,...">OnDrawList()</a>) expands a broken cell into &ndash; <a class="el" href="classEditorCell.html#ae1ea47fbaf84aa982f91f717101d743f" title="Pass 3 (Paint): Renders the cell using pre-calculated coordinates.">Draw()</a>, the width/height/line caches (UpdateListCaches() and friends) and hit-testing/selection (GetCellsInOutputRect() and friends) all walk it. There is no longer a separate, hand-threaded pointer chain to cross-check it against, so getting the index-to-piece mapping (or which indices exist, for the classes that override this) wrong directly produces wrong rendering, not just a wrong tree-shape for an unrelated recursive walk. </p>
 
-<p>Reimplemented in <a class="el" href="classIntCell.html#a1ad6f1e444ddbcd42ab844d4733739ea">IntCell</a>, <a class="el" href="classIntervalCell.html#aae3f72b75698199398788524d3e76346">IntervalCell</a>, <a class="el" href="classLimitCell.html#a62be41088fb1345a5404c3e81fdcd518">LimitCell</a>, and <a class="el" href="classSumCell.html#a5e046c0e60bce31763789a7461f86d95">SumCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classExptCell.html#abf682db5396ff3210a7f7a2451bdbaf4">ExptCell</a>, <a class="el" href="classIntCell.html#a1ad6f1e444ddbcd42ab844d4733739ea">IntCell</a>, <a class="el" href="classIntervalCell.html#aae3f72b75698199398788524d3e76346">IntervalCell</a>, <a class="el" href="classLimitCell.html#a62be41088fb1345a5404c3e81fdcd518">LimitCell</a>, and <a class="el" href="classSumCell.html#a5e046c0e60bce31763789a7461f86d95">SumCell</a>.</p>
 
 </div>
 </div>
@@ -2639,7 +3062,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Returns the total height of this line. </p>
 <p>Returns <a class="el" href="classCell.html#a3b385281e2cb77ffa5dfd902802ac692" title="Returns the maximum distance between top and center of this line.">GetCenterList()</a>+<a class="el" href="classCell.html#ab1be3819e507454d4313f6ccbdac16c5" title="Returns the maximum distance between center and bottom of this line.">GetMaxDrop()</a> </p>
 
-<p>Reimplemented in <a class="el" href="classImgCell.html#a7a3f4a7f99c960f5f4b9cf6306828338">ImgCell</a>, and <a class="el" href="classImgCellBase.html#abdfc20584d96ff15809c439616525770">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classImgCell.html#a7a3f4a7f99c960f5f4b9cf6306828338">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a3b20b51503f4ad3929e3545f838da347">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3046,7 +3469,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the tooltip text, or empty string if none. </dd></dl>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#ae200ce21029cac8692952ceab7530a69">AnimationCell</a>, <a class="el" href="classGroupCell.html#a5613954d9c50b168f960797309aab01f">GroupCell</a>, <a class="el" href="classImgCell.html#af8e8606947c54caa4a2a17aab1487bda">ImgCell</a>, <a class="el" href="classMatrCell.html#aba9d4324258ad407affa925e606e4f90">MatrCell</a>, and <a class="el" href="classImgCellBase.html#a31a1a1d09fcf7305a31434b31bb18629">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#ae200ce21029cac8692952ceab7530a69">AnimationCell</a>, <a class="el" href="classAttachmentCell.html#a854a42a57facac9d0b8ef1195cd6e7c1">AttachmentCell</a>, <a class="el" href="classGroupCell.html#a5613954d9c50b168f960797309aab01f">GroupCell</a>, <a class="el" href="classImgCell.html#af8e8606947c54caa4a2a17aab1487bda">ImgCell</a>, <a class="el" href="classMatrCell.html#aba9d4324258ad407affa925e606e4f90">MatrCell</a>, and <a class="el" href="classImgCellBase.html#acd196775c108466c2801b9a0329689be">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3194,7 +3617,37 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Retrieve the gnuplot source data for this image. </p>
 <p>wxEmptyString means: No such data. </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a69674af20401792e65d0f48438894491">AnimationCell</a>, <a class="el" href="classImgCell.html#aefb8bdaacf6d2957ca76e963a929a83e">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a423fe98bef2b0459e2716e7c596bca26">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a69674af20401792e65d0f48438894491">AnimationCell</a>, <a class="el" href="classImgCell.html#aefb8bdaacf6d2957ca76e963a929a83e">ImgCell</a>, and <a class="el" href="classImgCellBase.html#acebee5f9f73df2724650f4b28ef295e8">ImgCellBase</a>.</p>
+
+</div>
+</div>
+<a id="a63fc84744d4712a06e06cf89385aa656" name="a63fc84744d4712a06e06cf89385aa656"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63fc84744d4712a06e06cf89385aa656">&#9670;&#160;</a></span>GnuplotSourceNeedsApproval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Cell::GnuplotSourceNeedsApproval </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does running <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a> need the user's OK first? </p>
+<p>True if it came from a worksheet (which can come from anybody, and gnuplot can run any program) and the user hasn't agreed to run it yet. </p>
+
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#aa4ad06d2bea52ab4ef59efc5122e309d">AnimationCell</a>, and <a class="el" href="classImgCell.html#a3a9840626993f2cda3a429a4c7689aca">ImgCell</a>.</p>
 
 </div>
 </div>
@@ -3227,6 +3680,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a29b921c2bfe452dbe586b286af1ab46e" name="a29b921c2bfe452dbe586b286af1ab46e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29b921c2bfe452dbe586b286af1ab46e">&#9670;&#160;</a></span>HasRareCellData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Cell::HasRareCellData </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether this cell carries a UUID or unknown XML attributes. </p>
+<p>Only these allocate per-cell side data (see m_rareData), so for an ordinary maths cell this stays false; test_CellSize checks that. </p>
+
+</div>
+</div>
 <a id="a87f7f4583027ae2e5e5baf664d488dc2" name="a87f7f4583027ae2e5e5baf664d488dc2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a87f7f4583027ae2e5e5baf664d488dc2">&#9670;&#160;</a></span>Hide()</h2>
 
@@ -3254,6 +3735,81 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Hide this cell. See <a class="el" href="classCell.html#a135386822998257ed1de2a1aa6812163" title="Whether this cell is not to be drawn.">IsHidden()</a> for details. </p>
 
 <p>Reimplemented in <a class="el" href="classGroupCell.html#a02dab13af6158beb628cd2bb0be34a20">GroupCell</a>.</p>
+
+</div>
+</div>
+<a id="a1a46fa6e9f87d98174aa5d49d7521f4e" name="a1a46fa6e9f87d98174aa5d49d7521f4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a46fa6e9f87d98174aa5d49d7521f4e">&#9670;&#160;</a></span>InsertHTML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool EditorCell::InsertHTML </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>html</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wxString&#160;</td>
+          <td class="paramname"><em>plainText</em> = <code>wxEmptyString</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Insert HTML another program put on the clipboard, formatting included. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">plainText</td><td>The plain text the same program offered next to the HTML, if any. Its characters are what gets inserted; the HTML only contributes their formats (see <a class="el" href="TextFormat_8cpp.html#aff8f8c5d1102792e5c9de1a5fe5c3047" title="The text and formatting of an HTML fragment other programs put on the clipboard.">TextFormat::ReadHTML()</a>). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false if the HTML holds no text; nothing is inserted then. </dd></dl>
+
+</div>
+</div>
+<a id="aa5e5632df69955da616d63d5938f5c2d" name="aa5e5632df69955da616d63d5938f5c2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5e5632df69955da616d63d5938f5c2d">&#9670;&#160;</a></span>InsertXML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool EditorCell::InsertXML </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>xml</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Insert what <a class="el" href="classEditorCell.html#a9a27ab59bc0c35062fcef42734b7930a" title="The selected text with its formatting, for the clipboard.">SelectionToXML()</a> made, formatting included. </p>
+<p>Replaces the selection, if there is one, like a paste of plain text does. The pasted characters keep the formats they were copied with, rather than continuing those of the text in front of them.</p>
+<dl class="section return"><dt>Returns</dt><dd>false if <code>xml</code> isn't a <code>&lt;line&gt;</code> element; nothing is inserted then. </dd></dl>
 
 </div>
 </div>
@@ -3634,6 +4190,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="aa0d3df506e5cf07153fdf94fbedb1d4a" name="aa0d3df506e5cf07153fdf94fbedb1d4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0d3df506e5cf07153fdf94fbedb1d4a">&#9670;&#160;</a></span>IsTextContinuation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Cell::IsTextContinuation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does this cell continue the line of text the cell before it holds? </p>
+<p>Only a <a class="el" href="classTextCell.html" title="A Text cell.">TextCell</a> can, see <a class="el" href="classTextCell.html#ac2f2c93fa0ae1d00fc72750c97353702" title="Mark this cell as the continuation of the text in the cell before it.">TextCell::SetTextContinuation()</a>. <a class="el" href="classA.html">A</a> line break <a class="el" href="classCell.html#a81b738e213a8390ed10aefe8d286ce9d" title="Break lines in this list of cells.">BreakLines_List()</a> puts before such a cell only wraps a long line: it is not part of the text, so copying the text doesn't turn it into a newline. </p>
+
+<p>Reimplemented in <a class="el" href="classTextCell.html#aef4a8b15e3c2deb8e576dd9f35f193d7">TextCell</a>.</p>
+
+</div>
+</div>
 <a id="abe395bc87c1fd928a5402e48cfe81468" name="abe395bc87c1fd928a5402e48cfe81468"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abe395bc87c1fd928a5402e48cfe81468">&#9670;&#160;</a></span>LineIsRightToLeft()</h2>
 
@@ -3661,6 +4247,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Is the given display line written right to left? </p>
 <p>Decided by its first strong character, which is the rule the Unicode bidirectional algorithm uses for a paragraph. <a class="el" href="classA.html">A</a> line with no strong character at all - digits and punctuation only - follows the document.</p>
 <p>Only lines that are wholly one direction are handled here: for those the caret's position is the mirror of what measuring the text before it gives, which is exact and needs no reordering. <a class="el" href="classA.html">A</a> line that genuinely mixes the two scripts needs the real bidirectional algorithm instead - see <a class="el" href="classEditorCell.html#a9b4ff35d700a313978316ceb4a638b01" title="Bidi::GetRuns() for a display line, as absolute positions into m_text (Bidi::GetRuns() itself only kn...">GetLineBidiRuns()</a> and <a class="el" href="classBidi.html#a32b1067e51fc8e6dd30b0a6e4011adfc" title="The runs that make up line, in visual (left-to-right on screen) order.">Bidi::GetRuns()</a>, which <a class="el" href="classEditorCell.html#a984fe2e0c07f031fc103bbdd72c1f70a" title="Locates the cursor in the editable text of this cell.">PositionToPoint()</a>, MarkSelection() and HandleSpecialKey()'s arrow-key handling all fall back to for a line this function can't characterise with one direction. </p>
+
+</div>
+</div>
+<a id="a722cc013eb1426022b7dd61034012366" name="a722cc013eb1426022b7dd61034012366"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a722cc013eb1426022b7dd61034012366">&#9670;&#160;</a></span>ListToTypst()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::ListToTypst </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this list to Typst maths (GH #2687) </p>
+<p>Labels and forced line breaks start a new line of the equation. </p>
 
 </div>
 </div>
@@ -3765,6 +4379,37 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Normalize line endings. </p>
 <p>Collapses literal "\r\n" (Windows CRLF) sequences to "\n". Does NOT touch a lone '\r': that is <a class="el" href="classwxMaxima.html">wxMaxima</a>'s own soft (word-wrap) line break marker, not a line ending, and must survive untouched (see the comment in the constructor). </p>
+
+</div>
+</div>
+<a id="a53d97c075adcb3d66492bbaa1b8b8d48" name="a53d97c075adcb3d66492bbaa1b8b8d48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53d97c075adcb3d66492bbaa1b8b8d48">&#9670;&#160;</a></span>PageBreakCandidates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::vector&lt; wxCoord &gt; Cell::PageBreakCandidates </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where a printed page may cut through this cell, if anywhere. </p>
+<p>Normally a page of a printout or a PDF only starts between two lines (<a class="el" href="PageBreaks_8h.html#aa6262d906b56a333ac18961eb3d9cf39" title="Decides where the pages of a printout or a PDF start.">wxm::BreakIntoPages()</a>), so a cell is never cut in two. <a class="el" href="classA.html">A</a> cell that may be taller than a whole page and can be continued on the next one &ndash; an oversized matrix, between two of its rows &ndash; lists the worksheet y coordinates a page may start at here, in ascending order. Such a cell draws, while <a class="el" href="classConfiguration.html#af9f12b9a0443f619ec904172181f7b60" title="The vertical range of the worksheet the page being printed shows.">Configuration::GetPrintedPage()</a> is set, only what belongs on that page, closing and reopening its brackets at the page's edges.</p>
+<p>Only asked for the last cell of a line: what follows a cell on its line would be printed on the cell's first page, which a cell spread over several pages has already left. </p>
+
+<p>Reimplemented in <a class="el" href="classMatrCell.html#a9f06c40c04b93d45d38748e820a61177">MatrCell</a>.</p>
 
 </div>
 </div>
@@ -4269,6 +4914,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the rectangle's top-left corner (its left edge being whichever end of the range is drawn further left, which for right-to-left text is lineEnd) </dd></dl>
+
+</div>
+</div>
+<a id="a9a27ab59bc0c35062fcef42734b7930a" name="a9a27ab59bc0c35062fcef42734b7930a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a27ab59bc0c35062fcef42734b7930a">&#9670;&#160;</a></span>SelectionToXML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString EditorCell::SelectionToXML </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The selected text with its formatting, for the clipboard. </p>
+<p><a class="el" href="classA.html">A</a> single <code>&lt;line&gt;</code> element of the form .wxmx stores a text cell's text in (see <a class="el" href="TextFormat_8h.html" title="Character formatting (bold, italic, superscript, ...) of the text in a text cell (GH #492).">TextFormat.h</a>), with the formats counted from the start of the selection. Soft line breaks become the spaces they stand for, so the formats stay one per character.</p>
+<p>Without this, copying part of a text cell and pasting it into another lost its bold, italic, ... as the clipboard only carried plain text. </p>
 
 </div>
 </div>
@@ -4888,6 +5562,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a9c188747e83c42019f7d8c6e87e9829f" name="a9c188747e83c42019f7d8c6e87e9829f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c188747e83c42019f7d8c6e87e9829f">&#9670;&#160;</a></span>SumOfWidths()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Cell::SumOfWidths </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How many pixels is this list of cells wide, if we don't break it into lines? </p>
+<p>Not cached: it depends on every cell up to the end of the list, so a cache would have to be invalidated in every cell before one that changed &ndash; which, appending one output line after another, made the output quadratically slow to lay out (GH #2594). It is only ever asked of short inner lists (a fraction's numerator, a matrix entry, ...) and the input label, where walking the list costs no more than looking up a cache did. </p>
+
+</div>
+</div>
 <a id="a6c62ab93a0ca82c1c92d369957e09abb" name="a6c62ab93a0ca82c1c92d369957e09abb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6c62ab93a0ca82c1c92d369957e09abb">&#9670;&#160;</a></span>SwitchCaretDisplay()</h2>
 
@@ -4995,6 +5697,138 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a7c92ad0dd368c30fe13061544187b773" name="a7c92ad0dd368c30fe13061544187b773"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c92ad0dd368c30fe13061544187b773">&#9670;&#160;</a></span>TeXGroup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::TeXGroup </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>tex</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Makes a piece of LaTeX usable as the base or the argument of ^ or _. </p>
+<p>Returns tex unchanged if TeX already reads it as one unit &ndash; a single character, a single control sequence like \alpha or a group that is enclosed in braces from start to end &ndash; and wraps it in braces otherwise. This keeps x^2 from becoming {{x}^{2}} while a multi-token base like x_1 still gets the braces that keep x_1^2 from being a "double subscript". </p>
+
+</div>
+</div>
+<a id="ae49c7ac1f070e992058117f2b1e34ff1" name="ae49c7ac1f070e992058117f2b1e34ff1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae49c7ac1f070e992058117f2b1e34ff1">&#9670;&#160;</a></span>TeXLinear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Cell::TeXLinear </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether this cell is exported in the linear form the export's layout chose. </p>
+<p>True only for the LaTeX export's own layout (<a class="el" href="classConfiguration.html" title="The configuration storage for the current worksheet.">Configuration</a>:: TeXFollowsLayout()), and only if that layout showed this cell in its linear form because the 2<a class="el" href="classD.html">D</a> one was wider than a LaTeX page. </p>
+
+</div>
+</div>
+<a id="ae583b5e7b2ef32efd2bff12258a6c4f1" name="ae583b5e7b2ef32efd2bff12258a6c4f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae583b5e7b2ef32efd2bff12258a6c4f1">&#9670;&#160;</a></span>TeXLineBreaks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::TeXLineBreaks </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>tex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *&#160;</td>
+          <td class="paramname"><em>broken</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Replace the texSoftBreak marks of an equation by line breaks. </p>
+<p><a class="el" href="classA.html">A</a> line break (\ in a multline) is only allowed at the top level of the equation: inside braces, \left...\right or an environment (a pmatrix, say) it either is a TeX error or means something else. So a mark there is dropped, and the rest become "\\" and a newline.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tex</td><td>The equation's contents. </td></tr>
+    <tr><td class="paramname">broken</td><td>Set to whether any line break was kept. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8f041dd6aa0665df08a23e570b0f858c" name="a8f041dd6aa0665df08a23e570b0f858c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f041dd6aa0665df08a23e570b0f858c">&#9670;&#160;</a></span>TeXNeedsGrowingDelimiters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Cell::TeXNeedsGrowingDelimiters </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>tex</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether delimiters around this LaTeX need to grow with their contents. </p>
+<p>True if tex contains something taller than a line of text: a fraction, a big operator, a root, a matrix or growing delimiters of its own. Only then are \left( ... \right) worth their extra markup; around a plain x+1 they only add noise. </p>
+
+</div>
+</div>
 <a id="a2e8006cd09a17d8dace66781ffd9fbc0" name="a2e8006cd09a17d8dace66781ffd9fbc0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2e8006cd09a17d8dace66781ffd9fbc0">&#9670;&#160;</a></span>ToggleFormat()</h2>
 
@@ -5049,7 +5883,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Convert this cell to a representation fit for saving in a .wxmx file. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#a6e52c6ca6ffcba5e4d9cf0edf3112eb5">AbsCell</a>, <a class="el" href="classAtCell.html#abf5a9e55a3985eafbc670a191733ae86">AtCell</a>, <a class="el" href="classDiffCell.html#ab7838781ffbbb1d5b47aadfb5ab3fbee">DiffCell</a>, <a class="el" href="classExptCell.html#aebb4fce52af90adec0cd714b1ae16bfb">ExptCell</a>, <a class="el" href="classFracCell.html#a6eac60b5ad8cfc02b4d65c2baa2a3850">FracCell</a>, <a class="el" href="classFunCell.html#ab17c426a3121d554b7a0c7b025acfd45">FunCell</a>, <a class="el" href="classImgCell.html#adf03ac887447832369ad519fccfb4b26">ImgCell</a>, <a class="el" href="classIntCell.html#a00f88ef82804c2fafce49d986b8acf80">IntCell</a>, <a class="el" href="classIntervalCell.html#ac08ed5aba2a37ea4923a546b93253bc9">IntervalCell</a>, <a class="el" href="classLimitCell.html#aac34ab9a6f6205541185edbb8cc635da">LimitCell</a>, <a class="el" href="classListCell.html#a6b6613548f19333ddb0bc6bf6d6cbf4c">ListCell</a>, <a class="el" href="classMatrCell.html#a7a2dd28a578620b2501d95bd5147c1a5">MatrCell</a>, <a class="el" href="classParenCell.html#a10195c9b44dbd57377fb485f9cbf98f4">ParenCell</a>, <a class="el" href="classSqrtCell.html#a1e7ed335868e678b045eafe1c8bb489c">SqrtCell</a>, <a class="el" href="classSubCell.html#aed4963acd33b2f4f6adac646302e489f">SubCell</a>, <a class="el" href="classSubSupCell.html#a8048762801bfe0683dda74c715c2ca6d">SubSupCell</a>, <a class="el" href="classSumCell.html#a14934a6057a30c6ae5b193f619579a8b">SumCell</a>, and <a class="el" href="classTextCell.html#a529b250f6cd5306934acda957eb1cfa6">TextCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a6e52c6ca6ffcba5e4d9cf0edf3112eb5">AbsCell</a>, <a class="el" href="classAtCell.html#abf5a9e55a3985eafbc670a191733ae86">AtCell</a>, <a class="el" href="classAttachmentCell.html#af89e4236a14d556dd9aa440b227dc51d">AttachmentCell</a>, <a class="el" href="classDiffCell.html#ab7838781ffbbb1d5b47aadfb5ab3fbee">DiffCell</a>, <a class="el" href="classExptCell.html#aebb4fce52af90adec0cd714b1ae16bfb">ExptCell</a>, <a class="el" href="classFracCell.html#a6eac60b5ad8cfc02b4d65c2baa2a3850">FracCell</a>, <a class="el" href="classFunCell.html#ab17c426a3121d554b7a0c7b025acfd45">FunCell</a>, <a class="el" href="classImgCell.html#adf03ac887447832369ad519fccfb4b26">ImgCell</a>, <a class="el" href="classIntCell.html#a00f88ef82804c2fafce49d986b8acf80">IntCell</a>, <a class="el" href="classIntervalCell.html#ac08ed5aba2a37ea4923a546b93253bc9">IntervalCell</a>, <a class="el" href="classLimitCell.html#aac34ab9a6f6205541185edbb8cc635da">LimitCell</a>, <a class="el" href="classListCell.html#a6b6613548f19333ddb0bc6bf6d6cbf4c">ListCell</a>, <a class="el" href="classMatrCell.html#a7a2dd28a578620b2501d95bd5147c1a5">MatrCell</a>, <a class="el" href="classParenCell.html#a10195c9b44dbd57377fb485f9cbf98f4">ParenCell</a>, <a class="el" href="classSqrtCell.html#a1e7ed335868e678b045eafe1c8bb489c">SqrtCell</a>, <a class="el" href="classSubCell.html#aed4963acd33b2f4f6adac646302e489f">SubCell</a>, <a class="el" href="classSubSupCell.html#a8048762801bfe0683dda74c715c2ca6d">SubSupCell</a>, <a class="el" href="classSumCell.html#a14934a6057a30c6ae5b193f619579a8b">SumCell</a>, and <a class="el" href="classTextCell.html#a529b250f6cd5306934acda957eb1cfa6">TextCell</a>.</p>
 
 </div>
 </div>
@@ -5147,7 +5981,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>If this method returns wxEmptyString this might mean that this cell is better handled in RTF; The OOML can later be translated to the respective RTF maths commands using OMML2RTF.</p>
 <p>Don't know why OMML was implemented in a world that already knows MathML, though. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#aa518ef8fe75c7d2f67e674439f7535e0">AbsCell</a>, <a class="el" href="classAtCell.html#ae4f377c414d8344386e2cbeafd92ca56">AtCell</a>, <a class="el" href="classDiffCell.html#a4eb824842351120298474925256adec3">DiffCell</a>, <a class="el" href="classExptCell.html#a93cbf3449c3177d470d89b60f26aea7b">ExptCell</a>, <a class="el" href="classFracCell.html#a1c176fb83b6ed7df7c5a9944b0caebf8">FracCell</a>, <a class="el" href="classFunCell.html#aa6f854271f27f4a91207167f4503edcf">FunCell</a>, <a class="el" href="classIntCell.html#abac15a30289fd4ff7f1ac1088c8aa1b0">IntCell</a>, <a class="el" href="classIntervalCell.html#aa54fd737efaeae02fa8d9355ff7d8531">IntervalCell</a>, <a class="el" href="classLimitCell.html#a43b10cf7a983ab065f3371d2ecd9dc26">LimitCell</a>, <a class="el" href="classListCell.html#aa9d7fc50974f361e493fddcbbe54168f">ListCell</a>, <a class="el" href="classMatrCell.html#a5bcde3c481e5f361a61a359a097be6b0">MatrCell</a>, <a class="el" href="classParenCell.html#a9703746b5df727298c15a43b9fc49fec">ParenCell</a>, <a class="el" href="classSqrtCell.html#a261c65c34cf47675de28f9f5ec820e9c">SqrtCell</a>, <a class="el" href="classSubCell.html#a6145730af824275ddfb747bc69912dd4">SubCell</a>, <a class="el" href="classSubSupCell.html#a69c7d9e72214e441e6dc8a82279ffdd4">SubSupCell</a>, <a class="el" href="classSumCell.html#afac64a88a5902bf51b5482bad792e795">SumCell</a>, and <a class="el" href="classTextCell.html#a7b7be7a99f385b1242dee190e93bc6ca">TextCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#aa518ef8fe75c7d2f67e674439f7535e0">AbsCell</a>, <a class="el" href="classAtCell.html#ae4f377c414d8344386e2cbeafd92ca56">AtCell</a>, <a class="el" href="classAttachmentCell.html#a920346725987b8f92dc9652264ee377a">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a4eb824842351120298474925256adec3">DiffCell</a>, <a class="el" href="classExptCell.html#a93cbf3449c3177d470d89b60f26aea7b">ExptCell</a>, <a class="el" href="classFracCell.html#a1c176fb83b6ed7df7c5a9944b0caebf8">FracCell</a>, <a class="el" href="classFunCell.html#aa6f854271f27f4a91207167f4503edcf">FunCell</a>, <a class="el" href="classIntCell.html#abac15a30289fd4ff7f1ac1088c8aa1b0">IntCell</a>, <a class="el" href="classIntervalCell.html#aa54fd737efaeae02fa8d9355ff7d8531">IntervalCell</a>, <a class="el" href="classLimitCell.html#a43b10cf7a983ab065f3371d2ecd9dc26">LimitCell</a>, <a class="el" href="classListCell.html#aa9d7fc50974f361e493fddcbbe54168f">ListCell</a>, <a class="el" href="classMatrCell.html#a5bcde3c481e5f361a61a359a097be6b0">MatrCell</a>, <a class="el" href="classParenCell.html#a9703746b5df727298c15a43b9fc49fec">ParenCell</a>, <a class="el" href="classSqrtCell.html#a261c65c34cf47675de28f9f5ec820e9c">SqrtCell</a>, <a class="el" href="classSubCell.html#a6145730af824275ddfb747bc69912dd4">SubCell</a>, <a class="el" href="classSubSupCell.html#a69c7d9e72214e441e6dc8a82279ffdd4">SubSupCell</a>, <a class="el" href="classSumCell.html#afac64a88a5902bf51b5482bad792e795">SumCell</a>, and <a class="el" href="classTextCell.html#a7b7be7a99f385b1242dee190e93bc6ca">TextCell</a>.</p>
 
 </div>
 </div>
@@ -5238,6 +6072,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="aa6124bc280c47fb96cc002f7750869e9" name="aa6124bc280c47fb96cc002f7750869e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6124bc280c47fb96cc002f7750869e9">&#9670;&#160;</a></span>ToTypst()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString EditorCell::ToTypst </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this cell to Typst maths (GH #2687) </p>
+<p>Typst needs no counterpart of <a class="el" href="classCell.html#a7c92ad0dd368c30fe13061544187b773" title="Makes a piece of LaTeX usable as the base or the argument of ^ or _.">TeXGroup()</a> or <a class="el" href="classCell.html#a8f041dd6aa0665df08a23e570b0f858c" title="Whether delimiters around this LaTeX need to grow with their contents.">TeXNeedsGrowingDelimiters()</a>: the helpers in <a class="el" href="TypstMarkup_8h.html" title="The building blocks of the Typst export (GH #2687).">TypstMarkup.h</a> group scripts and arguments, and Typst sizes matching delimiters to their contents by itself. </p>
+
+<p>Reimplemented from <a class="el" href="classCell.html#a198fc5cac321c9b5d12f5e069812513a">Cell</a>.</p>
+
+</div>
+</div>
 <a id="a24abc47fc2fb20832d7c30f850936357" name="a24abc47fc2fb20832d7c30f850936357"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a24abc47fc2fb20832d7c30f850936357">&#9670;&#160;</a></span>ToXML()</h2>
 
@@ -5294,7 +6158,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Some cells have different representations when they contain a line break. Examples for this are fractions or a set of parenthesis.</p>
 <p>This function tries to return a cell to the single-line form. </p>
 
-<p>Reimplemented in <a class="el" href="classFracCell.html#a5b8be4b0ec59b31317b7fabf0184a028">FracCell</a>, and <a class="el" href="classSumCell.html#aa519823cf1b8fe4302aef4906249cf0f">SumCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classSumCell.html#a9f437d0c464a5c345a535a3a265fa43e">SumCell</a>, and <a class="el" href="classFracCell.html#a5b8be4b0ec59b31317b7fabf0184a028">FracCell</a>.</p>
 
 </div>
 </div>
@@ -5407,7 +6271,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 </div><div class="memdoc">
 
 <p>Cache for <a class="el" href="classCell.html#ab1be3819e507454d4313f6ccbdac16c5" title="Returns the maximum distance between center and bottom of this line.">GetMaxDrop()</a>: the largest drop (height below the center) of the cells on the first display line of the list starting at this cell. </p>
-<p>Lazily filled (together with the three caches below) by UpdateListCaches() and invalidated by InvalidateListCache(). </p>
+<p>Lazily filled (together with m_cachedCenterList and m_cachedLineWidth) by UpdateListCaches() and invalidated by InvalidateListCache(). </p>
 
 </div>
 </div>
@@ -5521,6 +6385,31 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <object type="image/svg+xml" data="CellGeometry.svg" style="pointer-events: none;"></object>
 </div>
  
+</div>
+</div>
+<a id="a26dd1408ccf26fa099468b1cbe6cd3ca" name="a26dd1408ccf26fa099468b1cbe6cd3ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26dd1408ccf26fa099468b1cbe6cd3ca">&#9670;&#160;</a></span>texSoftBreak</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr wxChar Cell::texSoftBreak = 0xE000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks a line break the export's layout made, in the middle of TeX code. </p>
+<p>Only written while <a class="el" href="classConfiguration.html#a48b49319c6918c5d1b1cbe7b117ca580" title="Whether the LaTeX export follows this configuration&#39;s line breaking.">Configuration::TeXFollowsLayout()</a> is set, by <a class="el" href="classCell.html#a53e936f39dbadd77e21fc51f91d0d14c" title="Convert this list to its LaTeX representation.">ListToTeX()</a> and GroupCell::ToTeXCodeCell(). <a class="el" href="classCell.html#ae583b5e7b2ef32efd2bff12258a6c4f1" title="Replace the texSoftBreak marks of an equation by line breaks.">TeXLineBreaks()</a> turns it into a real line break or drops it, once the whole equation is known. </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>

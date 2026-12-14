@@ -98,11 +98,17 @@ $(function() {
 <code>#include &lt;wx/utils.h&gt;</code><br />
 <code>#include &lt;wx/xml/xml.h&gt;</code><br />
 <code>#include &lt;wx/zipstrm.h&gt;</code><br />
+<code>#include &lt;wx/zstream.h&gt;</code><br />
 <code>#include &quot;Configuration.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="Image_8h_source.html">Image.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MathParser_8h_source.html">MathParser.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MathImport_8h_source.html">MathImport.h</a>&quot;</code><br />
+<code>#include &quot;WXMXformat.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="AttachmentSource_8h_source.html">AttachmentSource.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Worksheet_8h_source.html">worksheet/Worksheet.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="GroupCell_8h_source.html">cells/GroupCell.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="AnimationCell_8h_source.html">cells/AnimationCell.h</a>&quot;</code><br />
+<code>#include &quot;cells/ImgCell.h&quot;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cstdlib&gt;</code><br />
 <code>#include &lt;map&gt;</code><br />
@@ -112,7 +118,7 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for test_WorksheetExport.cpp:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="test__WorksheetExport_8cpp__incl.svg" width="100%" height="558"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="test__WorksheetExport_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 </div><table class="memberdecls">
@@ -141,6 +147,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a27a1f8532560abb684c4a004e9b0abea"><td class="memItemLeft" align="right" valign="top"><a id="a27a1f8532560abb684c4a004e9b0abea" name="a27a1f8532560abb684c4a004e9b0abea"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;TeX export succeeds, is deterministic and contains the document&quot;)</td></tr>
 <tr class="separator:a27a1f8532560abb684c4a004e9b0abea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adee76ac5c959f4fc7fd352b971bd12c9"><td class="memItemLeft" align="right" valign="top"><a id="adee76ac5c959f4fc7fd352b971bd12c9" name="adee76ac5c959f4fc7fd352b971bd12c9"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Typst export succeeds, is deterministic and contains the document&quot;)</td></tr>
+<tr class="separator:adee76ac5c959f4fc7fd352b971bd12c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aca0c47346d392971f745ec07e2afe281"><td class="memItemLeft" align="right" valign="top"><a id="aca0c47346d392971f745ec07e2afe281" name="aca0c47346d392971f745ec07e2afe281"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Batch (.mac) and .wxm export succeed, are deterministic and complete&quot;)</td></tr>
 <tr class="separator:aca0c47346d392971f745ec07e2afe281"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -153,9 +162,27 @@ Functions</h2></td></tr>
 <tr class="memitem:af8e398dc244a317bd79a22c710ceb132"><td class="memItemLeft" align="right" valign="top"><a id="af8e398dc244a317bd79a22c710ceb132" name="af8e398dc244a317bd79a22c710ceb132"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;An animation exports to LaTeX as \\animategraphics and compiles&quot;)</td></tr>
 <tr class="separator:af8e398dc244a317bd79a22c710ceb132"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93e6da67bd5f98796d85b8c15af7bf8b"><td class="memItemLeft" align="right" valign="top"><a id="a93e6da67bd5f98796d85b8c15af7bf8b" name="a93e6da67bd5f98796d85b8c15af7bf8b"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;An SVG image exports to LaTeX as a PNG TeX can include&quot;)</td></tr>
+<tr class="separator:a93e6da67bd5f98796d85b8c15af7bf8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af7ef89040e47f664e2c05725d199dc12"><td class="memItemLeft" align="right" valign="top"><a id="af7ef89040e47f664e2c05725d199dc12" name="af7ef89040e47f664e2c05725d199dc12"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A slideshow <a class="el" href="classMaxima.html">Maxima</a> asks to save as a gif is saved (GH #2361)&quot;)</td></tr>
 <tr class="separator:af7ef89040e47f664e2c05725d199dc12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86e2e0ec906c46d175d32725eee1d94b"><td class="memItemLeft" align="right" valign="top"><a id="a86e2e0ec906c46d175d32725eee1d94b" name="a86e2e0ec906c46d175d32725eee1d94b"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A worksheet can't make <a class="el" href="classwxMaxima.html">wxMaxima</a> <a class="el" href="structcmd_8h.html#af2a3ea719b83f672637febdd87c36c36">write</a> a gif anywhere&quot;)</td></tr>
+<tr class="separator:a86e2e0ec906c46d175d32725eee1d94b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac623a1467aded6df81bc876e6463220c"><td class="memItemLeft" align="right" valign="top"><a id="ac623a1467aded6df81bc876e6463220c" name="ac623a1467aded6df81bc876e6463220c"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A worksheet's gnuplot file names are never used as paths&quot;)</td></tr>
+<tr class="separator:ac623a1467aded6df81bc876e6463220c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a348e02fdc7dc9b195701a7f4497ca817"><td class="memItemLeft" align="right" valign="top"><a id="a348e02fdc7dc9b195701a7f4497ca817" name="a348e02fdc7dc9b195701a7f4497ca817"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;File names in gnuplot strings are quoted&quot;)</td></tr>
+<tr class="separator:a348e02fdc7dc9b195701a7f4497ca817"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4cd1a28a2241a701e37612f3f839c5b7"><td class="memItemLeft" align="right" valign="top"><a id="a4cd1a28a2241a701e37612f3f839c5b7" name="a4cd1a28a2241a701e37612f3f839c5b7"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Plots from <a class="el" href="classMaxima.html">Maxima</a>'s own output pop out without asking&quot;)</td></tr>
+<tr class="separator:a4cd1a28a2241a701e37612f3f839c5b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37abf2dd2eb974cec474e77a790755e6"><td class="memItemLeft" align="right" valign="top"><a id="a37abf2dd2eb974cec474e77a790755e6" name="a37abf2dd2eb974cec474e77a790755e6"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Copied MathML carries the <a class="el" href="classMaxima.html">Maxima</a> command along (GH #760)&quot;)</td></tr>
+<tr class="separator:a37abf2dd2eb974cec474e77a790755e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06df7029011fe181f338255fa9645905"><td class="memItemLeft" align="right" valign="top"><a id="a06df7029011fe181f338255fa9645905" name="a06df7029011fe181f338255fa9645905"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>wxDECLARE_APP</b> (<a class="el" href="classTestApp.html">TestApp</a>)</td></tr>
 <tr class="separator:a06df7029011fe181f338255fa9645905"><td class="memSeparator" colspan="2">&#160;</td></tr>

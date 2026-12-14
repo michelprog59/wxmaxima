@@ -1,12 +1,12 @@
 var searchData=
 [
-  ['scrollunit_0',['scrollUnit',['../structWorksheetVirtualSize.html#a5427cdbe4e0135a05997fbc87e027c19',1,'WorksheetVirtualSize']]],
-  ['scrollunitsy_1',['scrollUnitsY',['../structScrollCompensation.html#adfa7cc1c1ea571fec2107847d838736f',1,'ScrollCompensation']]],
-  ['section_5fmenu_5ffirst_2',['section_menu_first',['../classToolBar.html#a32b542f05c8445cf45be82a21ff88596',1,'ToolBar']]],
-  ['sel_3',['sel',['../classmux__using__with.html#ac474329b8f25c575e4376d65f6a3e43f',1,'mux_using_with']]],
-  ['sizeisstale_4',['sizeIsStale',['../structTrailingGroupGeometry.html#a0628cfa6e780d07852ed6871edb02204',1,'TrailingGroupGeometry']]],
-  ['std_5flogic_5f1164_5',['std_logic_1164',['../classmux__using__with.html#ae984d6918908b859c4f9c9a950a0cfee',1,'mux_using_with']]],
-  ['string_5fbuffer_6',['string_buffer',['../classdetail_1_1serializer.html#a27a61728ed0fbc65de009286531a6e70',1,'detail::serializer']]],
-  ['svg_7',['svg',['../structClipboardContents.html#a550514eaf30ee68bea59290c7d3b1d2e',1,'ClipboardContents']]],
-  ['symbol_8',['symbol',['../structCharButton_1_1Definition.html#a729facda1debc6701b74676bebd92ae2',1,'CharButton::Definition']]]
+  ['referenceppi_0',['ReferencePpi',['../classPdfExport.html#a8c8472d7076cd9cda7b9d6984f084c56',1,'PdfExport']]],
+  ['renderer_1',['renderer',['../structSvgBitmap_1_1RendererFacts.html#a3df124390fcb4adcdf3dc27c807573b4',1,'SvgBitmap::RendererFacts']]],
+  ['renderstext_2',['rendersText',['../structSvgBitmap_1_1RendererFacts.html#a9e0076b558702c3194b7b1bc5e60dd70',1,'SvgBitmap::RendererFacts']]],
+  ['righttoleft_3',['rightToLeft',['../structBidiRun.html#a3a06760adcb00e1780dd161a09a8371b',1,'BidiRun']]],
+  ['role_4',['role',['../structAiChatMessage.html#a7108d7feea6e305192a39177192af2ac',1,'AiChatMessage']]],
+  ['rtf_5',['rtf',['../structClipboardContents.html#abdfe83c0b6415132d669695732a3ede7',1,'ClipboardContents']]],
+  ['rule_6',['rule',['../structwxm_1_1WizardSpec.html#a1498c910a122bde50f8a673bf40c983a',1,'wxm::WizardSpec']]],
+  ['runner_7',['runner',['../structTroubleshootingDialog_1_1Inputs.html#a1719a1ccf2be569617655492450b80b0',1,'TroubleshootingDialog::Inputs']]],
+  ['runtimeversion_8',['runtimeVersion',['../structSvgBitmap_1_1RendererFacts.html#a6c25fb20c2665132ae8bcd9d038cc7e6',1,'SvgBitmap::RendererFacts']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['value_5ft_0',['value_t',['../namespacedetail.html#a917c3efabea8a20dc72d9ae2c673d632',1,'detail']]]
+  ['section_0',['Section',['../ToolBarSections_8h.html#a00b3e7a9e497829a0e732600a8e8b7aa',1,'ToolBarSections']]]
 ];

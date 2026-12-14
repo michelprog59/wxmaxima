@@ -83,9 +83,14 @@ $(function() {
 <p>The file that defines the starting point of the program.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="main_8h_source.html">main.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="EarlyLog_8h_source.html">EarlyLog.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="StartupTimes_8h_source.html">StartupTimes.h</a>&quot;</code><br />
 <code>#include &quot;BuildConfig.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="Maxima_8h_source.html">Maxima.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ExportFormat_8h_source.html">ExportFormat.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Dirstructure_8h_source.html">Dirstructure.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="CommandLine_8h_source.html">CommandLine.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="FileOpenKind_8h_source.html">FileOpenKind.h</a>&quot;</code><br />
 <code>#include &quot;dialogs/DiffFrame.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMathml_8h_source.html">wxMathml.h</a>&quot;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
@@ -102,9 +107,12 @@ $(function() {
 <code>#include &lt;wx/tipdlg.h&gt;</code><br />
 <code>#include &lt;wx/utils.h&gt;</code><br />
 <code>#include &lt;wx/wx.h&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &quot;<a class="el" href="ConfigDialogue_8h_source.html">dialogs/ConfigDialogue.h</a>&quot;</code><br />
 <code>#include &quot;Version.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="CommandLinePrescan_8h_source.html">CommandLinePrescan.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="UiLanguages_8h_source.html">UiLanguages.h</a>&quot;</code><br />
 <code>#include &quot;examples/CASvsProgrammingLanguage.h&quot;</code><br />
 <code>#include &quot;examples/diffEquations.h&quot;</code><br />
 <code>#include &quot;examples/draw2d.h&quot;</code><br />
@@ -118,6 +126,8 @@ $(function() {
 <code>#include &quot;examples/variableNames.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMaxima_8h_source.html">wxMaxima.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMaximaArtProvider_8h_source.html">wxMaximaArtProvider.h</a>&quot;</code><br />
+<code>#include &quot;EmbeddedHelp.h&quot;</code><br />
+<code>#include &quot;EmbeddedTranslations.h&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for main.cpp:</div>
 <div class="dyncontent">
@@ -145,9 +155,6 @@ Variables</h2></td></tr>
 <tr class="memitem:abc1c4e267e9d6ac41a7ebf34a3438575"><td class="memItemLeft" align="right" valign="top"><a id="abc1c4e267e9d6ac41a7ebf34a3438575" name="abc1c4e267e9d6ac41a7ebf34a3438575"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>IMPLEMENT_WX_THEME_SUPPORT</b></td></tr>
 <tr class="separator:abc1c4e267e9d6ac41a7ebf34a3438575"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aab247543a90e3b64e52139542f0ceb0d"><td class="memItemLeft" align="right" valign="top"><a id="aab247543a90e3b64e52139542f0ceb0d" name="aab247543a90e3b64e52139542f0ceb0d"></a>
-wxCmdLineParser&#160;</td><td class="memItemRight" valign="bottom"><b>cmdLineParser</b></td></tr>
-<tr class="separator:aab247543a90e3b64e52139542f0ceb0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The file that defines the starting point of the program. </p>

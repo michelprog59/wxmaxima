@@ -82,40 +82,52 @@ $(function() {
 <p>This file defines the class <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a>.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="Worksheet_8h_source.html">Worksheet.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ClipboardText_8h_source.html">ClipboardText.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="TypstMarkup_8h_source.html">TypstMarkup.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="PdfExport_8h_source.html">graphical_io/PdfExport.h</a>&quot;</code><br />
 <code>#include &quot;BTextCtrl.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="WorksheetSizeMath_8h_source.html">WorksheetSizeMath.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="AnimationCell_8h_source.html">cells/AnimationCell.h</a>&quot;</code><br />
+<code>#include &quot;cells/AttachmentCell.h&quot;</code><br />
 <code>#include &quot;graphical_io/BitmapOut.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="CellList_8h_source.html">cells/CellList.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="CompositeDataObject_8h_source.html">CompositeDataObject.h</a>&quot;</code><br />
 <code>#include &quot;graphical_io/EMFout.h&quot;</code><br />
 <code>#include &quot;cells/ImgCell.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="MarkDown_8h_source.html">MarkDown.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MathImport_8h_source.html">MathImport.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="LoggingMessageDialog_8h_source.html">dialogs/LoggingMessageDialog.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="UrlDetection_8h_source.html">UrlDetection.h</a>&quot;</code><br />
 <code>#include &quot;dialogs/MaxSizeChooser.h&quot;</code><br />
 <code>#include &quot;dialogs/ResolutionChooser.h&quot;</code><br />
 <code>#include &quot;dialogs/MatrixViewer.h&quot;</code><br />
+<code>#include &quot;dialogs/PlotViewer.h&quot;</code><br />
 <code>#include &quot;cells/MatrCell.h&quot;</code><br />
 <code>#include &lt;wx/numformatter.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="PageBreaks_8h_source.html">graphical_io/PageBreaks.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="PDFout_8h_source.html">graphical_io/PDFout.h</a>&quot;</code><br />
 <code>#include &quot;graphical_io/SVGout.h&quot;</code><br />
 <code>#include &quot;Version.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="Compat_8h_source.html">Compat.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="WorksheetContextMenu_8h_source.html">WorksheetContextMenu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="OutputTextSelection_8h_source.html">OutputTextSelection.h</a>&quot;</code><br />
+<code>#include &quot;cells/TextCell.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="WorksheetEvalQueue_8h_source.html">WorksheetEvalQueue.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="WorksheetExport_8h_source.html">WorksheetExport.h</a>&quot;</code><br />
 <code>#include &quot;WXMformat.h&quot;</code><br />
+<code>#include &quot;WXMXformat.h&quot;</code><br />
 <code>#include &quot;levenshtein/levenshtein.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMaxima_8h_source.html">wxMaxima.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMaximaFrame_8h_source.html">wxMaximaFrame.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="ArtProvider_8h_source.html">ArtProvider.h</a>&quot;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;cstdlib&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;random&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 <code>#include &lt;unordered_set&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
-<code>#include &lt;stdlib.h&gt;</code><br />
 <code>#include &lt;wx/caret.h&gt;</code><br />
 <code>#include &lt;wx/clipbrd.h&gt;</code><br />
 <code>#include &lt;wx/utils.h&gt;</code><br />
@@ -124,6 +136,7 @@ $(function() {
 <code>#include &lt;wx/dcgraph.h&gt;</code><br />
 <code>#include &lt;wx/event.h&gt;</code><br />
 <code>#include &lt;wx/fileconf.h&gt;</code><br />
+<code>#include &lt;wx/ffile.h&gt;</code><br />
 <code>#include &lt;wx/filefn.h&gt;</code><br />
 <code>#include &lt;wx/filename.h&gt;</code><br />
 <code>#include &lt;wx/filesys.h&gt;</code><br />

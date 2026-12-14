@@ -72,24 +72,24 @@ $(function() {
   <div class="headertitle"><div class="title">WxMaxima </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>WxMaxima is a document based interface for the computer algebra system <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>. For more information about <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>, visit <a href="https://maxima.sourceforge.io/">https://maxima.sourceforge.io/</a>. WxMaxima uses wxWidgets and runs natively on Windows, macOS, Linux and other platforms. WxMaxima provides menus and dialogs for many common <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> commands, autocompletion, inline plots and simple animations. WxMaxima is distributed under the GPL license.</p>
+<div class="textblock"><p>WxMaxima is a document based interface for the computer algebra system <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>. For more information about <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>, visit <a href="https://maxima.sourceforge.io/">https://maxima.sourceforge.io/</a>. WxMaxima is built on wxWidgets (<a href="https://www.wxwidgets.org/">https://www.wxwidgets.org/</a>) and runs natively on Windows, macOS, Linux and other platforms. Its PDF export uses <a class="el" href="classwxPdfDocument.html" title="Class representing a PDF document.">wxPdfDocument</a> by Ulrich Telle (<a href="https://github.com/utelle/wxpdfdoc">https://github.com/utelle/wxpdfdoc</a>). WxMaxima provides menus and dialogs for many common <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> commands, autocompletion, inline plots and simple animations. WxMaxima is distributed under the GPL license.</p>
 <p>WxMaxima is included with the Windows and the Macintosh installer for <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>. Packages are also available for many Linux distributions. Screenshots and documentation can be found at <a href="https://wxmaxima-developers.github.io/wxmaxima">https://wxmaxima-developers.github.io/wxmaxima</a>/</p>
 <p>Instructions on where to get a complete <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> package from can be found at <a href="https://maxima.sourceforge.io/download.html">https://maxima.sourceforge.io/download.html</a>.</p>
 <p>Information on how to compile <a class="el" href="classwxMaxima.html">wxMaxima</a> from source instead can be found at <a href="https://github.com/wxMaxima-developers/wxmaxima/blob/main/Compiling.md">https://github.com/wxMaxima-developers/wxmaxima/blob/main/Compiling.md</a>. The documentation for the code itself can be found here instead: <a href="https://wxmaxima-developers.github.io/wxmaxima/Doxygen-documentation/">https://wxmaxima-developers.github.io/wxmaxima/Doxygen-documentation/</a></p>
 <p>WxMaxima is an open source project developed by volunteers and your contributions are always welcome.</p>
 <p>The <a class="el" href="classwxMaxima.html">wxMaxima</a> Team</p>
-<h1><a class="anchor" id="autotoc_md993"></a>
+<h1><a class="anchor" id="autotoc_md1245"></a>
 Translations</h1>
 <p>WxMaxima is translated by volunteers, and help with translations is always welcome, whether that means improving an existing translation or adding a new language.</p>
 <p>Translations are contributed by editing the <code>.po</code> files in the <code>locales/</code> subdirectory and opening a pull request — see <code>locales/README.md</code> for how the files fit together. <a class="el" href="classA.html">A</a> <code>.po</code> file is plain text, so this needs no more than a text editor, though a dedicated editor such as Poedit or Lokalize makes it more comfortable.</p>
-<h1><a class="anchor" id="autotoc_md994"></a>
+<h1><a class="anchor" id="autotoc_md1246"></a>
 Note concerning Wayland (recent Linux/BSD distributions)</h1>
 <p>There seem to be issues with the Wayland Display Server and wxWidgets. WxMaxima may be affected, e.g. that sidebars are not moveable.</p>
 <p>You can either disable Wayland and use X11 instead (globally) or just tell, that <a class="el" href="classwxMaxima.html">wxMaxima</a> should use the X Window System by setting: <code>GDK_BACKEND=x11</code></p>
 <p>E.g. start <a class="el" href="classwxMaxima.html">wxMaxima</a> with:</p>
 <p><code>GDK_BACKEND=x11 wxmaxima</code></p>
 <p>(For example, Ubuntu 22.04 (with a Wayland capable graphics card) is affected.)</p>
-<h1><a class="anchor" id="autotoc_md995"></a>
+<h1><a class="anchor" id="autotoc_md1247"></a>
 Status</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">

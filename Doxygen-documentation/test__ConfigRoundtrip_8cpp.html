@@ -89,9 +89,14 @@ $(function() {
 <code>#include &lt;wx/filename.h&gt;</code><br />
 <code>#include &lt;wx/log.h&gt;</code><br />
 <code>#include &quot;Configuration.h&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;climits&gt;</code><br />
 <code>#include &lt;cstdlib&gt;</code><br />
+<code>#include &lt;new&gt;</code><br />
 <code>#include &lt;type_traits&gt;</code><br />
 <code>#include &lt;variant&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;catch2/catch.hpp&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for test_ConfigRoundtrip.cpp:</div>
@@ -110,6 +115,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ad7aad1e0616b45ccb53309895355aeed"><td class="memItemLeft" align="right" valign="top"><a id="ad7aad1e0616b45ccb53309895355aeed" name="ad7aad1e0616b45ccb53309895355aeed"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Every scalar setting in the table round-trips through <a class="el" href="structcmd_8h.html#af2a3ea719b83f672637febdd87c36c36">write</a> and read&quot;)</td></tr>
 <tr class="separator:ad7aad1e0616b45ccb53309895355aeed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81f868b4224be6c24a88cc77154e73c5"><td class="memItemLeft" align="right" valign="top"><a id="a81f868b4224be6c24a88cc77154e73c5" name="a81f868b4224be6c24a88cc77154e73c5"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Every scalar setting is initialised before it is read&quot;)</td></tr>
+<tr class="separator:a81f868b4224be6c24a88cc77154e73c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afa9f7da5228c9c527b289e5c122c08e0"><td class="memItemLeft" align="right" valign="top"><a id="afa9f7da5228c9c527b289e5c122c08e0" name="afa9f7da5228c9c527b289e5c122c08e0"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Settings written only by WriteSettings() survive an OK-path round-trip&quot;)</td></tr>
 <tr class="separator:afa9f7da5228c9c527b289e5c122c08e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -119,9 +127,21 @@ Functions</h2></td></tr>
 <tr class="memitem:a096aff127be9b2c2d2c583c2c5f16b8e"><td class="memItemLeft" align="right" valign="top"><a id="a096aff127be9b2c2d2c583c2c5f16b8e" name="a096aff127be9b2c2d2c583c2c5f16b8e"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;What is drawn behind transparent images survives a round-trip&quot;)</td></tr>
 <tr class="separator:a096aff127be9b2c2d2c583c2c5f16b8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17605e4a5a08cb66948169d09e03c732"><td class="memItemLeft" align="right" valign="top"><a id="a17605e4a5a08cb66948169d09e03c732" name="a17605e4a5a08cb66948169d09e03c732"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Old configs keep <a class="el" href="classMaxima.html">Maxima</a>'s help on the console if they had it there&quot;)</td></tr>
+<tr class="separator:a17605e4a5a08cb66948169d09e03c732"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae65a1707060e45f88ac96f7bb4a02b4"><td class="memItemLeft" align="right" valign="top"><a id="aae65a1707060e45f88ac96f7bb4a02b4" name="aae65a1707060e45f88ac96f7bb4a02b4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Maxima is told where to show its help&quot;)</td></tr>
+<tr class="separator:aae65a1707060e45f88ac96f7bb4a02b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a93ecb9d7b790d084dde78837a887258a"><td class="memItemLeft" align="right" valign="top"><a id="a93ecb9d7b790d084dde78837a887258a" name="a93ecb9d7b790d084dde78837a887258a"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Transparent images get a backdrop exactly where the setting says (GH #2227)&quot;)</td></tr>
 <tr class="separator:a93ecb9d7b790d084dde78837a887258a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23f65000aeaa0d4ccceb2f0188f6379e"><td class="memItemLeft" align="right" valign="top"><a id="a23f65000aeaa0d4ccceb2f0188f6379e" name="a23f65000aeaa0d4ccceb2f0188f6379e"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A stored \&quot;no\&quot; from a build that couldn't offer the help sidebar doesn't hide it&quot;)</td></tr>
+<tr class="separator:a23f65000aeaa0d4ccceb2f0188f6379e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f0152e63f82a34b3e467ffdbc2621ef"><td class="memItemLeft" align="right" valign="top"><a id="a8f0152e63f82a34b3e467ffdbc2621ef" name="a8f0152e63f82a34b3e467ffdbc2621ef"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Where help is shown survives a round-trip where the sidebar is offered&quot;)</td></tr>
+<tr class="separator:a8f0152e63f82a34b3e467ffdbc2621ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06df7029011fe181f338255fa9645905"><td class="memItemLeft" align="right" valign="top"><a id="a06df7029011fe181f338255fa9645905" name="a06df7029011fe181f338255fa9645905"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>wxDECLARE_APP</b> (<a class="el" href="classTestApp.html">TestApp</a>)</td></tr>
 <tr class="separator:a06df7029011fe181f338255fa9645905"><td class="memSeparator" colspan="2">&#160;</td></tr>

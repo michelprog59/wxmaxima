@@ -82,11 +82,14 @@ $(function() {
 
 <p>This file defines the class <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a>.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;optional&gt;</code><br />
+<div class="textblock"><code>#include &lt;functional&gt;</code><br />
+<code>#include &lt;optional&gt;</code><br />
+<code>#include &quot;<a class="el" href="PdfExport_8h_source.html">graphical_io/PdfExport.h</a>&quot;</code><br />
 <code>#include &quot;precomp.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="MaximaManual_8h_source.html">MaximaManual.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="EventIDs_8h_source.html">EventIDs.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="RecentDocuments_8h_source.html">RecentDocuments.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="WheelSteps_8h_source.html">WheelSteps.h</a>&quot;</code><br />
 <code>#include &lt;wx/wx.h&gt;</code><br />
 <code>#include &lt;wx/xml/xml.h&gt;</code><br />
 <code>#include &lt;wx/aui/aui.h&gt;</code><br />
@@ -133,7 +136,7 @@ Include dependency graph for Worksheet.h:</div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="Worksheet_8h__dep__incl.svg" width="100%" height="569"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="Worksheet_8h__dep__incl.svg" width="100%" height="459"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 </div>
@@ -143,6 +146,9 @@ This graph shows which files directly or indirectly include this file:</div>
 Data Structures</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classWorksheet.html">Worksheet</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The canvas that contains the spreadsheet the whole program is about.  <a href="classWorksheet.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classWorksheet_1_1OutputBatch.html">Worksheet::OutputBatch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lays out the output of all lines appended in this scope once, at its end.  <a href="classWorksheet_1_1OutputBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classWorksheet_1_1AsyncOutputTarget.html">Worksheet::AsyncOutputTarget</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scoped <a class="el" href="classWorksheet.html#a2a7e2e1dc4df405525818d58e43a27a3" title="Routes output to one specific cell instead of the one being evaluated.">SetAsyncOutputTarget()</a>, so an early return or a throw while appending can't leave every subsequent ordinary output misrouted to a cell that stopped being relevant long ago.  <a href="classWorksheet_1_1AsyncOutputTarget.html#details">More...</a><br /></td></tr>

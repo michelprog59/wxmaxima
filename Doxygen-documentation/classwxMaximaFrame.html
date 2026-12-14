@@ -100,10 +100,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5d3a399fe9421a30a5e79011a75483c9"><td class="memItemLeft" align="right" valign="top"><a id="a5d3a399fe9421a30a5e79011a75483c9" name="a5d3a399fe9421a30a5e79011a75483c9"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>wxMaximaFrame</b> (wxWindow *parent, int id, const wxString &amp;title, const wxPoint &amp;pos=wxDefaultPosition, const wxSize &amp;size=wxDefaultSize, long style=wxDEFAULT_FRAME_STYLE|wxSYSTEM_MENU|wxCAPTION)</td></tr>
 <tr class="separator:a5d3a399fe9421a30a5e79011a75483c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a184c356bdc682c194ec349fb58130de3"><td class="memItemLeft" align="right" valign="top"><a id="a184c356bdc682c194ec349fb58130de3" name="a184c356bdc682c194ec349fb58130de3"></a>
-virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~wxMaximaFrame</b> ()</td></tr>
-<tr class="memdesc:a184c356bdc682c194ec349fb58130de3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The destructor. <br /></td></tr>
-<tr class="separator:a184c356bdc682c194ec349fb58130de3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a424e8d160d26b92df9612e631c9b9e70"><td class="memItemLeft" align="right" valign="top"><a id="a424e8d160d26b92df9612e631c9b9e70" name="a424e8d160d26b92df9612e631c9b9e70"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~wxMaximaFrame</b> () override</td></tr>
+<tr class="memdesc:a424e8d160d26b92df9612e631c9b9e70"><td class="mdescLeft">&#160;</td><td class="mdescRight">The destructor. <br /></td></tr>
+<tr class="separator:a424e8d160d26b92df9612e631c9b9e70"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac5db54a12de1656538f2a8e9d572b9f9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#ac5db54a12de1656538f2a8e9d572b9f9">ShowToolBar</a> (bool show)</td></tr>
 <tr class="memdesc:ac5db54a12de1656538f2a8e9d572b9f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows or hides the toolbar.  <br /></td></tr>
 <tr class="separator:ac5db54a12de1656538f2a8e9d572b9f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -124,6 +124,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>PopulateRecentPackage
 <tr class="memitem:a62626062c146e5622367d84d5d29e300"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a62626062c146e5622367d84d5d29e300">ShowPane</a> (int id, bool show=true)</td></tr>
 <tr class="memdesc:a62626062c146e5622367d84d5d29e300"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show or hide a sidebar.  <br /></td></tr>
 <tr class="separator:a62626062c146e5622367d84d5d29e300"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31e164bfb41b1d2bf25ebf51581a70a7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a31e164bfb41b1d2bf25ebf51581a70a7">UpdateHelpMenuChecks</a> ()</td></tr>
+<tr class="memdesc:a31e164bfb41b1d2bf25ebf51581a70a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check the Help menu's radio items that match the configuration.  <br /></td></tr>
+<tr class="separator:a31e164bfb41b1d2bf25ebf51581a70a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27b791e6f11ec6a343b811ab82b420d3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a27b791e6f11ec6a343b811ab82b420d3">LogHelpMenuContents</a> () const</td></tr>
+<tr class="memdesc:a27b791e6f11ec6a343b811ab82b420d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs every entry of the Help menu, as wx and (on Windows) the OS see it.  <br /></td></tr>
+<tr class="separator:a27b791e6f11ec6a343b811ab82b420d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a417d6b9fde48cc771065d3d8b2c06ab5"><td class="memItemLeft" align="right" valign="top"><a id="a417d6b9fde48cc771065d3d8b2c06ab5" name="a417d6b9fde48cc771065d3d8b2c06ab5"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsXMLInspectorShown</b> ()</td></tr>
 <tr class="memdesc:a417d6b9fde48cc771065d3d8b2c06ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the XML inspector shown? <br /></td></tr>
@@ -140,10 +146,13 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ToggleXMLInspector</b
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ToggleLogPane</b> ()</td></tr>
 <tr class="memdesc:ad0ccdcc367f2a24a51c5e4ebbcab92d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Toggle the visibility of the log pane. <br /></td></tr>
 <tr class="separator:ad0ccdcc367f2a24a51c5e4ebbcab92d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacb1598bfb464a0a87062054c42ec7df"><td class="memItemLeft" align="right" valign="top"><a id="aacb1598bfb464a0a87062054c42ec7df" name="aacb1598bfb464a0a87062054c42ec7df"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWizardPane</b> (wxString title)</td></tr>
-<tr class="memdesc:aacb1598bfb464a0a87062054c42ec7df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show the pane the wizards are in. <br /></td></tr>
-<tr class="separator:aacb1598bfb464a0a87062054c42ec7df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe864afc193950c644f974b1223a7e9e"><td class="memItemLeft" align="right" valign="top"><a id="abe864afc193950c644f974b1223a7e9e" name="abe864afc193950c644f974b1223a7e9e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWizardPane</b> (const wxString &amp;title)</td></tr>
+<tr class="memdesc:abe864afc193950c644f974b1223a7e9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show the pane the wizards are in. <br /></td></tr>
+<tr class="separator:abe864afc193950c644f974b1223a7e9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f728cb1890b8834acb3c0a7783f8f13"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a2f728cb1890b8834acb3c0a7783f8f13">FitWizardPane</a> ()</td></tr>
+<tr class="memdesc:a2f728cb1890b8834acb3c0a7783f8f13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make the wizard pane at least as large as the wizard it shows.  <br /></td></tr>
+<tr class="separator:a2f728cb1890b8834acb3c0a7783f8f13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06898227960815a673d0fd3640d4c618"><td class="memItemLeft" align="right" valign="top"><a id="a06898227960815a673d0fd3640d4c618" name="a06898227960815a673d0fd3640d4c618"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>HideWizardPane</b> ()</td></tr>
 <tr class="separator:a06898227960815a673d0fd3640d4c618"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -270,10 +279,10 @@ wxString&#160;</td><td class="memItemRight" valign="bottom"><b>wxMaximaManualLoc
 <tr class="memitem:a2489ecdbe95560339d0c63c4fb1c4924"><td class="memItemLeft" align="right" valign="top"><a id="a2489ecdbe95560339d0c63c4fb1c4924" name="a2489ecdbe95560339d0c63c4fb1c4924"></a>
 <a class="el" href="classWorksheet.html">Worksheet</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetWorksheet</b> () const</td></tr>
 <tr class="separator:a2489ecdbe95560339d0c63c4fb1c4924"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4ae1d3b87df6c6a4bbf99548149ad950"><td class="memItemLeft" align="right" valign="top"><a id="a4ae1d3b87df6c6a4bbf99548149ad950" name="a4ae1d3b87df6c6a4bbf99548149ad950"></a>
-virtual wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>DoGetBestClientSize</b> () const</td></tr>
-<tr class="memdesc:a4ae1d3b87df6c6a4bbf99548149ad950"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default size for the window. <br /></td></tr>
-<tr class="separator:a4ae1d3b87df6c6a4bbf99548149ad950"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fa9a081a2f10df7c5914a431418f146"><td class="memItemLeft" align="right" valign="top"><a id="a5fa9a081a2f10df7c5914a431418f146" name="a5fa9a081a2f10df7c5914a431418f146"></a>
+wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>DoGetBestClientSize</b> () const override</td></tr>
+<tr class="memdesc:a5fa9a081a2f10df7c5914a431418f146"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default size for the window. <br /></td></tr>
+<tr class="separator:a5fa9a081a2f10df7c5914a431418f146"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe23ed1128e8090b933390f87d40dfdd"><td class="memItemLeft" align="right" valign="top"><a id="afe23ed1128e8090b933390f87d40dfdd" name="afe23ed1128e8090b933390f87d40dfdd"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetDemoFile</b> (wxWindowID id) const</td></tr>
 <tr class="memdesc:afe23ed1128e8090b933390f87d40dfdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Looks up which demo file belongs to a wxWindowID. <br /></td></tr>
@@ -425,6 +434,10 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_HelpMenu</b> = 
 <tr class="memitem:ae8b723ca0c3941018b32ffb7286b4d41"><td class="memItemLeft" align="right" valign="top"><a id="ae8b723ca0c3941018b32ffb7286b4d41" name="ae8b723ca0c3941018b32ffb7286b4d41"></a>
 <a class="el" href="classScrollingGenWizPanel.html">ScrollingGenWizPanel</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_wizard</b> = nullptr</td></tr>
 <tr class="separator:ae8b723ca0c3941018b32ffb7286b4d41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a0cf45937a7e17c2cd4c2f43cacae53"><td class="memItemLeft" align="right" valign="top"><a id="a1a0cf45937a7e17c2cd4c2f43cacae53" name="a1a0cf45937a7e17c2cd4c2f43cacae53"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_placeFloatingWizard</b> = false</td></tr>
+<tr class="memdesc:a1a0cf45937a7e17c2cd4c2f43cacae53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the floating wizard still needs a position: see <a class="el" href="classwxMaximaFrame.html#abe864afc193950c644f974b1223a7e9e" title="Show the pane the wizards are in.">ShowWizardPane()</a> <br /></td></tr>
+<tr class="separator:a1a0cf45937a7e17c2cd4c2f43cacae53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a580b275b4d56bb2c1c851404deeea1e0"><td class="memItemLeft" align="right" valign="top"><a id="a580b275b4d56bb2c1c851404deeea1e0" name="a580b275b4d56bb2c1c851404deeea1e0"></a>
 long&#160;</td><td class="memItemRight" valign="bottom"><b>m_drawDimensions_last</b> = -1</td></tr>
 <tr class="memdesc:a580b275b4d56bb2c1c851404deeea1e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we inside a 2d or 3d draw command? <br /></td></tr>
@@ -540,6 +553,26 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_roundedMatrixPa
 
 </div>
 </div>
+<a id="a2f728cb1890b8834acb3c0a7783f8f13" name="a2f728cb1890b8834acb3c0a7783f8f13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f728cb1890b8834acb3c0a7783f8f13">&#9670;&#160;</a></span>FitWizardPane()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool wxMaximaFrame::FitWizardPane </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Make the wizard pane at least as large as the wizard it shows. </p>
+<p>Its minimum height is what keeps a docked wizard's OK button visible; a floating wizard window is enlarged instead if it is too small. Doesn't call <a class="el" href="classwxMaximaFrame.html#a91211d6dffcde03034f085f1d64abbef" title="Updates the AUI manager and re-asserts the menu bar on GTK to prevent it from disappearing.">AuiManagerUpdate()</a> itself. </p><dl class="section return"><dt>Returns</dt><dd>true, if anything had to be changed. </dd></dl>
+
+</div>
+</div>
 <a id="aca9ae11de0e947738270669867ec3b0e" name="aca9ae11de0e947738270669867ec3b0e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aca9ae11de0e947738270669867ec3b0e">&#9670;&#160;</a></span>IsPaneDisplayed()</h2>
 
@@ -563,6 +596,26 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_roundedMatrixPa
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a27b791e6f11ec6a343b811ab82b420d3" name="a27b791e6f11ec6a343b811ab82b420d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27b791e6f11ec6a343b811ab82b420d3">&#9670;&#160;</a></span>LogHelpMenuContents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wxMaximaFrame::LogHelpMenuContents </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Logs every entry of the Help menu, as wx and (on Windows) the OS see it. </p>
+<p>On a Windows nightly the "Show help in the sidebar" entry was missing although the Edge backend was reported usable at the very moment the entry is added. This shows whether wx never got the entry or Windows lost it. </p>
 
 </div>
 </div>
@@ -723,6 +776,26 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_roundedMatrixPa
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a31e164bfb41b1d2bf25ebf51581a70a7" name="a31e164bfb41b1d2bf25ebf51581a70a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31e164bfb41b1d2bf25ebf51581a70a7">&#9670;&#160;</a></span>UpdateHelpMenuChecks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wxMaximaFrame::UpdateHelpMenuChecks </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Check the Help menu's radio items that match the configuration. </p>
+<p>Covers where help is shown and whether <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> answers ?, ?? and describe() on the console. Called when the menu is built, after the options dialog was closed and when <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> reports a new output_format_for_help. </p>
 
 </div>
 </div>

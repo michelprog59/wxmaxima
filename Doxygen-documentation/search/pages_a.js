@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['wxmaxima_0',['wxMaxima',['../index.html',1,'']]],
-  ['wxmaxima_1',['WxMaxima',['../md_README.html',1,'']]],
-  ['wxmaxima_20accessibility_20audit_2',['wxMaxima accessibility audit',['../md_ACCESSIBILITY.html',1,'']]],
-  ['wxmaxima_20release_20checklist_3',['wxMaxima Release Checklist',['../md_ReleaseChecklist.html',1,'']]],
-  ['wxmaxima_27s_20translations_4',['wxMaxima&apos;s Translations',['../md_locales_README.html',1,'']]]
+  ['pag_5fexample_0',['pag_example',['../pag_example.html',1,'']]],
+  ['parser_20fuzzers_1',['Parser fuzzers',['../md_test_fuzz_README.html',1,'']]],
+  ['project_20instructions_2',['Project Instructions',['../md_AGENTS.html',1,'']]],
+  ['project_20instructions_20for_20claude_20code_3',['Project instructions for Claude Code',['../md_CLAUDE.html',1,'']]]
 ];

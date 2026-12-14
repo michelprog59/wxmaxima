@@ -70,7 +70,6 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Data Structures</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
@@ -84,11 +83,6 @@ $(function() {
 
 <p><code>#include &lt;<a class="el" href="Image_8h_source.html">Image.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-Data Structures</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage_1_1WxmxStream.html">WxmxStream</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:aa66fcc260d334a93ab2186636f78fc5b"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#aa66fcc260d334a93ab2186636f78fc5b">LoadFailureKind</a> { <b>None</b>
@@ -112,9 +106,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5914663cd2c7958ef99bad1c8d0b4a7c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a5914663cd2c7958ef99bad1c8d0b4a7c">Image</a> (<a class="el" href="classConfiguration.html">Configuration</a> *config, const wxBitmap &amp;bitmap)</td></tr>
 <tr class="memdesc:a5914663cd2c7958ef99bad1c8d0b4a7c"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> constructor that loads a bitmap.  <br /></td></tr>
 <tr class="separator:a5914663cd2c7958ef99bad1c8d0b4a7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6519b2226f7e52d8ea2a57d40b7949c3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a6519b2226f7e52d8ea2a57d40b7949c3">Image</a> (<a class="el" href="classConfiguration.html">Configuration</a> *config, const wxString &amp;image, const wxString &amp;wxmxFile, bool remove=true)</td></tr>
-<tr class="memdesc:a6519b2226f7e52d8ea2a57d40b7949c3"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> constructor that loads an image.  <br /></td></tr>
-<tr class="separator:a6519b2226f7e52d8ea2a57d40b7949c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0073e83d189bdead3b1d48209cf0b3e6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a0073e83d189bdead3b1d48209cf0b3e6">Image</a> (<a class="el" href="classConfiguration.html">Configuration</a> *config, const wxString &amp;image, const <a class="el" href="classAttachmentSource.html">AttachmentSource</a> &amp;attachments, bool remove=true)</td></tr>
+<tr class="memdesc:a0073e83d189bdead3b1d48209cf0b3e6"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> constructor that loads an image.  <br /></td></tr>
+<tr class="separator:a0073e83d189bdead3b1d48209cf0b3e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8fe4e9afe10f38133b5ba743a8b4ddb1"><td class="memItemLeft" align="right" valign="top"><a id="a8fe4e9afe10f38133b5ba743a8b4ddb1" name="a8fe4e9afe10f38133b5ba743a8b4ddb1"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>Image</b> (<a class="el" href="classConfiguration.html">Configuration</a> *config, const <a class="el" href="classImage.html">Image</a> &amp;image)</td></tr>
 <tr class="separator:a8fe4e9afe10f38133b5ba743a8b4ddb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -143,18 +137,36 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>GenerateInvalidBitmap
 <a class="el" href="classImage.html#aa66fcc260d334a93ab2186636f78fc5b">LoadFailureKind</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetLoadFailureKind</b> () const</td></tr>
 <tr class="memdesc:a777e5847d982db8cc939c89a455fe9b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks until this image's background load task (if any) has finished, then reports why it ended up invalid, if it did. Reflects only the CURRENT state &ndash; an image that failed once but was then reloaded successfully (e.g. a stale embedded copy later replaced by a fresh evaluation) reports LoadFailureKind::None. <br /></td></tr>
 <tr class="separator:a777e5847d982db8cc939c89a455fe9b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0dbad9d2fc36a7c035e7a067f352d8a4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a0dbad9d2fc36a7c035e7a067f352d8a4">GnuplotSource</a> (wxString gnuplotFilename, wxString dataFilename, const wxString &amp;wxmxFile=wxEmptyString)</td></tr>
-<tr class="memdesc:a0dbad9d2fc36a7c035e7a067f352d8a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the name of the gnuplot source and data file of this image.  <br /></td></tr>
-<tr class="separator:a0dbad9d2fc36a7c035e7a067f352d8a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae4ca9ced3889fdb12d0e659ea813fd91"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#ae4ca9ced3889fdb12d0e659ea813fd91">CompressedGnuplotSource</a> (wxString gnuplotFilename, wxString dataFilename, const wxString &amp;wxmxFile=wxEmptyString)</td></tr>
-<tr class="memdesc:ae4ca9ced3889fdb12d0e659ea813fd91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the compressed gnuplot source and data file for this image.  <br /></td></tr>
-<tr class="separator:ae4ca9ced3889fdb12d0e659ea813fd91"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa3f5c29ba7b8e13774925f30e3a1e68d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#aa3f5c29ba7b8e13774925f30e3a1e68d">GnuplotSource</a> (const wxString &amp;gnuplotFilename, const wxString &amp;dataFilename, const <a class="el" href="classAttachmentSource.html">AttachmentSource</a> &amp;attachments={})</td></tr>
+<tr class="memdesc:aa3f5c29ba7b8e13774925f30e3a1e68d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the name of the gnuplot source and data file of this image.  <br /></td></tr>
+<tr class="separator:aa3f5c29ba7b8e13774925f30e3a1e68d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5be426522e4d4dc0bfaa7468ee34acd1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a5be426522e4d4dc0bfaa7468ee34acd1">CompressedGnuplotSource</a> (wxString gnuplotFilename, wxString dataFilename, const <a class="el" href="classAttachmentSource.html">AttachmentSource</a> &amp;attachments={})</td></tr>
+<tr class="memdesc:a5be426522e4d4dc0bfaa7468ee34acd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the compressed gnuplot source and data file for this image.  <br /></td></tr>
+<tr class="separator:a5be426522e4d4dc0bfaa7468ee34acd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a299156259e50c7a78733a252e1ed36bc"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a299156259e50c7a78733a252e1ed36bc">GnuplotSource</a> ()</td></tr>
 <tr class="memdesc:a299156259e50c7a78733a252e1ed36bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the gnuplot source file name of this image.  <br /></td></tr>
 <tr class="separator:a299156259e50c7a78733a252e1ed36bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae215879f7fdb14b9277fd9ca69227b98"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#ae215879f7fdb14b9277fd9ca69227b98">GnuplotData</a> ()</td></tr>
 <tr class="memdesc:ae215879f7fdb14b9277fd9ca69227b98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the gnuplot data file name of this image.  <br /></td></tr>
 <tr class="separator:ae215879f7fdb14b9277fd9ca69227b98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a378f0d3cef5793681b6bcc0e5fb9d478"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a378f0d3cef5793681b6bcc0e5fb9d478">GnuplotSourceName</a> ()</td></tr>
+<tr class="memdesc:a378f0d3cef5793681b6bcc0e5fb9d478"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name the gnuplot source is saved under in a .wxmx.  <br /></td></tr>
+<tr class="separator:a378f0d3cef5793681b6bcc0e5fb9d478"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb574bca45472ee27c849613ada3b6ff"><td class="memItemLeft" align="right" valign="top"><a id="acb574bca45472ee27c849613ada3b6ff" name="acb574bca45472ee27c849613ada3b6ff"></a>
+wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GnuplotDataName</b> ()</td></tr>
+<tr class="memdesc:acb574bca45472ee27c849613ada3b6ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name the gnuplot data is saved under in a .wxmx, see <a class="el" href="classImage.html#a378f0d3cef5793681b6bcc0e5fb9d478" title="The name the gnuplot source is saved under in a .wxmx.">GnuplotSourceName()</a> <br /></td></tr>
+<tr class="separator:acb574bca45472ee27c849613ada3b6ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25159b73f98b8933a2abe9901ddda5d5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#a25159b73f98b8933a2abe9901ddda5d5">GnuplotSourceFromWorksheet</a> () const</td></tr>
+<tr class="memdesc:a25159b73f98b8933a2abe9901ddda5d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the gnuplot source came from a worksheet, not from our <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>.  <br /></td></tr>
+<tr class="separator:a25159b73f98b8933a2abe9901ddda5d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9bb89b99749274357e448963137e6cd0"><td class="memItemLeft" align="right" valign="top"><a id="a9bb89b99749274357e448963137e6cd0" name="a9bb89b99749274357e448963137e6cd0"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GnuplotSourceNeedsApproval</b> () const</td></tr>
+<tr class="memdesc:a9bb89b99749274357e448963137e6cd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the gnuplot source is from a worksheet and the user hasn't OK'd running it. <br /></td></tr>
+<tr class="separator:a9bb89b99749274357e448963137e6cd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab75141d38f8063724dc7298b313ae1a7"><td class="memItemLeft" align="right" valign="top"><a id="ab75141d38f8063724dc7298b313ae1a7" name="ab75141d38f8063724dc7298b313ae1a7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ApproveGnuplotSource</b> ()</td></tr>
+<tr class="memdesc:ab75141d38f8063724dc7298b313ae1a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The user agreed to run this image's gnuplot source. <br /></td></tr>
+<tr class="separator:ab75141d38f8063724dc7298b313ae1a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a415793dbfa4ec00d1baeb3008ab7124d"><td class="memItemLeft" align="right" valign="top"><a id="a415793dbfa4ec00d1baeb3008ab7124d" name="a415793dbfa4ec00d1baeb3008ab7124d"></a>
 const wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>GetGnuplotSource</b> ()</td></tr>
 <tr class="memdesc:a415793dbfa4ec00d1baeb3008ab7124d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the gnuplot source of this image. <br /></td></tr>
@@ -172,6 +184,10 @@ const wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>GetCo
 <tr class="memitem:ae792e58c167f0210ba8dd3289f46eff4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#ae792e58c167f0210ba8dd3289f46eff4">ClearCache</a> ()</td></tr>
 <tr class="memdesc:ae792e58c167f0210ba8dd3289f46eff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Temporarily forget the scaled image in order to save memory.  <br /></td></tr>
 <tr class="separator:ae792e58c167f0210ba8dd3289f46eff4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa037d990c0708222b49afcd2548bc8d7"><td class="memItemLeft" align="right" valign="top"><a id="aa037d990c0708222b49afcd2548bc8d7" name="aa037d990c0708222b49afcd2548bc8d7"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HoldsSvgRendering</b> () const</td></tr>
+<tr class="memdesc:aa037d990c0708222b49afcd2548bc8d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">True while this SVG image keeps its parsed document and a rendering in memory. <br /></td></tr>
+<tr class="separator:aa037d990c0708222b49afcd2548bc8d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6582ffbd6da1b300a79e002aceac11f6"><td class="memItemLeft" align="right" valign="top"><a id="a6582ffbd6da1b300a79e002aceac11f6" name="a6582ffbd6da1b300a79e002aceac11f6"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetExtension</b> () const</td></tr>
 <tr class="memdesc:a6582ffbd6da1b300a79e002aceac11f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the file name extension of the current image. <br /></td></tr>
@@ -192,14 +208,28 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMaxWidth</b> (doub
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMaxHeight</b> (double height)</td></tr>
 <tr class="memdesc:aca41489b28cfd2034b1e8f62df10a925"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the maximum height this image shall be displayed with. <br /></td></tr>
 <tr class="separator:aca41489b28cfd2034b1e8f62df10a925"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae96665c6cadd34219c8256c73b4f8166"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#ae96665c6cadd34219c8256c73b4f8166">GetUserScale</a> () const</td></tr>
+<tr class="memdesc:ae96665c6cadd34219c8256c73b4f8166"><td class="mdescLeft">&#160;</td><td class="mdescRight">The factor the user wants this image displayed larger or smaller with.  <br /></td></tr>
+<tr class="separator:ae96665c6cadd34219c8256c73b4f8166"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada04e46b98fbe9f97bb488526a3961aa"><td class="memItemLeft" align="right" valign="top"><a id="ada04e46b98fbe9f97bb488526a3961aa" name="ada04e46b98fbe9f97bb488526a3961aa"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetUserScale</b> (double scale)</td></tr>
+<tr class="memdesc:ada04e46b98fbe9f97bb488526a3961aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the factor <a class="el" href="classImage.html#ae96665c6cadd34219c8256c73b4f8166" title="The factor the user wants this image displayed larger or smaller with.">GetUserScale()</a> returns; values &lt;= 0 are ignored. <br /></td></tr>
+<tr class="separator:ada04e46b98fbe9f97bb488526a3961aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5fe15d8edfe70a39f3b2f335730340b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#ab5fe15d8edfe70a39f3b2f335730340b">GetFitToWindow</a> () const</td></tr>
+<tr class="memdesc:ab5fe15d8edfe70a39f3b2f335730340b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this image shrunk to fit into the window?  <br /></td></tr>
+<tr class="separator:ab5fe15d8edfe70a39f3b2f335730340b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addd4d5440d1762b64c9795d2f2b07c98"><td class="memItemLeft" align="right" valign="top"><a id="addd4d5440d1762b64c9795d2f2b07c98" name="addd4d5440d1762b64c9795d2f2b07c98"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetFitToWindow</b> (bool fit)</td></tr>
+<tr class="memdesc:addd4d5440d1762b64c9795d2f2b07c98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets what <a class="el" href="classImage.html#ab5fe15d8edfe70a39f3b2f335730340b" title="Is this image shrunk to fit into the window?">GetFitToWindow()</a> returns. <br /></td></tr>
+<tr class="separator:addd4d5440d1762b64c9795d2f2b07c98"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a07e9f48042ddd9004c24c3ff9e899094"><td class="memItemLeft" align="right" valign="top"><a id="a07e9f48042ddd9004c24c3ff9e899094" name="a07e9f48042ddd9004c24c3ff9e899094"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>LoadImage</b> (const wxBitmap &amp;bitmap)</td></tr>
 <tr class="memdesc:a07e9f48042ddd9004c24c3ff9e899094"><td class="mdescLeft">&#160;</td><td class="mdescRight">"Loads" an image from a bitmap <br /></td></tr>
 <tr class="separator:a07e9f48042ddd9004c24c3ff9e899094"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acae076f38a3cc665ee359de784b8177c"><td class="memItemLeft" align="right" valign="top"><a id="acae076f38a3cc665ee359de784b8177c" name="acae076f38a3cc665ee359de784b8177c"></a>
-wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>ToImageFile</b> (wxString filename)</td></tr>
-<tr class="memdesc:acae076f38a3cc665ee359de784b8177c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves the image in its original form, or as .png if it originates in a bitmap. <br /></td></tr>
-<tr class="separator:acae076f38a3cc665ee359de784b8177c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae37a4bcd369b8f764b3a6aa615338e75"><td class="memItemLeft" align="right" valign="top"><a id="ae37a4bcd369b8f764b3a6aa615338e75" name="ae37a4bcd369b8f764b3a6aa615338e75"></a>
+wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>ToImageFile</b> (const wxString &amp;filename)</td></tr>
+<tr class="memdesc:ae37a4bcd369b8f764b3a6aa615338e75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves the image in its original form, or as .png if it originates in a bitmap. <br /></td></tr>
+<tr class="separator:ae37a4bcd369b8f764b3a6aa615338e75"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae0069b9dc77158a097750c2328364ecd"><td class="memItemLeft" align="right" valign="top"><a id="ae0069b9dc77158a097750c2328364ecd" name="ae0069b9dc77158a097750c2328364ecd"></a>
 wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><b>GetBitmap</b> (double scale=1.0)</td></tr>
 <tr class="memdesc:ae0069b9dc77158a097750c2328364ecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the bitmap being displayed with custom scale. <br /></td></tr>
@@ -208,6 +238,9 @@ wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><b>GetBitmap</b> (do
 wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><b>GetUnscaledBitmap</b> ()</td></tr>
 <tr class="memdesc:ae449235a45e803d3968abf1758aac5d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the image in its unscaled form. <br /></td></tr>
 <tr class="separator:ae449235a45e803d3968abf1758aac5d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec89599aad0ec10696e2a25e426b44b7"><td class="memItemLeft" align="right" valign="top">wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImage.html#aec89599aad0ec10696e2a25e426b44b7">BitmapAt</a> (wxSize size)</td></tr>
+<tr class="memdesc:aec89599aad0ec10696e2a25e426b44b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The image rendered at exactly this size, in pixels.  <br /></td></tr>
+<tr class="separator:aec89599aad0ec10696e2a25e426b44b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a08f7fedb1da68d6fae615474e7d57197"><td class="memItemLeft" align="right" valign="top"><a id="a08f7fedb1da68d6fae615474e7d57197" name="a08f7fedb1da68d6fae615474e7d57197"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>Recalculate</b> (double scale=1.0)</td></tr>
 <tr class="memdesc:a08f7fedb1da68d6fae615474e7d57197"><td class="mdescLeft">&#160;</td><td class="mdescRight">Can be called to specify a specific scale. <br /></td></tr>
@@ -234,10 +267,6 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasGnuplotSource</b> 
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a705e57f7d6439e9b2917795f3946c685"><td class="memItemLeft" align="right" valign="top"><a id="a705e57f7d6439e9b2917795f3946c685" name="a705e57f7d6439e9b2917795f3946c685"></a>
-static wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><b>RGBA2wxBitmap</b> (const unsigned char imgdata[], const int &amp;width, const int &amp;height)</td></tr>
-<tr class="memdesc:a705e57f7d6439e9b2917795f3946c685"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts rgba data to a wxBitmap. <br /></td></tr>
-<tr class="separator:a705e57f7d6439e9b2917795f3946c685"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d9a399068ca20e7111578e274d3296d"><td class="memItemLeft" align="right" valign="top"><a id="a4d9a399068ca20e7111578e274d3296d" name="a4d9a399068ca20e7111578e274d3296d"></a>
 static const wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetBadImageToolTip</b> ()</td></tr>
 <tr class="memdesc:a4d9a399068ca20e7111578e274d3296d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The tooltip to use wherever an image that's not Ok is shown. <br /></td></tr>
@@ -246,6 +275,10 @@ static const wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetB
 static bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSafePath</b> (const wxString &amp;path)</td></tr>
 <tr class="memdesc:aa9203329d64e99ec87c0ac2640818f25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the path is in a safe (temporary) directory for deletion. <br /></td></tr>
 <tr class="separator:aa9203329d64e99ec87c0ac2640818f25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bb7bd32c579192493aabb91be3179a3"><td class="memItemLeft" align="right" valign="top"><a id="a3bb7bd32c579192493aabb91be3179a3" name="a3bb7bd32c579192493aabb91be3179a3"></a>
+static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GnuplotQuoted</b> (wxString path)</td></tr>
+<tr class="memdesc:a3bb7bd32c579192493aabb91be3179a3"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> file name as a single-quoted gnuplot string. <br /></td></tr>
+<tr class="separator:a3bb7bd32c579192493aabb91be3179a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
@@ -348,8 +381,8 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
 
 </div>
 </div>
-<a id="a6519b2226f7e52d8ea2a57d40b7949c3" name="a6519b2226f7e52d8ea2a57d40b7949c3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6519b2226f7e52d8ea2a57d40b7949c3">&#9670;&#160;</a></span>Image() <span class="overload">[2/2]</span></h2>
+<a id="a0073e83d189bdead3b1d48209cf0b3e6" name="a0073e83d189bdead3b1d48209cf0b3e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0073e83d189bdead3b1d48209cf0b3e6">&#9670;&#160;</a></span>Image() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -369,8 +402,8 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const wxString &amp;&#160;</td>
-          <td class="paramname"><em>wxmxFile</em>, </td>
+          <td class="paramtype">const <a class="el" href="classAttachmentSource.html">AttachmentSource</a> &amp;&#160;</td>
+          <td class="paramname"><em>attachments</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -391,7 +424,7 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
   <table class="params">
     <tr><td class="paramname">config</td><td>The pointer to the current configuration storage for the worksheet </td></tr>
     <tr><td class="paramname">image</td><td>The name of the file </td></tr>
-    <tr><td class="paramname">wxmxFile</td><td>The wxmx file to load it from. Empty when loading from a standalone file from the filesystem. </td></tr>
+    <tr><td class="paramname">attachments</td><td>Where to load it from: a .wxmx file, the attachments of a self-contained XML document, or empty for the file system. </td></tr>
     <tr><td class="paramname">remove</td><td>true = Delete the file after loading it </td></tr>
   </table>
   </dd>
@@ -400,6 +433,27 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="aec89599aad0ec10696e2a25e426b44b7" name="aec89599aad0ec10696e2a25e426b44b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec89599aad0ec10696e2a25e426b44b7">&#9670;&#160;</a></span>BitmapAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxBitmap Image::BitmapAt </td>
+          <td>(</td>
+          <td class="paramtype">wxSize&#160;</td>
+          <td class="paramname"><em>size</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The image rendered at exactly this size, in pixels. </p>
+<p>An SVG image is rendered at that size, so it stays sharp however large it is; any other image is decoded and rescaled with high quality. Keeps an alpha channel. Doesn't touch the cached bitmap <a class="el" href="classImage.html#ae0069b9dc77158a097750c2328364ecd" title="Returns the bitmap being displayed with custom scale.">GetBitmap()</a> returns, nor use the configuration, so an image used only for this (the plot viewer's) doesn't depend on the worksheet's layout at all. An invalid bitmap if the image can't be rendered or size is empty. </p>
+
+</div>
+</div>
 <a id="ae792e58c167f0210ba8dd3289f46eff4" name="ae792e58c167f0210ba8dd3289f46eff4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae792e58c167f0210ba8dd3289f46eff4">&#9670;&#160;</a></span>ClearCache()</h2>
 
@@ -428,8 +482,8 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
 
 </div>
 </div>
-<a id="ae4ca9ced3889fdb12d0e659ea813fd91" name="ae4ca9ced3889fdb12d0e659ea813fd91"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae4ca9ced3889fdb12d0e659ea813fd91">&#9670;&#160;</a></span>CompressedGnuplotSource()</h2>
+<a id="a5be426522e4d4dc0bfaa7468ee34acd1" name="a5be426522e4d4dc0bfaa7468ee34acd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5be426522e4d4dc0bfaa7468ee34acd1">&#9670;&#160;</a></span>CompressedGnuplotSource()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -449,8 +503,8 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const wxString &amp;&#160;</td>
-          <td class="paramname"><em>wxmxFile</em> = <code>wxEmptyString</code>&#160;</td>
+          <td class="paramtype">const <a class="el" href="classAttachmentSource.html">AttachmentSource</a> &amp;&#160;</td>
+          <td class="paramname"><em>attachments</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -461,6 +515,62 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
 </div><div class="memdoc">
 
 <p>Loads the compressed gnuplot source and data file for this image. </p>
+
+</div>
+</div>
+<a id="ab5fe15d8edfe70a39f3b2f335730340b" name="ab5fe15d8edfe70a39f3b2f335730340b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5fe15d8edfe70a39f3b2f335730340b">&#9670;&#160;</a></span>GetFitToWindow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Image::GetFitToWindow </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Is this image shrunk to fit into the window? </p>
+<p>false for a plot made with wxplot_scale:'native, which is then shown at the size wxplot_size asked gnuplot for, even if that is wider than the window: The way to get a wide waveform with readable text. </p>
+
+</div>
+</div>
+<a id="ae96665c6cadd34219c8256c73b4f8166" name="ae96665c6cadd34219c8256c73b4f8166"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae96665c6cadd34219c8256c73b4f8166">&#9670;&#160;</a></span>GetUserScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Image::GetUserScale </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The factor the user wants this image displayed larger or smaller with. </p>
+<p>Set from the variable wxplot_scale for plots. It applies after the image has been shrunk to fit the window, so a factor above 1 makes a plot wider than the window, if that is what the user asked for. </p>
 
 </div>
 </div>
@@ -501,13 +611,13 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
 </div><div class="memdoc">
 
 <p>Returns the gnuplot source file name of this image. </p>
-<p>If maxima has deleted the temporary file in the meantime or if it comes from a .wxmx file and has never been created from maxima the file is created by this function.</p>
+<p>If maxima has deleted the temporary file in the meantime or if it comes from a worksheet (a .wxmx, .xml or the clipboard) the file is created by this function, under a fresh name in <a class="el" href="classDirstructure.html#aadfdb1d5fe95c1ac569c175ef55b4e3c" title="A directory only this user can enter, for wxMaxima&#39;s throwaway files.">Dirstructure::PrivateTempDir()</a>. The name a worksheet gives is never used as a path: it could name any file.</p>
 <p>If the file cannot be created (for example if no gnuplot source exists/ is known) this function returns wxEmptyString. </p>
 
 </div>
 </div>
-<a id="a0dbad9d2fc36a7c035e7a067f352d8a4" name="a0dbad9d2fc36a7c035e7a067f352d8a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0dbad9d2fc36a7c035e7a067f352d8a4">&#9670;&#160;</a></span>GnuplotSource() <span class="overload">[2/2]</span></h2>
+<a id="aa3f5c29ba7b8e13774925f30e3a1e68d" name="aa3f5c29ba7b8e13774925f30e3a1e68d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3f5c29ba7b8e13774925f30e3a1e68d">&#9670;&#160;</a></span>GnuplotSource() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -515,20 +625,20 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
         <tr>
           <td class="memname">void Image::GnuplotSource </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
           <td class="paramname"><em>gnuplotFilename</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
           <td class="paramname"><em>dataFilename</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const wxString &amp;&#160;</td>
-          <td class="paramname"><em>wxmxFile</em> = <code>wxEmptyString</code>&#160;</td>
+          <td class="paramtype">const <a class="el" href="classAttachmentSource.html">AttachmentSource</a> &amp;&#160;</td>
+          <td class="paramname"><em>attachments</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -540,6 +650,54 @@ wxMemoryBuffer&#160;</td><td class="memItemRight" valign="bottom"><b>m_compresse
 
 <p>Sets the name of the gnuplot source and data file of this image. </p>
 <p>Causes the files to be cached if they are not way too long; As the files are text-only they profit from being compressed and are stored in the memory in their compressed form. </p>
+
+</div>
+</div>
+<a id="a25159b73f98b8933a2abe9901ddda5d5" name="a25159b73f98b8933a2abe9901ddda5d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25159b73f98b8933a2abe9901ddda5d5">&#9670;&#160;</a></span>GnuplotSourceFromWorksheet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Image::GnuplotSourceFromWorksheet </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True if the gnuplot source came from a worksheet, not from our <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>. </p>
+<p><a class="el" href="classA.html">A</a> worksheet can come from anybody, and running its gnuplot source can run any program: gnuplot has system() and friends. </p>
+
+</div>
+</div>
+<a id="a378f0d3cef5793681b6bcc0e5fb9d478" name="a378f0d3cef5793681b6bcc0e5fb9d478"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a378f0d3cef5793681b6bcc0e5fb9d478">&#9670;&#160;</a></span>GnuplotSourceName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Image::GnuplotSourceName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The name the gnuplot source is saved under in a .wxmx. </p>
+<p>Its file name without the directory, or an empty string if there is no gnuplot source. Unlike <a class="el" href="classImage.html#a299156259e50c7a78733a252e1ed36bc" title="Returns the gnuplot source file name of this image.">GnuplotSource()</a> it creates no file. </p>
 
 </div>
 </div>

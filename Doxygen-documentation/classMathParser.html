@@ -85,6 +85,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad10265ea446b1b75a90c7222fd1fe2a7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMathParser.html#ad10265ea446b1b75a90c7222fd1fe2a7">MathParser</a> (<a class="el" href="classConfiguration.html">Configuration</a> *cfg, const wxString &amp;zipfile={})</td></tr>
 <tr class="memdesc:ad10265ea446b1b75a90c7222fd1fe2a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constructor.  <br /></td></tr>
 <tr class="separator:ad10265ea446b1b75a90c7222fd1fe2a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf826b9ba27bf0cbbade12abb434aab9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMathParser.html#acf826b9ba27bf0cbbade12abb434aab9">MathParser</a> (<a class="el" href="classConfiguration.html">Configuration</a> *cfg, <a class="el" href="classAttachmentSource.html">AttachmentSource</a> attachments)</td></tr>
+<tr class="memdesc:acf826b9ba27bf0cbbade12abb434aab9"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> parser that reads the images the XML refers to from attachments.  <br /></td></tr>
+<tr class="separator:acf826b9ba27bf0cbbade12abb434aab9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88bcb342d41f0ffcd126cbea77d1dccd"><td class="memItemLeft" align="right" valign="top"><a id="a88bcb342d41f0ffcd126cbea77d1dccd" name="a88bcb342d41f0ffcd126cbea77d1dccd"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>MathParser</b> (const <a class="el" href="classMathParser.html">MathParser</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a88bcb342d41f0ffcd126cbea77d1dccd"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class doesn't have a copy constructor. <br /></td></tr>
@@ -111,6 +114,9 @@ std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt;&#160;</td>
 <tr class="memitem:ada9933a31dc21e8f29ee149ca5d655a2"><td class="memItemLeft" align="right" valign="top"><a id="ada9933a31dc21e8f29ee149ca5d655a2" name="ada9933a31dc21e8f29ee149ca5d655a2"></a>
 std::unique_ptr&lt; <a class="el" href="classGroupCell.html">GroupCell</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateTreeFromXMLNode</b> (wxXmlNode *xmlcells)</td></tr>
 <tr class="separator:ada9933a31dc21e8f29ee149ca5d655a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33dc6d45501d128e16260008188e6b66"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMathParser.html#a33dc6d45501d128e16260008188e6b66">ParsesMaximaOutput</a> () const</td></tr>
+<tr class="memdesc:a33dc6d45501d128e16260008188e6b66"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if this parser reads what <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> sends, not a worksheet.  <br /></td></tr>
+<tr class="separator:a33dc6d45501d128e16260008188e6b66"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad0fbc23e1d108a73e2718893fb7bf7e2"><td class="memItemLeft" align="right" valign="top"><a id="ad0fbc23e1d108a73e2718893fb7bf7e2" name="ad0fbc23e1d108a73e2718893fb7bf7e2"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetGroup</b> (<a class="el" href="classGroupCell.html">GroupCell</a> *<a class="el" href="ToolBarSections_8cpp.html#a0242027ec3331f3d5793c42d21b6f4e1">group</a>)</td></tr>
 <tr class="memdesc:ad0fbc23e1d108a73e2718893fb7bf7e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the group the newly parsed cells are provided with. <br /></td></tr>
@@ -121,7 +127,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetGroup</b> (<a clas
 <p>The xml representation of a cell tree can be found in the file contents.xml inside a wxmx file </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad10265ea446b1b75a90c7222fd1fe2a7" name="ad10265ea446b1b75a90c7222fd1fe2a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad10265ea446b1b75a90c7222fd1fe2a7">&#9670;&#160;</a></span>MathParser()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad10265ea446b1b75a90c7222fd1fe2a7">&#9670;&#160;</a></span>MathParser() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -159,7 +165,66 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetGroup</b> (<a clas
 
 </div>
 </div>
+<a id="acf826b9ba27bf0cbbade12abb434aab9" name="acf826b9ba27bf0cbbade12abb434aab9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf826b9ba27bf0cbbade12abb434aab9">&#9670;&#160;</a></span>MathParser() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MathParser::MathParser </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classConfiguration.html">Configuration</a> *&#160;</td>
+          <td class="paramname"><em>cfg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classAttachmentSource.html">AttachmentSource</a>&#160;</td>
+          <td class="paramname"><em>attachments</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="classA.html">A</a> parser that reads the images the XML refers to from attachments. </p>
+<p>See <a class="el" href="classAttachmentSource.html" title="The files a worksheet&#39;s XML refers to by name.">AttachmentSource</a>; Format::TreeFromXMLDocument() uses this for the self-contained XML on the clipboard. </p>
+
+</div>
+</div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a33dc6d45501d128e16260008188e6b66" name="a33dc6d45501d128e16260008188e6b66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33dc6d45501d128e16260008188e6b66">&#9670;&#160;</a></span>ParsesMaximaOutput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MathParser::ParsesMaximaOutput </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True if this parser reads what <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> sends, not a worksheet. </p>
+<p><a class="el" href="classA.html">A</a> worksheet (a .wxmx, a .xml or the XML on the clipboard) always comes with its attachments, even if there are none, while <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s output names files on disk. Only <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s output may ask for anything that touches the file system beyond reading: a worksheet can come from anybody. </p>
+
+</div>
+</div>
 <a id="a472798e1fff3d144609718dafc965378" name="a472798e1fff3d144609718dafc965378"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a472798e1fff3d144609718dafc965378">&#9670;&#160;</a></span>SetUserLabel()</h2>
 

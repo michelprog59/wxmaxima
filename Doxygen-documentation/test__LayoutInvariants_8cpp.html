@@ -88,6 +88,7 @@ $(function() {
 <code>#include &lt;wx/dcmemory.h&gt;</code><br />
 <code>#include &lt;wx/frame.h&gt;</code><br />
 <code>#include &lt;wx/log.h&gt;</code><br />
+<code>#include &lt;wx/filename.h&gt;</code><br />
 <code>#include &quot;Configuration.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="MathParser_8h_source.html">MathParser.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Worksheet_8h_source.html">worksheet/Worksheet.h</a>&quot;</code><br />
@@ -97,6 +98,7 @@ $(function() {
 <code>#include &quot;cells/LongNumberCell.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="ProductCell_8h_source.html">cells/ProductCell.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="SetCell_8h_source.html">cells/SetCell.h</a>&quot;</code><br />
+<code>#include &quot;cells/ImgCellBase.h&quot;</code><br />
 <code>#include &quot;cells/MatrixScrollHost.h&quot;</code><br />
 <code>#include &quot;worksheet/MatrixScrollbars.h&quot;</code><br />
 <code>#include &lt;wx/region.h&gt;</code><br />
@@ -158,6 +160,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a88ba82e49ed6f5e204a0be7ae89faff9"><td class="memItemLeft" align="right" valign="top"><a id="a88ba82e49ed6f5e204a0be7ae89faff9" name="a88ba82e49ed6f5e204a0be7ae89faff9"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A <a class="el" href="classProductCell.html">ProductCell</a> positions its symbol/limits/base and breaks up with the right command name&quot;)</td></tr>
 <tr class="separator:a88ba82e49ed6f5e204a0be7ae89faff9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a094b5588ab8942c1ba25154ce5375fc6"><td class="memItemLeft" align="right" valign="top"><a id="a094b5588ab8942c1ba25154ce5375fc6" name="a094b5588ab8942c1ba25154ce5375fc6"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A linear power has no gap between its caret and its exponent&quot;)</td></tr>
+<tr class="separator:a094b5588ab8942c1ba25154ce5375fc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6653b6a40dc7ecfa91d5b4f1ad8abf2d"><td class="memItemLeft" align="right" valign="top"><a id="a6653b6a40dc7ecfa91d5b4f1ad8abf2d" name="a6653b6a40dc7ecfa91d5b4f1ad8abf2d"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Output numbers get gaps between their digit groups, on screen only (GH #192)&quot;)</td></tr>
 <tr class="separator:a6653b6a40dc7ecfa91d5b4f1ad8abf2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -173,6 +178,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ab2309d0127c5e71769fc50a4f4900e5e"><td class="memItemLeft" align="right" valign="top"><a id="ab2309d0127c5e71769fc50a4f4900e5e" name="ab2309d0127c5e71769fc50a4f4900e5e"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A matrix too large for the window can scroll in a viewport&quot;)</td></tr>
 <tr class="separator:ab2309d0127c5e71769fc50a4f4900e5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa064d9bda56e25fd88a1c4f586b37548"><td class="memItemLeft" align="right" valign="top"><a id="aa064d9bda56e25fd88a1c4f586b37548" name="aa064d9bda56e25fd88a1c4f586b37548"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A scrolled matrix draws an entry that starts left of the worksheet&quot;)</td></tr>
+<tr class="separator:aa064d9bda56e25fd88a1c4f586b37548"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad8f7e1eb84cdf88bef4e2301ed48190b"><td class="memItemLeft" align="right" valign="top"><a id="ad8f7e1eb84cdf88bef4e2301ed48190b" name="ad8f7e1eb84cdf88bef4e2301ed48190b"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;An oversized matrix nested in another one&quot;)</td></tr>
 <tr class="separator:ad8f7e1eb84cdf88bef4e2301ed48190b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -203,6 +211,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a5f49898d34b17a1fc888d29678579d7d"><td class="memItemLeft" align="right" valign="top"><a id="a5f49898d34b17a1fc888d29678579d7d" name="a5f49898d34b17a1fc888d29678579d7d"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A hidden multiplication sign at a line break is drawn (GH #2263)&quot;)</td></tr>
 <tr class="separator:a5f49898d34b17a1fc888d29678579d7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a954300bb531deb80b9ebd4097a492024"><td class="memItemLeft" align="right" valign="top"><a id="a954300bb531deb80b9ebd4097a492024" name="a954300bb531deb80b9ebd4097a492024"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A plot's scale attribute reaches the image and survives ToXML()&quot;)</td></tr>
+<tr class="separator:a954300bb531deb80b9ebd4097a492024"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c04138a5bfe5d72780bb7e82a18e627"><td class="memItemLeft" align="right" valign="top"><a id="a3c04138a5bfe5d72780bb7e82a18e627" name="a3c04138a5bfe5d72780bb7e82a18e627"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>main</b> (int argc, char **argv)</td></tr>
 <tr class="separator:a3c04138a5bfe5d72780bb7e82a18e627"><td class="memSeparator" colspan="2">&#160;</td></tr>

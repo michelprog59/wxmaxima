@@ -83,7 +83,8 @@ $(function() {
 
 <p>This file declares the class <a class="el" href="classwxMaxima.html">wxMaxima</a> that contains most of the program's logic.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;BuildConfig.h&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="PdfExport_8h_source.html">graphical_io/PdfExport.h</a>&quot;</code><br />
+<code>#include &quot;BuildConfig.h&quot;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &quot;<a class="el" href="wxMaximaFrame_8h_source.html">wxMaximaFrame.h</a>&quot;</code><br />
 <code>#include &quot;WXMXformat.h&quot;</code><br />
@@ -98,6 +99,8 @@ $(function() {
 <code>#include &quot;<a class="el" href="MaximaOutputAppender_8h_source.html">MaximaOutputAppender.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MaximaInterruptChannel_8h_source.html">MaximaInterruptChannel.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Dirstructure_8h_source.html">Dirstructure.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="FileOpenKind_8h_source.html">FileOpenKind.h</a>&quot;</code><br />
+<code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;wx/socket.h&gt;</code><br />
 <code>#include &lt;wx/config.h&gt;</code><br />
 <code>#include &lt;wx/process.h&gt;</code><br />
@@ -108,6 +111,8 @@ $(function() {
 <code>#include &lt;wx/buffer.h&gt;</code><br />
 <code>#include &lt;wx/power.h&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
+<code>#include &quot;<a class="el" href="Screenshot_8h_source.html">Screenshot.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ScreenshotRecorder_8h_source.html">ScreenshotRecorder.h</a>&quot;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for wxMaxima.h:</div>
@@ -179,8 +184,8 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Apply the chosen light/dark appearance to the native application chrome (menus, toolbars, sidebars, dialogs) via wxApp::SetAppearance(). This call itself is never deferred &ndash; only whether it logs its result immediately is (see logImmediately below); the appearance change has to happen synchronously, before the first top-level window is created. </p>
-<p>No-op before wxWidgets 3.3. On Windows the native chrome only picks up the appearance when this is called during startup, before the first top-level window is created &ndash; so it must run early in MyApp::OnInit() and not only from <a class="el" href="classwxMaxima.html#af2f5e80d2d27151a20ffc5efd641bc4e" title="Is called on start and whenever the configuration changes.">wxMaxima::ConfigChanged()</a> at runtime.</p>
-<p>Returns a plain description of the result, suitable for wxLogMessage(), or an empty string if there's nothing to report. If logImmediately is true (the default), also logs it via wxLogMessage() before returning &ndash; pass false when called before any custom log target has been installed yet (as MyApp::OnInit() must, since it runs before m_logWindow exists), since wxLogMessage() with no custom target falls back to wx's own wxLogGui, which pops up a modal dialog for every message. The caller is then responsible for logging the returned message itself, once a real log target exists. </p>
+<p>No-op before wxWidgets 3.3. On Windows the native chrome only picks up the appearance when this is called during startup, before the first top-level window is created &ndash; so it must run early in <a class="el" href="classMyApp.html#a307eda60ebf119f9b25e9dd07a8ce513">MyApp::OnInit()</a> and not only from <a class="el" href="classwxMaxima.html#af2f5e80d2d27151a20ffc5efd641bc4e" title="Is called on start and whenever the configuration changes.">wxMaxima::ConfigChanged()</a> at runtime.</p>
+<p>Returns a plain description of the result, suitable for wxLogMessage(), or an empty string if there's nothing to report. If logImmediately is true (the default), also logs it via wxLogMessage() before returning &ndash; pass false when called before any custom log target has been installed yet (as <a class="el" href="classMyApp.html#a307eda60ebf119f9b25e9dd07a8ce513">MyApp::OnInit()</a> must, since it runs before m_logWindow exists), since wxLogMessage() with no custom target falls back to wx's own wxLogGui, which pops up a modal dialog for every message. The caller is then responsible for logging the returned message itself, once a real log target exists. </p>
 
 </div>
 </div>

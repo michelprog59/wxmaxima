@@ -72,6 +72,7 @@ $(function() {
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a>  </div>
   <div class="headertitle"><div class="title">FullTestCell Class Reference</div></div>
@@ -153,6 +154,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>BreakLineHere</b> () 
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasHardLineBreak</b> () const</td></tr>
 <tr class="memdesc:a5a5d819c65594c03a045838db113a1eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does this cell begin with a manual linebreak? <br /></td></tr>
 <tr class="separator:a5a5d819c65594c03a045838db113a1eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0d3df506e5cf07153fdf94fbedb1d4a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#aa0d3df506e5cf07153fdf94fbedb1d4a">IsTextContinuation</a> () const</td></tr>
+<tr class="memdesc:aa0d3df506e5cf07153fdf94fbedb1d4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does this cell continue the line of text the cell before it holds?  <br /></td></tr>
+<tr class="separator:aa0d3df506e5cf07153fdf94fbedb1d4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5fc9b5019de78ee13826f00876c2d726"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a5fc9b5019de78ee13826f00876c2d726">IsAtLineBreak</a> () const</td></tr>
 <tr class="memdesc:a5fc9b5019de78ee13826f00876c2d726"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this cell directly before or after a line break <a class="el" href="classCell.html#a81b738e213a8390ed10aefe8d286ce9d" title="Break lines in this list of cells.">BreakLines_List()</a> added?  <br /></td></tr>
 <tr class="separator:a5fc9b5019de78ee13826f00876c2d726"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -171,6 +175,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasHardLineBreak</b> 
 <tr class="memitem:ad3bba95038366ea5bccefa8f76e1571e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ad3bba95038366ea5bccefa8f76e1571e">BreakUp</a> () const</td></tr>
 <tr class="memdesc:ad3bba95038366ea5bccefa8f76e1571e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try to split this command into lines to make it fit on the screen.  <br /></td></tr>
 <tr class="separator:ad3bba95038366ea5bccefa8f76e1571e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53d97c075adcb3d66492bbaa1b8b8d48"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a53d97c075adcb3d66492bbaa1b8b8d48">PageBreakCandidates</a> () const</td></tr>
+<tr class="memdesc:a53d97c075adcb3d66492bbaa1b8b8d48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a printed page may cut through this cell, if anywhere.  <br /></td></tr>
+<tr class="separator:a53d97c075adcb3d66492bbaa1b8b8d48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9a548e6a31266214d7ea370fb913d6e3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a9a548e6a31266214d7ea370fb913d6e3">ContainsRect</a> (const wxRect &amp;sm, bool all=true) const</td></tr>
 <tr class="memdesc:a9a548e6a31266214d7ea370fb913d6e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is a part of this cell inside a certain rectangle?  <br /></td></tr>
 <tr class="separator:a9a548e6a31266214d7ea370fb913d6e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -231,6 +238,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetUUID</b> (const wx
 void&#160;</td><td class="memItemRight" valign="bottom"><b>GenerateUUID</b> ()</td></tr>
 <tr class="memdesc:aba4bda7be8968ebd8329c39ad54679a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates a new UUID for this cell. <br /></td></tr>
 <tr class="separator:aba4bda7be8968ebd8329c39ad54679a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29b921c2bfe452dbe586b286af1ab46e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a29b921c2bfe452dbe586b286af1ab46e">HasRareCellData</a> () const</td></tr>
+<tr class="memdesc:a29b921c2bfe452dbe586b286af1ab46e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this cell carries a UUID or unknown XML attributes.  <br /></td></tr>
+<tr class="separator:a29b921c2bfe452dbe586b286af1ab46e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abf50cf5df8baba2c5441eb36321b5f96"><td class="memItemLeft" align="right" valign="top"><a id="abf50cf5df8baba2c5441eb36321b5f96" name="abf50cf5df8baba2c5441eb36321b5f96"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetExtraXMLAttributes</b> () const</td></tr>
 <tr class="memdesc:abf50cf5df8baba2c5441eb36321b5f96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string containing all extra XML attributes. <br /></td></tr>
@@ -258,7 +268,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasStaleSize</b> () c
 <tr class="separator:a70b593c2c5f2a998f00810e09e4a614c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4656062552dad1dda4b9d5620760d35f"><td class="memItemLeft" align="right" valign="top"><a id="a4656062552dad1dda4b9d5620760d35f" name="a4656062552dad1dda4b9d5620760d35f"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasValidPosition</b> () const</td></tr>
-<tr class="memdesc:a4656062552dad1dda4b9d5620760d35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the position valid? <br /></td></tr>
+<tr class="memdesc:a4656062552dad1dda4b9d5620760d35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Has this cell been given a position yet? <a class="el" href="classA.html">A</a> negative one counts, too. <br /></td></tr>
 <tr class="separator:a4656062552dad1dda4b9d5620760d35f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae178639e3a07cafe420855d48f4b9a27"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ae178639e3a07cafe420855d48f4b9a27">GetDrop</a> () const</td></tr>
 <tr class="memdesc:ae178639e3a07cafe420855d48f4b9a27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the distance between the center and the bottom of this cell.  <br /></td></tr>
@@ -276,9 +286,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasValidPosition</b> 
 <tr class="memitem:a351fb091b88d97bf44c95505b0198bfd"><td class="memItemLeft" align="right" valign="top">virtual wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a351fb091b88d97bf44c95505b0198bfd">GetHeightList</a> () const</td></tr>
 <tr class="memdesc:a351fb091b88d97bf44c95505b0198bfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the total height of this line.  <br /></td></tr>
 <tr class="separator:a351fb091b88d97bf44c95505b0198bfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9c188747e83c42019f7d8c6e87e9829f"><td class="memItemLeft" align="right" valign="top"><a id="a9c188747e83c42019f7d8c6e87e9829f" name="a9c188747e83c42019f7d8c6e87e9829f"></a>
-wxCoord&#160;</td><td class="memItemRight" valign="bottom"><b>SumOfWidths</b> () const</td></tr>
-<tr class="memdesc:a9c188747e83c42019f7d8c6e87e9829f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many pixels is this list of cells wide, if we don't break it into lines? <br /></td></tr>
+<tr class="memitem:a9c188747e83c42019f7d8c6e87e9829f"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a9c188747e83c42019f7d8c6e87e9829f">SumOfWidths</a> () const</td></tr>
+<tr class="memdesc:a9c188747e83c42019f7d8c6e87e9829f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many pixels is this list of cells wide, if we don't break it into lines?  <br /></td></tr>
 <tr class="separator:a9c188747e83c42019f7d8c6e87e9829f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4c30056412188aac10dd2dc97df4020"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#aa4c30056412188aac10dd2dc97df4020">GetLineWidth</a> () const</td></tr>
 <tr class="memdesc:aa4c30056412188aac10dd2dc97df4020"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many pixels is the current line of this list of cells wide?  <br /></td></tr>
@@ -364,6 +373,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPen</b> (wxDC *dc,
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetBrush</b> (wxDC *dc) const</td></tr>
 <tr class="memdesc:af4b5a4c257d98355e4ccfb8436f1018d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the fill brush to the cell's default foreground color. <br /></td></tr>
 <tr class="separator:af4b5a4c257d98355e4ccfb8436f1018d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66deee00d9bdf04fd8615da437f88945"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a66deee00d9bdf04fd8615da437f88945">DrawAngleBracketsAround</a> (wxDC *dc, wxDC *antialiassingDC, <a class="el" href="classCell.html">Cell</a> *openCell, <a class="el" href="classCell.html">Cell</a> *closeCell, const <a class="el" href="classCell.html">Cell</a> *contents) const</td></tr>
+<tr class="memdesc:a66deee00d9bdf04fd8615da437f88945"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws the angle brackets of a matrix power (A^⟨n⟩) around its exponent.  <br /></td></tr>
+<tr class="separator:a66deee00d9bdf04fd8615da437f88945"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e49885d5ac867573f7487823cf01254"><td class="memItemLeft" align="right" valign="top"><a id="a2e49885d5ac867573f7487823cf01254" name="a2e49885d5ac867573f7487823cf01254"></a>
 wxColour&#160;</td><td class="memItemRight" valign="bottom"><b>GetForegroundColor</b> () const</td></tr>
 <tr class="separator:a2e49885d5ac867573f7487823cf01254"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -438,6 +450,9 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToMat
 virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToTeX</b> () const</td></tr>
 <tr class="memdesc:a53e936f39dbadd77e21fc51f91d0d14c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to its LaTeX representation. <br /></td></tr>
 <tr class="separator:a53e936f39dbadd77e21fc51f91d0d14c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a722cc013eb1426022b7dd61034012366"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a722cc013eb1426022b7dd61034012366">ListToTypst</a> () const</td></tr>
+<tr class="memdesc:a722cc013eb1426022b7dd61034012366"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to Typst maths (GH #2687)  <br /></td></tr>
+<tr class="separator:a722cc013eb1426022b7dd61034012366"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a761c4a922949226d09e6c69f0a43f7d9"><td class="memItemLeft" align="right" valign="top"><a id="a761c4a922949226d09e6c69f0a43f7d9" name="a761c4a922949226d09e6c69f0a43f7d9"></a>
 virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToXML</b> () const</td></tr>
 <tr class="memdesc:a761c4a922949226d09e6c69f0a43f7d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to a representation fit for saving in a .wxmx file. <br /></td></tr>
@@ -469,6 +484,12 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToRTF
 <tr class="memitem:aba177c2ea619f57265f1fecc7a8cd681"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#aba177c2ea619f57265f1fecc7a8cd681">ToTeX</a> () const</td></tr>
 <tr class="memdesc:aba177c2ea619f57265f1fecc7a8cd681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this cell to its LaTeX representation.  <br /></td></tr>
 <tr class="separator:aba177c2ea619f57265f1fecc7a8cd681"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae49c7ac1f070e992058117f2b1e34ff1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ae49c7ac1f070e992058117f2b1e34ff1">TeXLinear</a> () const</td></tr>
+<tr class="memdesc:ae49c7ac1f070e992058117f2b1e34ff1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this cell is exported in the linear form the export's layout chose.  <br /></td></tr>
+<tr class="separator:ae49c7ac1f070e992058117f2b1e34ff1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a198fc5cac321c9b5d12f5e069812513a"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a198fc5cac321c9b5d12f5e069812513a">ToTypst</a> () const</td></tr>
+<tr class="memdesc:a198fc5cac321c9b5d12f5e069812513a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this cell to Typst maths (GH #2687)  <br /></td></tr>
+<tr class="separator:a198fc5cac321c9b5d12f5e069812513a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8db7629e98fbe1a079c81b24e681a22e"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8db7629e98fbe1a079c81b24e681a22e">ToXML</a> () const</td></tr>
 <tr class="memdesc:a8db7629e98fbe1a079c81b24e681a22e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this cell to a representation fit for saving in a .wxmx file.  <br /></td></tr>
 <tr class="separator:a8db7629e98fbe1a079c81b24e681a22e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -518,6 +539,12 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToRTF
 <tr class="memitem:ab174dde90689c2e00feba8ee568048a8"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8">GnuplotSource</a> () const</td></tr>
 <tr class="memdesc:ab174dde90689c2e00feba8ee568048a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve the gnuplot source data for this image.  <br /></td></tr>
 <tr class="separator:ab174dde90689c2e00feba8ee568048a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63fc84744d4712a06e06cf89385aa656"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a63fc84744d4712a06e06cf89385aa656">GnuplotSourceNeedsApproval</a> () const</td></tr>
+<tr class="memdesc:a63fc84744d4712a06e06cf89385aa656"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does running <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a> need the user's OK first?  <br /></td></tr>
+<tr class="separator:a63fc84744d4712a06e06cf89385aa656"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af47a8ae0e8d28096c60b54599501aca3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#af47a8ae0e8d28096c60b54599501aca3">ApproveGnuplotSource</a> ()</td></tr>
+<tr class="memdesc:af47a8ae0e8d28096c60b54599501aca3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The user agreed to run <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a>  <br /></td></tr>
+<tr class="separator:af47a8ae0e8d28096c60b54599501aca3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac2c7b0f78b2d1e9e0d2865305fdbe07e"><td class="memItemLeft" align="right" valign="top"><a id="ac2c7b0f78b2d1e9e0d2865305fdbe07e" name="ac2c7b0f78b2d1e9e0d2865305fdbe07e"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessEvent</b> (wxKeyEvent &amp;WXUNUSED(event))</td></tr>
 <tr class="memdesc:ac2c7b0f78b2d1e9e0d2865305fdbe07e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes a key event. <br /></td></tr>
@@ -674,6 +701,15 @@ static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>OMML2RTF</
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>OMML2RTF</b> (wxString ommltext)</td></tr>
 <tr class="memdesc:aa4c2fdc2b97dd0f35e0063783623693a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts OMML math to RTF math. <br /></td></tr>
 <tr class="separator:aa4c2fdc2b97dd0f35e0063783623693a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c92ad0dd368c30fe13061544187b773"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a7c92ad0dd368c30fe13061544187b773">TeXGroup</a> (const wxString &amp;tex)</td></tr>
+<tr class="memdesc:a7c92ad0dd368c30fe13061544187b773"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a piece of LaTeX usable as the base or the argument of ^ or _.  <br /></td></tr>
+<tr class="separator:a7c92ad0dd368c30fe13061544187b773"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f041dd6aa0665df08a23e570b0f858c"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8f041dd6aa0665df08a23e570b0f858c">TeXNeedsGrowingDelimiters</a> (const wxString &amp;tex)</td></tr>
+<tr class="memdesc:a8f041dd6aa0665df08a23e570b0f858c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether delimiters around this LaTeX need to grow with their contents.  <br /></td></tr>
+<tr class="separator:a8f041dd6aa0665df08a23e570b0f858c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae583b5e7b2ef32efd2bff12258a6c4f1"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ae583b5e7b2ef32efd2bff12258a6c4f1">TeXLineBreaks</a> (const wxString &amp;tex, bool *broken=nullptr)</td></tr>
+<tr class="memdesc:ae583b5e7b2ef32efd2bff12258a6c4f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the texSoftBreak marks of an equation by line breaks.  <br /></td></tr>
+<tr class="separator:ae583b5e7b2ef32efd2bff12258a6c4f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ea50434cf209c0179201dfaae87cb5c"><td class="memItemLeft" align="right" valign="top"><a id="a6ea50434cf209c0179201dfaae87cb5c" name="a6ea50434cf209c0179201dfaae87cb5c"></a>
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>RTFescape</b> (wxString, bool MarkDown=false)</td></tr>
 <tr class="memdesc:a6ea50434cf209c0179201dfaae87cb5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escape a string for RTF. <br /></td></tr>
@@ -698,6 +734,12 @@ static size_t&#160;</td><td class="memItemRight" valign="bottom"><b>GetLiveInsta
 <tr class="memitem:a8bfda3eea863ca19ba9e99c0e8131ff5"><td class="memItemLeft" align="right" valign="top"><a id="a8bfda3eea863ca19ba9e99c0e8131ff5" name="a8bfda3eea863ca19ba9e99c0e8131ff5"></a>
 static size_t&#160;</td><td class="memItemRight" valign="bottom"><b>GetLiveControlBlockInstanceCount</b> ()</td></tr>
 <tr class="separator:a8bfda3eea863ca19ba9e99c0e8131ff5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a26dd1408ccf26fa099468b1cbe6cd3ca"><td class="memItemLeft" align="right" valign="top">static constexpr wxChar&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a26dd1408ccf26fa099468b1cbe6cd3ca">texSoftBreak</a> = 0xE000</td></tr>
+<tr class="memdesc:a26dd1408ccf26fa099468b1cbe6cd3ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks a line break the export's layout made, in the middle of TeX code.  <br /></td></tr>
+<tr class="separator:a26dd1408ccf26fa099468b1cbe6cd3ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -766,10 +808,6 @@ const wxString *&#160;</td><td class="memItemRight" valign="bottom"><b>m_toolTip
 <a class="el" href="classCachedInteger.html">CachedInteger</a>&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedCenterList</b></td></tr>
 <tr class="memdesc:ad5ee2d5c4a3eb9f01e4122f619bbd7c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for <a class="el" href="classCell.html#a3b385281e2cb77ffa5dfd902802ac692" title="Returns the maximum distance between top and center of this line.">GetCenterList()</a>: the largest center (height above the center) of the cells on the first display line of the list starting at this cell. <br /></td></tr>
 <tr class="separator:ad5ee2d5c4a3eb9f01e4122f619bbd7c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8eda07b71b0eed1e02795f6fd26a6aa5"><td class="memItemLeft" align="right" valign="top"><a id="a8eda07b71b0eed1e02795f6fd26a6aa5" name="a8eda07b71b0eed1e02795f6fd26a6aa5"></a>
-<a class="el" href="classCachedInteger.html">CachedInteger</a>&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedSumOfWidths</b></td></tr>
-<tr class="memdesc:a8eda07b71b0eed1e02795f6fd26a6aa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for <a class="el" href="classCell.html#a9c188747e83c42019f7d8c6e87e9829f" title="How many pixels is this list of cells wide, if we don&#39;t break it into lines?">SumOfWidths()</a>: the summed width of all cells of the draw list starting at this cell (the whole list, across line breaks). <br /></td></tr>
-<tr class="separator:a8eda07b71b0eed1e02795f6fd26a6aa5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a47af3705082d12b7645342c651c0de33"><td class="memItemLeft" align="right" valign="top"><a id="a47af3705082d12b7645342c651c0de33" name="a47af3705082d12b7645342c651c0de33"></a>
 <a class="el" href="classCachedInteger.html">CachedInteger</a>&lt; wxCoord &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedLineWidth</b></td></tr>
 <tr class="memdesc:a47af3705082d12b7645342c651c0de33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for <a class="el" href="classCell.html#aa4c30056412188aac10dd2dc97df4020" title="How many pixels is the current line of this list of cells wide?">GetLineWidth()</a>: the width of only the first display line of the list starting at this cell (the widths summed up to the first line break). <br /></td></tr>
@@ -791,14 +829,6 @@ const wxString *&#160;</td><td class="memItemRight" valign="bottom"><b>m_toolTip
 <tr class="memitem:ae03803790faeaa324ae8c51eb1e96d03"><td class="memItemLeft" align="right" valign="top"><a id="ae03803790faeaa324ae8c51eb1e96d03" name="ae03803790faeaa324ae8c51eb1e96d03"></a>
 <a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_textStyle</b> = TS_MATH</td></tr>
 <tr class="separator:ae03803790faeaa324ae8c51eb1e96d03"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ade56a5811726f75868bc676963114cd1"><td class="memItemLeft" align="right" valign="top"><a id="ade56a5811726f75868bc676963114cd1" name="ade56a5811726f75868bc676963114cd1"></a>
-wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_uuid</b></td></tr>
-<tr class="memdesc:ade56a5811726f75868bc676963114cd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The UUID of this cell. <br /></td></tr>
-<tr class="separator:ade56a5811726f75868bc676963114cd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0b6bb30cecbaf8f384ba0cdfb656edcf"><td class="memItemLeft" align="right" valign="top"><a id="a0b6bb30cecbaf8f384ba0cdfb656edcf" name="a0b6bb30cecbaf8f384ba0cdfb656edcf"></a>
-std::map&lt; wxString, wxString &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_extraAttributes</b></td></tr>
-<tr class="memdesc:a0b6bb30cecbaf8f384ba0cdfb656edcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extra XML attributes we don't know yet. <br /></td></tr>
-<tr class="separator:a0b6bb30cecbaf8f384ba0cdfb656edcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e69a7c575694780a337056791b70c37"><td class="memItemLeft" align="right" valign="top"><a id="a7e69a7c575694780a337056791b70c37" name="a7e69a7c575694780a337056791b70c37"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_forceBreakLine</b>: 1 = false</td></tr>
 <tr class="separator:a7e69a7c575694780a337056791b70c37"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -834,6 +864,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Defined in <a class="el" href="classGroupCell.html" title="A cell grouping input (and, if there is one, also the output) cell to a foldable item.">GroupCell</a> and <a class="el" href="classEditorCell.html" title="This class defines what the user sees as input cell.">EditorCell</a> </p>
 
 <p>Reimplemented in <a class="el" href="classEditorCell.html#add4b1605ec516805a42af9d667fdf641">EditorCell</a>, and <a class="el" href="classGroupCell.html#ac592a77ab3fed321981f25d68cc16234">GroupCell</a>.</p>
+
+</div>
+</div>
+<a id="af47a8ae0e8d28096c60b54599501aca3" name="af47a8ae0e8d28096c60b54599501aca3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af47a8ae0e8d28096c60b54599501aca3">&#9670;&#160;</a></span>ApproveGnuplotSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Cell::ApproveGnuplotSource </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The user agreed to run <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a> </p>
+
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a4e3036c5feeb17f7052227bf7debaa32">AnimationCell</a>, and <a class="el" href="classImgCell.html#a7ca85da7a53099c90417b19bff2457ae">ImgCell</a>.</p>
 
 </div>
 </div>
@@ -1023,7 +1082,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Can this cell be popped out interactively in gnuplot? </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a3a54518c72ccde277cab0ca6ba201261">AnimationCell</a>, <a class="el" href="classImgCell.html#a08f0cf0de0964e392aefc3c12cabd5c2">ImgCell</a>, and <a class="el" href="classImgCellBase.html#af913972c17a207f578cea0e2212e01a4">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a3a54518c72ccde277cab0ca6ba201261">AnimationCell</a>, <a class="el" href="classImgCell.html#a08f0cf0de0964e392aefc3c12cabd5c2">ImgCell</a>, and <a class="el" href="classImgCellBase.html#ac44e335536d914feb91616fdbc9ee4c0">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -1081,7 +1140,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Clears memory from cached items automatically regenerated when the cell is drawn. </p>
 <p>The scaled version of the image will be recreated automatically once it is needed. </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a2893311cf335b9dc422fd22fcc6a0de8">AnimationCell</a>, <a class="el" href="classImgCell.html#a8c135754a4cc68973350f5e19919d6c4">ImgCell</a>, and <a class="el" href="classImgCellBase.html#af9116af932218080982a58320a64bffd">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a2893311cf335b9dc422fd22fcc6a0de8">AnimationCell</a>, <a class="el" href="classImgCell.html#a8c135754a4cc68973350f5e19919d6c4">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a990e7a8593a4fe92513fbdd16c7eb6c4">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -1306,7 +1365,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Copy this cell's editable contents to the clipboard. </p>
 <p>Only interesting for EditorCells </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a1a0b185116abc1e95122be992c30d849">AnimationCell</a>, <a class="el" href="classEditorCell.html#a2f153d257e3322d831dc70fab62b61be">EditorCell</a>, <a class="el" href="classImgCell.html#ab4da74287664406d30e58ef80c32444a">ImgCell</a>, and <a class="el" href="classImgCellBase.html#af2f4f3b3fb12ff32a90cf82955ef12d0">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a1a0b185116abc1e95122be992c30d849">AnimationCell</a>, <a class="el" href="classEditorCell.html#a2f153d257e3322d831dc70fab62b61be">EditorCell</a>, <a class="el" href="classImgCell.html#ab4da74287664406d30e58ef80c32444a">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a19b84968e50a3d1d4bf1aef796edb588">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -1381,7 +1440,64 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Pass 3 (Paint): Renders the cell to the device context.</p>
 <p>This method uses the pre-calculated worksheet coordinates (Pass 2). It is a fast, rendering-only pass. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#a60272a7728f354cb250348a4fdc0d084">AbsCell</a>, <a class="el" href="classAtCell.html#a4574957392ad33bbe716de913f956178">AtCell</a>, <a class="el" href="classDiffCell.html#a8e4e38941a2289b551fa9384d8f79d26">DiffCell</a>, <a class="el" href="classDigitCell.html#a464e144cb22c879f8d4d05a18aa6203b">DigitCell</a>, <a class="el" href="classEditorCell.html#ae1ea47fbaf84aa982f91f717101d743f">EditorCell</a>, <a class="el" href="classExptCell.html#af6304fee0eb8b0bb7ae323ee6cd94072">ExptCell</a>, <a class="el" href="classFracCell.html#aa211a69a0e52af0f3f8ba1eb23fcb9d7">FracCell</a>, <a class="el" href="classFunCell.html#a62f5e09011a81d0aa0d34bdd93cbf9e0">FunCell</a>, <a class="el" href="classGroupCell.html#a008c561f906b2a89e90dfc307b857b09">GroupCell</a>, <a class="el" href="classImgCell.html#a54b72c53de0a2b4cd35b7d2dbe03b295">ImgCell</a>, <a class="el" href="classIntCell.html#a35795a9ad713627a657545ac9854e020">IntCell</a>, <a class="el" href="classIntervalCell.html#abaf38b97f6ac4464cdb22eccc0bc7938">IntervalCell</a>, <a class="el" href="classLabelCell.html#a04e31345593b19431261241e36411365">LabelCell</a>, <a class="el" href="classLimitCell.html#a3a31e7d53e0a6fa066600b0ae17c4332">LimitCell</a>, <a class="el" href="classListCell.html#ad204237ff455b26fac863a0e14b3ed84">ListCell</a>, <a class="el" href="classLongNumberCell.html#a664fabf6b58ddd0cc2e299f45d69812a">LongNumberCell</a>, <a class="el" href="classMatrCell.html#ad3dd27547f30a90fe132e03446b736f5">MatrCell</a>, <a class="el" href="classParenCell.html#a49dae1eaa35a5162173183ae5ce376eb">ParenCell</a>, <a class="el" href="classSetCell.html#af18d4650d691780678e2fa0bf91af9ca">SetCell</a>, <a class="el" href="classSqrtCell.html#aaeec1bb5f2b74b3bb0379dd2da1b54f9">SqrtCell</a>, <a class="el" href="classSubCell.html#a996dfda349d7e6777fd9d6ca62739f01">SubCell</a>, <a class="el" href="classSubSupCell.html#ac4ec861f5d492a0948c7cecc9f1802af">SubSupCell</a>, <a class="el" href="classSumCell.html#aab0cedbd880f9da4620e70c16c9c26b3">SumCell</a>, <a class="el" href="classTextCell.html#a7a6e74684bff07839bdf196d3b4d9da2">TextCell</a>, <a class="el" href="classVisiblyInvalidCell.html#aaeb33b1e7a9e9d290726f248db19468f">VisiblyInvalidCell</a>, and <a class="el" href="classImgCellBase.html#ad194efa1b58e9ed056ab9b343e023b71">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a60272a7728f354cb250348a4fdc0d084">AbsCell</a>, <a class="el" href="classAtCell.html#a4574957392ad33bbe716de913f956178">AtCell</a>, <a class="el" href="classAttachmentCell.html#ad9efd0df8cc9a8558148d61f9cffb9e1">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a8e4e38941a2289b551fa9384d8f79d26">DiffCell</a>, <a class="el" href="classDigitCell.html#a464e144cb22c879f8d4d05a18aa6203b">DigitCell</a>, <a class="el" href="classEditorCell.html#ae1ea47fbaf84aa982f91f717101d743f">EditorCell</a>, <a class="el" href="classExptCell.html#af6304fee0eb8b0bb7ae323ee6cd94072">ExptCell</a>, <a class="el" href="classFracCell.html#aa211a69a0e52af0f3f8ba1eb23fcb9d7">FracCell</a>, <a class="el" href="classFunCell.html#a62f5e09011a81d0aa0d34bdd93cbf9e0">FunCell</a>, <a class="el" href="classGroupCell.html#a008c561f906b2a89e90dfc307b857b09">GroupCell</a>, <a class="el" href="classImgCell.html#a54b72c53de0a2b4cd35b7d2dbe03b295">ImgCell</a>, <a class="el" href="classIntCell.html#a35795a9ad713627a657545ac9854e020">IntCell</a>, <a class="el" href="classIntervalCell.html#abaf38b97f6ac4464cdb22eccc0bc7938">IntervalCell</a>, <a class="el" href="classLabelCell.html#a04e31345593b19431261241e36411365">LabelCell</a>, <a class="el" href="classLimitCell.html#a3a31e7d53e0a6fa066600b0ae17c4332">LimitCell</a>, <a class="el" href="classListCell.html#ad204237ff455b26fac863a0e14b3ed84">ListCell</a>, <a class="el" href="classLongNumberCell.html#a664fabf6b58ddd0cc2e299f45d69812a">LongNumberCell</a>, <a class="el" href="classMatrCell.html#ad3dd27547f30a90fe132e03446b736f5">MatrCell</a>, <a class="el" href="classParenCell.html#a49dae1eaa35a5162173183ae5ce376eb">ParenCell</a>, <a class="el" href="classSetCell.html#af18d4650d691780678e2fa0bf91af9ca">SetCell</a>, <a class="el" href="classSqrtCell.html#aaeec1bb5f2b74b3bb0379dd2da1b54f9">SqrtCell</a>, <a class="el" href="classSubCell.html#a996dfda349d7e6777fd9d6ca62739f01">SubCell</a>, <a class="el" href="classSubSupCell.html#ac4ec861f5d492a0948c7cecc9f1802af">SubSupCell</a>, <a class="el" href="classSumCell.html#aab0cedbd880f9da4620e70c16c9c26b3">SumCell</a>, <a class="el" href="classTextCell.html#a7a6e74684bff07839bdf196d3b4d9da2">TextCell</a>, and <a class="el" href="classImgCellBase.html#a7496a596358e0b8baf5749f043ce3e3d">ImgCellBase</a>.</p>
+
+</div>
+</div>
+<a id="a66deee00d9bdf04fd8615da437f88945" name="a66deee00d9bdf04fd8615da437f88945"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66deee00d9bdf04fd8615da437f88945">&#9670;&#160;</a></span>DrawAngleBracketsAround()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::DrawAngleBracketsAround </td>
+          <td>(</td>
+          <td class="paramtype">wxDC *&#160;</td>
+          <td class="paramname"><em>dc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wxDC *&#160;</td>
+          <td class="paramname"><em>antialiassingDC</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>openCell</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>closeCell</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>contents</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draws the angle brackets of a matrix power (A^⟨n⟩) around its exponent. </p>
+<p>openCell and closeCell are the "⟨" and "⟩" TextCells, already positioned left and right of contents. If contents is no taller than they are, they are drawn as they are. Otherwise the glyphs would be a small pair in the middle of, say, a fraction, so brackets spanning the contents' whole height are drawn as lines in the room the glyphs take. </p>
 
 </div>
 </div>
@@ -1711,7 +1827,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Defaults to <a class="el" href="classCell.html#a1546dfa78b57d64b5d9e994803a02226" title="The number of inner cells - for use by the iterators.">GetInnerCellCount()</a>/GetInnerCell(), which is correct for every compound cell whose broken (linear/1D) form shows exactly its structural inner cells, in the same order, unconditionally (e.g. <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a>: "(", contents, ")"). <a class="el" href="classA.html">A</a> handful of cells (<a class="el" href="classIntCell.html" title="This class represents an integral.">IntCell</a>, <a class="el" href="classSumCell.html">SumCell</a>, <a class="el" href="classIntervalCell.html" title="The class that represents parenthesis that are wrapped around text.">IntervalCell</a>, <a class="el" href="classLimitCell.html">LimitCell</a>) show a runtime-conditional subset or a different substitute object (e.g. <a class="el" href="classIntCell.html" title="This class represents an integral.">IntCell</a> omits the limits unless HasLimits(); <a class="el" href="classSumCell.html">SumCell</a> displays Base() instead of the <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a> wrapper) and override both this and <a class="el" href="classCell.html#a45b3235bcd1ac8d2de798292b715a99b" title="Retrieve a piece of this cell&#39;s broken (linear/1D) display; see GetBrokenCellCount().">GetBrokenCell()</a> to match their <a class="el" href="classCell.html#ad3bba95038366ea5bccefa8f76e1571e" title="Try to split this command into lines to make it fit on the screen.">BreakUp()</a> logic exactly.</p>
 <p>ORDER IS LOAD-BEARING: this pair is the sole source of the on-screen, left-to-right sequence the draw list (<a class="el" href="classCellDrawListIterator.html" title="Walks the &quot;draw list&quot;: the flattened sequence of cells that make up one displayed line,...">CellDrawListIterator</a>, i.e. <a class="el" href="Cell_8h.html#a9e6fa20089cf63259f71743f096ccd08" title="Returns an iterable that goes over the cell draw list, starting with given, possibly null,...">OnDrawList()</a>) expands a broken cell into &ndash; <a class="el" href="classCell.html#ab68d11529549439a5e2e1e2aca1a9d30" title="Pass 3 (Paint): Renders the cell using pre-calculated coordinates.">Draw()</a>, the width/height/line caches (UpdateListCaches() and friends) and hit-testing/selection (GetCellsInOutputRect() and friends) all walk it. There is no longer a separate, hand-threaded pointer chain to cross-check it against, so getting the index-to-piece mapping (or which indices exist, for the classes that override this) wrong directly produces wrong rendering, not just a wrong tree-shape for an unrelated recursive walk. </p>
 
-<p>Reimplemented in <a class="el" href="classIntCell.html#a1ad6f1e444ddbcd42ab844d4733739ea">IntCell</a>, <a class="el" href="classIntervalCell.html#aae3f72b75698199398788524d3e76346">IntervalCell</a>, <a class="el" href="classLimitCell.html#a62be41088fb1345a5404c3e81fdcd518">LimitCell</a>, and <a class="el" href="classSumCell.html#a5e046c0e60bce31763789a7461f86d95">SumCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classExptCell.html#abf682db5396ff3210a7f7a2451bdbaf4">ExptCell</a>, <a class="el" href="classIntCell.html#a1ad6f1e444ddbcd42ab844d4733739ea">IntCell</a>, <a class="el" href="classIntervalCell.html#aae3f72b75698199398788524d3e76346">IntervalCell</a>, <a class="el" href="classLimitCell.html#a62be41088fb1345a5404c3e81fdcd518">LimitCell</a>, and <a class="el" href="classSumCell.html#a5e046c0e60bce31763789a7461f86d95">SumCell</a>.</p>
 
 </div>
 </div>
@@ -1951,7 +2067,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Returns the total height of this line. </p>
 <p>Returns <a class="el" href="classCell.html#a3b385281e2cb77ffa5dfd902802ac692" title="Returns the maximum distance between top and center of this line.">GetCenterList()</a>+<a class="el" href="classCell.html#ab1be3819e507454d4313f6ccbdac16c5" title="Returns the maximum distance between center and bottom of this line.">GetMaxDrop()</a> </p>
 
-<p>Reimplemented in <a class="el" href="classImgCell.html#a7a3f4a7f99c960f5f4b9cf6306828338">ImgCell</a>, and <a class="el" href="classImgCellBase.html#abdfc20584d96ff15809c439616525770">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classImgCell.html#a7a3f4a7f99c960f5f4b9cf6306828338">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a3b20b51503f4ad3929e3545f838da347">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -2263,7 +2379,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the tooltip text, or empty string if none. </dd></dl>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#ae200ce21029cac8692952ceab7530a69">AnimationCell</a>, <a class="el" href="classGroupCell.html#a5613954d9c50b168f960797309aab01f">GroupCell</a>, <a class="el" href="classImgCell.html#af8e8606947c54caa4a2a17aab1487bda">ImgCell</a>, <a class="el" href="classMatrCell.html#aba9d4324258ad407affa925e606e4f90">MatrCell</a>, and <a class="el" href="classImgCellBase.html#a31a1a1d09fcf7305a31434b31bb18629">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#ae200ce21029cac8692952ceab7530a69">AnimationCell</a>, <a class="el" href="classAttachmentCell.html#a854a42a57facac9d0b8ef1195cd6e7c1">AttachmentCell</a>, <a class="el" href="classGroupCell.html#a5613954d9c50b168f960797309aab01f">GroupCell</a>, <a class="el" href="classImgCell.html#af8e8606947c54caa4a2a17aab1487bda">ImgCell</a>, <a class="el" href="classMatrCell.html#aba9d4324258ad407affa925e606e4f90">MatrCell</a>, and <a class="el" href="classImgCellBase.html#acd196775c108466c2801b9a0329689be">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -2410,7 +2526,65 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Retrieve the gnuplot source data for this image. </p>
 <p>wxEmptyString means: No such data. </p>
 
-<p>Reimplemented in <a class="el" href="classAnimationCell.html#a69674af20401792e65d0f48438894491">AnimationCell</a>, <a class="el" href="classImgCell.html#aefb8bdaacf6d2957ca76e963a929a83e">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a423fe98bef2b0459e2716e7c596bca26">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#a69674af20401792e65d0f48438894491">AnimationCell</a>, <a class="el" href="classImgCell.html#aefb8bdaacf6d2957ca76e963a929a83e">ImgCell</a>, and <a class="el" href="classImgCellBase.html#acebee5f9f73df2724650f4b28ef295e8">ImgCellBase</a>.</p>
+
+</div>
+</div>
+<a id="a63fc84744d4712a06e06cf89385aa656" name="a63fc84744d4712a06e06cf89385aa656"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63fc84744d4712a06e06cf89385aa656">&#9670;&#160;</a></span>GnuplotSourceNeedsApproval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Cell::GnuplotSourceNeedsApproval </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does running <a class="el" href="classCell.html#ab174dde90689c2e00feba8ee568048a8" title="Retrieve the gnuplot source data for this image.">GnuplotSource()</a> need the user's OK first? </p>
+<p>True if it came from a worksheet (which can come from anybody, and gnuplot can run any program) and the user hasn't agreed to run it yet. </p>
+
+<p>Reimplemented in <a class="el" href="classAnimationCell.html#aa4ad06d2bea52ab4ef59efc5122e309d">AnimationCell</a>, and <a class="el" href="classImgCell.html#a3a9840626993f2cda3a429a4c7689aca">ImgCell</a>.</p>
+
+</div>
+</div>
+<a id="a29b921c2bfe452dbe586b286af1ab46e" name="a29b921c2bfe452dbe586b286af1ab46e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29b921c2bfe452dbe586b286af1ab46e">&#9670;&#160;</a></span>HasRareCellData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Cell::HasRareCellData </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether this cell carries a UUID or unknown XML attributes. </p>
+<p>Only these allocate per-cell side data (see m_rareData), so for an ordinary maths cell this stays false; test_CellSize checks that. </p>
 
 </div>
 </div>
@@ -2762,6 +2936,64 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="aa0d3df506e5cf07153fdf94fbedb1d4a" name="aa0d3df506e5cf07153fdf94fbedb1d4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0d3df506e5cf07153fdf94fbedb1d4a">&#9670;&#160;</a></span>IsTextContinuation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Cell::IsTextContinuation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does this cell continue the line of text the cell before it holds? </p>
+<p>Only a <a class="el" href="classTextCell.html" title="A Text cell.">TextCell</a> can, see <a class="el" href="classTextCell.html#ac2f2c93fa0ae1d00fc72750c97353702" title="Mark this cell as the continuation of the text in the cell before it.">TextCell::SetTextContinuation()</a>. <a class="el" href="classA.html">A</a> line break <a class="el" href="classCell.html#a81b738e213a8390ed10aefe8d286ce9d" title="Break lines in this list of cells.">BreakLines_List()</a> puts before such a cell only wraps a long line: it is not part of the text, so copying the text doesn't turn it into a newline. </p>
+
+<p>Reimplemented in <a class="el" href="classTextCell.html#aef4a8b15e3c2deb8e576dd9f35f193d7">TextCell</a>.</p>
+
+</div>
+</div>
+<a id="a722cc013eb1426022b7dd61034012366" name="a722cc013eb1426022b7dd61034012366"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a722cc013eb1426022b7dd61034012366">&#9670;&#160;</a></span>ListToTypst()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::ListToTypst </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this list to Typst maths (GH #2687) </p>
+<p>Labels and forced line breaks start a new line of the equation. </p>
+
+</div>
+</div>
 <a id="aa0cc4910d52a26419062952d95d294bf" name="aa0cc4910d52a26419062952d95d294bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa0cc4910d52a26419062952d95d294bf">&#9670;&#160;</a></span>NeedsRecalculation()</h2>
 
@@ -2789,6 +3021,37 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>True, if something that affects the cell size has changed. </p>
 
 <p>Reimplemented in <a class="el" href="classGroupCell.html#aa0cc4910d52a26419062952d95d294bf">GroupCell</a>, <a class="el" href="classEditorCell.html#a27361d11dfbf4383dcdfa11cb227e5ed">EditorCell</a>, and <a class="el" href="classGroupCell.html#a2b1a8fb21cbb4f11e3a4c17726645a44">GroupCell</a>.</p>
+
+</div>
+</div>
+<a id="a53d97c075adcb3d66492bbaa1b8b8d48" name="a53d97c075adcb3d66492bbaa1b8b8d48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53d97c075adcb3d66492bbaa1b8b8d48">&#9670;&#160;</a></span>PageBreakCandidates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::vector&lt; wxCoord &gt; Cell::PageBreakCandidates </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where a printed page may cut through this cell, if anywhere. </p>
+<p>Normally a page of a printout or a PDF only starts between two lines (<a class="el" href="PageBreaks_8h.html#aa6262d906b56a333ac18961eb3d9cf39" title="Decides where the pages of a printout or a PDF start.">wxm::BreakIntoPages()</a>), so a cell is never cut in two. <a class="el" href="classA.html">A</a> cell that may be taller than a whole page and can be continued on the next one &ndash; an oversized matrix, between two of its rows &ndash; lists the worksheet y coordinates a page may start at here, in ascending order. Such a cell draws, while <a class="el" href="classConfiguration.html#af9f12b9a0443f619ec904172181f7b60" title="The vertical range of the worksheet the page being printed shows.">Configuration::GetPrintedPage()</a> is set, only what belongs on that page, closing and reopening its brackets at the page's edges.</p>
+<p>Only asked for the last cell of a line: what follows a cell on its line would be printed on the cell's first page, which a cell spread over several pages has already left. </p>
+
+<p>Reimplemented in <a class="el" href="classMatrCell.html#a9f06c40c04b93d45d38748e820a61177">MatrCell</a>.</p>
 
 </div>
 </div>
@@ -2890,7 +3153,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
   </dd>
 </dl>
 
-<p>Reimplemented in <a class="el" href="classSpacerGroupCell.html#a089a02b06dd824723bc6c5efc4be2621">SpacerGroupCell</a>, <a class="el" href="classAbsCell.html#a8d94c4cd02c87ce4164a1eb58b6e1949">AbsCell</a>, <a class="el" href="classAtCell.html#ad8297579037c018f7cd9f1b67f0e9b68">AtCell</a>, <a class="el" href="classDiffCell.html#aec119b040f4f7f9ef405a512c61db772">DiffCell</a>, <a class="el" href="classDigitCell.html#ac4c1de5bb6ebcc06690865daba5e9f9b">DigitCell</a>, <a class="el" href="classEditorCell.html#ae68686dc7de3f4c35c6eeac935ee190d">EditorCell</a>, <a class="el" href="classExptCell.html#a72a3430c4717291c9bda6ab6e5183652">ExptCell</a>, <a class="el" href="classFracCell.html#a8e7aa11fdf6302652dadf9f3ad84f7ad">FracCell</a>, <a class="el" href="classFunCell.html#a256f720c21c06218deb56dff413d7ad8">FunCell</a>, <a class="el" href="classGroupCell.html#a763be2edcc8645b48a49b1da731c83e8">GroupCell</a>, <a class="el" href="classImgCell.html#a107cdb81e715facd442ed21acd277719">ImgCell</a>, <a class="el" href="classIntCell.html#aeaa0da90c9b3991d7e2b88bef46e8a87">IntCell</a>, <a class="el" href="classIntervalCell.html#ac9cbac0e22b28ad2360befeda1ae7a68">IntervalCell</a>, <a class="el" href="classLabelCell.html#a54c1b8c857ed4df7526db03464e518f9">LabelCell</a>, <a class="el" href="classLimitCell.html#ada10f18d6985473a44adcbd619d6af74">LimitCell</a>, <a class="el" href="classListCell.html#aa9fdad7dd6a31fd05e630f9ae89d8071">ListCell</a>, <a class="el" href="classLongNumberCell.html#a3c270d64d34475436667ab6369635110">LongNumberCell</a>, <a class="el" href="classMatrCell.html#a90dac27e04491b35d2585170d79193e4">MatrCell</a>, <a class="el" href="classParenCell.html#aea6dfcf554f57babee92235fb8f83096">ParenCell</a>, <a class="el" href="classSqrtCell.html#a94d92928ffd7d10034499040c96e4d10">SqrtCell</a>, <a class="el" href="classSubCell.html#a9a7565b8acd7198a17cd341cec76b544">SubCell</a>, <a class="el" href="classSubSupCell.html#ae2b6e7b8ea5e1c8cc66b255b86a7d770">SubSupCell</a>, <a class="el" href="classSumCell.html#a7cbe7959fe940113e9a3684271d43897">SumCell</a>, <a class="el" href="classTextCell.html#ab04a7643a14776359e738f167b03c0d4">TextCell</a>, and <a class="el" href="classImgCellBase.html#aa10874ee2bf6fb10f9326c32a7b9bbd6">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classSpacerGroupCell.html#a089a02b06dd824723bc6c5efc4be2621">SpacerGroupCell</a>, <a class="el" href="classAbsCell.html#a8d94c4cd02c87ce4164a1eb58b6e1949">AbsCell</a>, <a class="el" href="classAtCell.html#ad8297579037c018f7cd9f1b67f0e9b68">AtCell</a>, <a class="el" href="classDiffCell.html#aec119b040f4f7f9ef405a512c61db772">DiffCell</a>, <a class="el" href="classDigitCell.html#ac4c1de5bb6ebcc06690865daba5e9f9b">DigitCell</a>, <a class="el" href="classEditorCell.html#ae68686dc7de3f4c35c6eeac935ee190d">EditorCell</a>, <a class="el" href="classExptCell.html#a72a3430c4717291c9bda6ab6e5183652">ExptCell</a>, <a class="el" href="classFracCell.html#a8e7aa11fdf6302652dadf9f3ad84f7ad">FracCell</a>, <a class="el" href="classFunCell.html#a256f720c21c06218deb56dff413d7ad8">FunCell</a>, <a class="el" href="classGroupCell.html#a763be2edcc8645b48a49b1da731c83e8">GroupCell</a>, <a class="el" href="classImgCell.html#a107cdb81e715facd442ed21acd277719">ImgCell</a>, <a class="el" href="classIntCell.html#aeaa0da90c9b3991d7e2b88bef46e8a87">IntCell</a>, <a class="el" href="classIntervalCell.html#ac9cbac0e22b28ad2360befeda1ae7a68">IntervalCell</a>, <a class="el" href="classLabelCell.html#a54c1b8c857ed4df7526db03464e518f9">LabelCell</a>, <a class="el" href="classLimitCell.html#ada10f18d6985473a44adcbd619d6af74">LimitCell</a>, <a class="el" href="classListCell.html#aa9fdad7dd6a31fd05e630f9ae89d8071">ListCell</a>, <a class="el" href="classLongNumberCell.html#a3c270d64d34475436667ab6369635110">LongNumberCell</a>, <a class="el" href="classMatrCell.html#a90dac27e04491b35d2585170d79193e4">MatrCell</a>, <a class="el" href="classParenCell.html#aea6dfcf554f57babee92235fb8f83096">ParenCell</a>, <a class="el" href="classSqrtCell.html#a94d92928ffd7d10034499040c96e4d10">SqrtCell</a>, <a class="el" href="classSubCell.html#a9a7565b8acd7198a17cd341cec76b544">SubCell</a>, <a class="el" href="classSubSupCell.html#ae2b6e7b8ea5e1c8cc66b255b86a7d770">SubSupCell</a>, <a class="el" href="classSumCell.html#a7cbe7959fe940113e9a3684271d43897">SumCell</a>, <a class="el" href="classTextCell.html#ab04a7643a14776359e738f167b03c0d4">TextCell</a>, and <a class="el" href="classImgCellBase.html#a1f5e80f7b0530e1d6d9474b627bb4083">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3265,7 +3528,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
   </dd>
 </dl>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#ac3a292ab7d72829835b49ceb185e2a46">AbsCell</a>, <a class="el" href="classAtCell.html#ac3a292ab7d72829835b49ceb185e2a46">AtCell</a>, <a class="el" href="classDiffCell.html#ac3a292ab7d72829835b49ceb185e2a46">DiffCell</a>, <a class="el" href="classDigitCell.html#ac3a292ab7d72829835b49ceb185e2a46">DigitCell</a>, <a class="el" href="classEditorCell.html#ac3a292ab7d72829835b49ceb185e2a46">EditorCell</a>, <a class="el" href="classExptCell.html#ac3a292ab7d72829835b49ceb185e2a46">ExptCell</a>, <a class="el" href="classFracCell.html#ac3a292ab7d72829835b49ceb185e2a46">FracCell</a>, <a class="el" href="classFunCell.html#ac3a292ab7d72829835b49ceb185e2a46">FunCell</a>, <a class="el" href="classGroupCell.html#ac3a292ab7d72829835b49ceb185e2a46">GroupCell</a>, <a class="el" href="classImgCell.html#ac3a292ab7d72829835b49ceb185e2a46">ImgCell</a>, <a class="el" href="classIntCell.html#ac3a292ab7d72829835b49ceb185e2a46">IntCell</a>, <a class="el" href="classIntervalCell.html#ac3a292ab7d72829835b49ceb185e2a46">IntervalCell</a>, <a class="el" href="classLabelCell.html#ac3a292ab7d72829835b49ceb185e2a46">LabelCell</a>, <a class="el" href="classLimitCell.html#ac3a292ab7d72829835b49ceb185e2a46">LimitCell</a>, <a class="el" href="classListCell.html#ac3a292ab7d72829835b49ceb185e2a46">ListCell</a>, <a class="el" href="classLongNumberCell.html#ac3a292ab7d72829835b49ceb185e2a46">LongNumberCell</a>, <a class="el" href="classMatrCell.html#ac3a292ab7d72829835b49ceb185e2a46">MatrCell</a>, <a class="el" href="classParenCell.html#ac3a292ab7d72829835b49ceb185e2a46">ParenCell</a>, <a class="el" href="classSqrtCell.html#ac3a292ab7d72829835b49ceb185e2a46">SqrtCell</a>, <a class="el" href="classSubCell.html#ac3a292ab7d72829835b49ceb185e2a46">SubCell</a>, <a class="el" href="classSubSupCell.html#ac3a292ab7d72829835b49ceb185e2a46">SubSupCell</a>, <a class="el" href="classSumCell.html#ac3a292ab7d72829835b49ceb185e2a46">SumCell</a>, <a class="el" href="classTextCell.html#ac3a292ab7d72829835b49ceb185e2a46">TextCell</a>, <a class="el" href="classVisiblyInvalidCell.html#ac3a292ab7d72829835b49ceb185e2a46">VisiblyInvalidCell</a>, <a class="el" href="classAbsCell.html#aa49192ea73524a90b0b391b9a025f3ba">AbsCell</a>, <a class="el" href="classAtCell.html#a2847658d10a387336f053b68baa93501">AtCell</a>, <a class="el" href="classDiffCell.html#afaf02448439cd7e9fab183df66066ab9">DiffCell</a>, <a class="el" href="classDigitCell.html#a9d19465f58e3dfbe93c1e7ceadf2f36d">DigitCell</a>, <a class="el" href="classEditorCell.html#a0c501b3377562679416610686739fb5a">EditorCell</a>, <a class="el" href="classExptCell.html#a6e39fc3a7a47b803e486bfb0784decc0">ExptCell</a>, <a class="el" href="classFracCell.html#aa857e34e3c38ca66bcf4a94f42f4c86b">FracCell</a>, <a class="el" href="classFunCell.html#aa344e8bd2bbfde493b5dcd48c72c74b8">FunCell</a>, <a class="el" href="classGroupCell.html#ab59ac68eaf948cae44ad70cb37bac65b">GroupCell</a>, <a class="el" href="classImgCell.html#a09951a36c77f268c1284611e2794243f">ImgCell</a>, <a class="el" href="classIntCell.html#a3252e30d84d3ef4fa9c9feb73abab905">IntCell</a>, <a class="el" href="classIntervalCell.html#a6a8ce7b35f86c8f01d9b371f5bf2c92c">IntervalCell</a>, <a class="el" href="classLabelCell.html#af0ea0a5548b2f8907d038a962b557f88">LabelCell</a>, <a class="el" href="classLimitCell.html#a06461404f676a4c8ee5c2ac18d82fac6">LimitCell</a>, <a class="el" href="classListCell.html#a75fa15e1b9b5e720d47cef1ef263fb80">ListCell</a>, <a class="el" href="classLongNumberCell.html#ae9b9183939794235f38107d7a2f91864">LongNumberCell</a>, <a class="el" href="classMatrCell.html#a85f6702f15fa715bce2e14d6ccd7326f">MatrCell</a>, <a class="el" href="classParenCell.html#a9f49d568f234d77c34c7c5ca09271762">ParenCell</a>, <a class="el" href="classSqrtCell.html#a01ea704f10080b96a01e1b7506ef137c">SqrtCell</a>, <a class="el" href="classSubCell.html#aef6c5ac294afd005388407155099b9df">SubCell</a>, <a class="el" href="classSubSupCell.html#aa6ac1adb670aef2080d5a1053049856f">SubSupCell</a>, <a class="el" href="classSumCell.html#aa03412a740a3783ed7f367aab04824a8">SumCell</a>, <a class="el" href="classTextCell.html#a1517a498482284bd344b617c210e85f9">TextCell</a>, and <a class="el" href="classVisiblyInvalidCell.html#aa0b366d678abd4c0d9d6c6497c4db435">VisiblyInvalidCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#ac3a292ab7d72829835b49ceb185e2a46">AbsCell</a>, <a class="el" href="classAtCell.html#ac3a292ab7d72829835b49ceb185e2a46">AtCell</a>, <a class="el" href="classDiffCell.html#ac3a292ab7d72829835b49ceb185e2a46">DiffCell</a>, <a class="el" href="classEditorCell.html#ac3a292ab7d72829835b49ceb185e2a46">EditorCell</a>, <a class="el" href="classExptCell.html#ac3a292ab7d72829835b49ceb185e2a46">ExptCell</a>, <a class="el" href="classFracCell.html#ac3a292ab7d72829835b49ceb185e2a46">FracCell</a>, <a class="el" href="classFunCell.html#ac3a292ab7d72829835b49ceb185e2a46">FunCell</a>, <a class="el" href="classGroupCell.html#ac3a292ab7d72829835b49ceb185e2a46">GroupCell</a>, <a class="el" href="classImgCell.html#ac3a292ab7d72829835b49ceb185e2a46">ImgCell</a>, <a class="el" href="classIntCell.html#ac3a292ab7d72829835b49ceb185e2a46">IntCell</a>, <a class="el" href="classIntervalCell.html#ac3a292ab7d72829835b49ceb185e2a46">IntervalCell</a>, <a class="el" href="classLimitCell.html#ac3a292ab7d72829835b49ceb185e2a46">LimitCell</a>, <a class="el" href="classListCell.html#ac3a292ab7d72829835b49ceb185e2a46">ListCell</a>, <a class="el" href="classLongNumberCell.html#ac3a292ab7d72829835b49ceb185e2a46">LongNumberCell</a>, <a class="el" href="classMatrCell.html#ac3a292ab7d72829835b49ceb185e2a46">MatrCell</a>, <a class="el" href="classParenCell.html#ac3a292ab7d72829835b49ceb185e2a46">ParenCell</a>, <a class="el" href="classSqrtCell.html#ac3a292ab7d72829835b49ceb185e2a46">SqrtCell</a>, <a class="el" href="classSubCell.html#ac3a292ab7d72829835b49ceb185e2a46">SubCell</a>, <a class="el" href="classSubSupCell.html#ac3a292ab7d72829835b49ceb185e2a46">SubSupCell</a>, <a class="el" href="classSumCell.html#ac3a292ab7d72829835b49ceb185e2a46">SumCell</a>, <a class="el" href="classTextCell.html#ac3a292ab7d72829835b49ceb185e2a46">TextCell</a>, <a class="el" href="classAbsCell.html#aa49192ea73524a90b0b391b9a025f3ba">AbsCell</a>, <a class="el" href="classAtCell.html#a2847658d10a387336f053b68baa93501">AtCell</a>, <a class="el" href="classDiffCell.html#afaf02448439cd7e9fab183df66066ab9">DiffCell</a>, <a class="el" href="classEditorCell.html#a0c501b3377562679416610686739fb5a">EditorCell</a>, <a class="el" href="classExptCell.html#a6e39fc3a7a47b803e486bfb0784decc0">ExptCell</a>, <a class="el" href="classFracCell.html#aa857e34e3c38ca66bcf4a94f42f4c86b">FracCell</a>, <a class="el" href="classFunCell.html#aa344e8bd2bbfde493b5dcd48c72c74b8">FunCell</a>, <a class="el" href="classGroupCell.html#ab59ac68eaf948cae44ad70cb37bac65b">GroupCell</a>, <a class="el" href="classImgCell.html#a09951a36c77f268c1284611e2794243f">ImgCell</a>, <a class="el" href="classIntCell.html#a3252e30d84d3ef4fa9c9feb73abab905">IntCell</a>, <a class="el" href="classIntervalCell.html#a6a8ce7b35f86c8f01d9b371f5bf2c92c">IntervalCell</a>, <a class="el" href="classLimitCell.html#a06461404f676a4c8ee5c2ac18d82fac6">LimitCell</a>, <a class="el" href="classListCell.html#a75fa15e1b9b5e720d47cef1ef263fb80">ListCell</a>, <a class="el" href="classLongNumberCell.html#ae9b9183939794235f38107d7a2f91864">LongNumberCell</a>, <a class="el" href="classMatrCell.html#a85f6702f15fa715bce2e14d6ccd7326f">MatrCell</a>, <a class="el" href="classParenCell.html#a9f49d568f234d77c34c7c5ca09271762">ParenCell</a>, <a class="el" href="classSqrtCell.html#a01ea704f10080b96a01e1b7506ef137c">SqrtCell</a>, <a class="el" href="classSubCell.html#aef6c5ac294afd005388407155099b9df">SubCell</a>, <a class="el" href="classSubSupCell.html#aa6ac1adb670aef2080d5a1053049856f">SubSupCell</a>, <a class="el" href="classSumCell.html#aa03412a740a3783ed7f367aab04824a8">SumCell</a>, and <a class="el" href="classTextCell.html#a1517a498482284bd344b617c210e85f9">TextCell</a>.</p>
 
 </div>
 </div>
@@ -3474,6 +3737,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a9c188747e83c42019f7d8c6e87e9829f" name="a9c188747e83c42019f7d8c6e87e9829f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c188747e83c42019f7d8c6e87e9829f">&#9670;&#160;</a></span>SumOfWidths()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Cell::SumOfWidths </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How many pixels is this list of cells wide, if we don't break it into lines? </p>
+<p>Not cached: it depends on every cell up to the end of the list, so a cache would have to be invalidated in every cell before one that changed &ndash; which, appending one output line after another, made the output quadratically slow to lay out (GH #2594). It is only ever asked of short inner lists (a fraction's numerator, a matrix entry, ...) and the input label, where walking the list costs no more than looking up a cache did. </p>
+
+</div>
+</div>
 <a id="a7b5c4d0905ff7ec01f93d00ba812e42c" name="a7b5c4d0905ff7ec01f93d00ba812e42c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7b5c4d0905ff7ec01f93d00ba812e42c">&#9670;&#160;</a></span>SwitchCaretDisplay()</h2>
 
@@ -3579,6 +3870,138 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a7c92ad0dd368c30fe13061544187b773" name="a7c92ad0dd368c30fe13061544187b773"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c92ad0dd368c30fe13061544187b773">&#9670;&#160;</a></span>TeXGroup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::TeXGroup </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>tex</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Makes a piece of LaTeX usable as the base or the argument of ^ or _. </p>
+<p>Returns tex unchanged if TeX already reads it as one unit &ndash; a single character, a single control sequence like \alpha or a group that is enclosed in braces from start to end &ndash; and wraps it in braces otherwise. This keeps x^2 from becoming {{x}^{2}} while a multi-token base like x_1 still gets the braces that keep x_1^2 from being a "double subscript". </p>
+
+</div>
+</div>
+<a id="ae49c7ac1f070e992058117f2b1e34ff1" name="ae49c7ac1f070e992058117f2b1e34ff1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae49c7ac1f070e992058117f2b1e34ff1">&#9670;&#160;</a></span>TeXLinear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Cell::TeXLinear </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether this cell is exported in the linear form the export's layout chose. </p>
+<p>True only for the LaTeX export's own layout (<a class="el" href="classConfiguration.html" title="The configuration storage for the current worksheet.">Configuration</a>:: TeXFollowsLayout()), and only if that layout showed this cell in its linear form because the 2<a class="el" href="classD.html">D</a> one was wider than a LaTeX page. </p>
+
+</div>
+</div>
+<a id="ae583b5e7b2ef32efd2bff12258a6c4f1" name="ae583b5e7b2ef32efd2bff12258a6c4f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae583b5e7b2ef32efd2bff12258a6c4f1">&#9670;&#160;</a></span>TeXLineBreaks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::TeXLineBreaks </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>tex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *&#160;</td>
+          <td class="paramname"><em>broken</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Replace the texSoftBreak marks of an equation by line breaks. </p>
+<p><a class="el" href="classA.html">A</a> line break (\ in a multline) is only allowed at the top level of the equation: inside braces, \left...\right or an environment (a pmatrix, say) it either is a TeX error or means something else. So a mark there is dropped, and the rest become "\\" and a newline.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tex</td><td>The equation's contents. </td></tr>
+    <tr><td class="paramname">broken</td><td>Set to whether any line break was kept. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8f041dd6aa0665df08a23e570b0f858c" name="a8f041dd6aa0665df08a23e570b0f858c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f041dd6aa0665df08a23e570b0f858c">&#9670;&#160;</a></span>TeXNeedsGrowingDelimiters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Cell::TeXNeedsGrowingDelimiters </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>tex</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether delimiters around this LaTeX need to grow with their contents. </p>
+<p>True if tex contains something taller than a line of text: a fraction, a big operator, a root, a matrix or growing delimiters of its own. Only then are \left( ... \right) worth their extra markup; around a plain x+1 they only add noise. </p>
+
+</div>
+</div>
 <a id="a986122b0a11dcba1aff6480733bd650c" name="a986122b0a11dcba1aff6480733bd650c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a986122b0a11dcba1aff6480733bd650c">&#9670;&#160;</a></span>ToMathML()</h2>
 
@@ -3604,7 +4027,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Convert this cell to a representation fit for saving in a .wxmx file. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#a6e52c6ca6ffcba5e4d9cf0edf3112eb5">AbsCell</a>, <a class="el" href="classAtCell.html#abf5a9e55a3985eafbc670a191733ae86">AtCell</a>, <a class="el" href="classDiffCell.html#ab7838781ffbbb1d5b47aadfb5ab3fbee">DiffCell</a>, <a class="el" href="classExptCell.html#aebb4fce52af90adec0cd714b1ae16bfb">ExptCell</a>, <a class="el" href="classFracCell.html#a6eac60b5ad8cfc02b4d65c2baa2a3850">FracCell</a>, <a class="el" href="classFunCell.html#ab17c426a3121d554b7a0c7b025acfd45">FunCell</a>, <a class="el" href="classImgCell.html#adf03ac887447832369ad519fccfb4b26">ImgCell</a>, <a class="el" href="classIntCell.html#a00f88ef82804c2fafce49d986b8acf80">IntCell</a>, <a class="el" href="classIntervalCell.html#ac08ed5aba2a37ea4923a546b93253bc9">IntervalCell</a>, <a class="el" href="classLimitCell.html#aac34ab9a6f6205541185edbb8cc635da">LimitCell</a>, <a class="el" href="classListCell.html#a6b6613548f19333ddb0bc6bf6d6cbf4c">ListCell</a>, <a class="el" href="classMatrCell.html#a7a2dd28a578620b2501d95bd5147c1a5">MatrCell</a>, <a class="el" href="classParenCell.html#a10195c9b44dbd57377fb485f9cbf98f4">ParenCell</a>, <a class="el" href="classSqrtCell.html#a1e7ed335868e678b045eafe1c8bb489c">SqrtCell</a>, <a class="el" href="classSubCell.html#aed4963acd33b2f4f6adac646302e489f">SubCell</a>, <a class="el" href="classSubSupCell.html#a8048762801bfe0683dda74c715c2ca6d">SubSupCell</a>, <a class="el" href="classSumCell.html#a14934a6057a30c6ae5b193f619579a8b">SumCell</a>, and <a class="el" href="classTextCell.html#a529b250f6cd5306934acda957eb1cfa6">TextCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a6e52c6ca6ffcba5e4d9cf0edf3112eb5">AbsCell</a>, <a class="el" href="classAtCell.html#abf5a9e55a3985eafbc670a191733ae86">AtCell</a>, <a class="el" href="classAttachmentCell.html#af89e4236a14d556dd9aa440b227dc51d">AttachmentCell</a>, <a class="el" href="classDiffCell.html#ab7838781ffbbb1d5b47aadfb5ab3fbee">DiffCell</a>, <a class="el" href="classExptCell.html#aebb4fce52af90adec0cd714b1ae16bfb">ExptCell</a>, <a class="el" href="classFracCell.html#a6eac60b5ad8cfc02b4d65c2baa2a3850">FracCell</a>, <a class="el" href="classFunCell.html#ab17c426a3121d554b7a0c7b025acfd45">FunCell</a>, <a class="el" href="classImgCell.html#adf03ac887447832369ad519fccfb4b26">ImgCell</a>, <a class="el" href="classIntCell.html#a00f88ef82804c2fafce49d986b8acf80">IntCell</a>, <a class="el" href="classIntervalCell.html#ac08ed5aba2a37ea4923a546b93253bc9">IntervalCell</a>, <a class="el" href="classLimitCell.html#aac34ab9a6f6205541185edbb8cc635da">LimitCell</a>, <a class="el" href="classListCell.html#a6b6613548f19333ddb0bc6bf6d6cbf4c">ListCell</a>, <a class="el" href="classMatrCell.html#a7a2dd28a578620b2501d95bd5147c1a5">MatrCell</a>, <a class="el" href="classParenCell.html#a10195c9b44dbd57377fb485f9cbf98f4">ParenCell</a>, <a class="el" href="classSqrtCell.html#a1e7ed335868e678b045eafe1c8bb489c">SqrtCell</a>, <a class="el" href="classSubCell.html#aed4963acd33b2f4f6adac646302e489f">SubCell</a>, <a class="el" href="classSubSupCell.html#a8048762801bfe0683dda74c715c2ca6d">SubSupCell</a>, <a class="el" href="classSumCell.html#a14934a6057a30c6ae5b193f619579a8b">SumCell</a>, and <a class="el" href="classTextCell.html#a529b250f6cd5306934acda957eb1cfa6">TextCell</a>.</p>
 
 </div>
 </div>
@@ -3633,7 +4056,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Convert this cell to its Matlab representation. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#af808dfc6d2102080a15f728b0becbbb1">AbsCell</a>, <a class="el" href="classAtCell.html#aa1436a06604cf9f40078e44b25961d6a">AtCell</a>, <a class="el" href="classDiffCell.html#a388028ff728ff0072296ce2f14f1c134">DiffCell</a>, <a class="el" href="classEditorCell.html#abcc90bbc517bd418ee853a609118f73d">EditorCell</a>, <a class="el" href="classExptCell.html#a16815177b9b6ff6d1f3db01f4a4d1073">ExptCell</a>, <a class="el" href="classFracCell.html#a3a2db0ee52b7140972be307f91f10dd7">FracCell</a>, <a class="el" href="classFunCell.html#a56249ecc708d81343fcdb0e74f9a3184">FunCell</a>, <a class="el" href="classImgCell.html#ae19d22786d13162f9f589e7bc0a01fb6">ImgCell</a>, <a class="el" href="classIntCell.html#a2800f21f3504c2eab1100326e2e60f7d">IntCell</a>, <a class="el" href="classIntervalCell.html#a3707755c8f56eda2a528a124cda2453d">IntervalCell</a>, <a class="el" href="classLimitCell.html#a9154004c52cd71d06375b01149fbc880">LimitCell</a>, <a class="el" href="classListCell.html#ad9bb1fb8acfc3eff195c21e406b45c4e">ListCell</a>, <a class="el" href="classMatrCell.html#ae06c4cb971ff43fe55e998d16fb9728c">MatrCell</a>, <a class="el" href="classParenCell.html#a5f8b5c56336063d24947206df0ec7939">ParenCell</a>, <a class="el" href="classSetCell.html#ae96413e4e2a9019c95356d919269f88f">SetCell</a>, <a class="el" href="classSqrtCell.html#a9cf94ea870ce156151173bf3dd88a580">SqrtCell</a>, <a class="el" href="classSubCell.html#a62045eea19d5e97524ed787f5811a3b9">SubCell</a>, <a class="el" href="classSubSupCell.html#a9122f8b8cd180f7751d80f39f8ea4cfc">SubSupCell</a>, <a class="el" href="classSumCell.html#a1671d2660ddca08350f43817b06d8da5">SumCell</a>, <a class="el" href="classTextCell.html#a6265f7475591b3ec4e18295b5c789446">TextCell</a>, and <a class="el" href="classImgCellBase.html#aa1534da0b9a440e3f7edf4c01f9119c3">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#af808dfc6d2102080a15f728b0becbbb1">AbsCell</a>, <a class="el" href="classAtCell.html#aa1436a06604cf9f40078e44b25961d6a">AtCell</a>, <a class="el" href="classAttachmentCell.html#a3bb6992f85092db7ee1c4b4155553fd2">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a388028ff728ff0072296ce2f14f1c134">DiffCell</a>, <a class="el" href="classEditorCell.html#abcc90bbc517bd418ee853a609118f73d">EditorCell</a>, <a class="el" href="classExptCell.html#a16815177b9b6ff6d1f3db01f4a4d1073">ExptCell</a>, <a class="el" href="classFracCell.html#a3a2db0ee52b7140972be307f91f10dd7">FracCell</a>, <a class="el" href="classFunCell.html#a56249ecc708d81343fcdb0e74f9a3184">FunCell</a>, <a class="el" href="classImgCell.html#ae19d22786d13162f9f589e7bc0a01fb6">ImgCell</a>, <a class="el" href="classIntCell.html#a2800f21f3504c2eab1100326e2e60f7d">IntCell</a>, <a class="el" href="classIntervalCell.html#a3707755c8f56eda2a528a124cda2453d">IntervalCell</a>, <a class="el" href="classLimitCell.html#a9154004c52cd71d06375b01149fbc880">LimitCell</a>, <a class="el" href="classListCell.html#ad9bb1fb8acfc3eff195c21e406b45c4e">ListCell</a>, <a class="el" href="classMatrCell.html#ae06c4cb971ff43fe55e998d16fb9728c">MatrCell</a>, <a class="el" href="classParenCell.html#a5f8b5c56336063d24947206df0ec7939">ParenCell</a>, <a class="el" href="classSetCell.html#ae96413e4e2a9019c95356d919269f88f">SetCell</a>, <a class="el" href="classSqrtCell.html#a9cf94ea870ce156151173bf3dd88a580">SqrtCell</a>, <a class="el" href="classSubCell.html#a62045eea19d5e97524ed787f5811a3b9">SubCell</a>, <a class="el" href="classSubSupCell.html#a9122f8b8cd180f7751d80f39f8ea4cfc">SubSupCell</a>, <a class="el" href="classSumCell.html#a1671d2660ddca08350f43817b06d8da5">SumCell</a>, <a class="el" href="classTextCell.html#a6265f7475591b3ec4e18295b5c789446">TextCell</a>, and <a class="el" href="classImgCellBase.html#ad2703334677bb5aa864c6078ff155e01">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3664,7 +4087,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>If this method returns wxEmptyString this might mean that this cell is better handled in RTF; The OOML can later be translated to the respective RTF maths commands using OMML2RTF.</p>
 <p>Don't know why OMML was implemented in a world that already knows MathML, though. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#aa518ef8fe75c7d2f67e674439f7535e0">AbsCell</a>, <a class="el" href="classAtCell.html#ae4f377c414d8344386e2cbeafd92ca56">AtCell</a>, <a class="el" href="classDiffCell.html#a4eb824842351120298474925256adec3">DiffCell</a>, <a class="el" href="classExptCell.html#a93cbf3449c3177d470d89b60f26aea7b">ExptCell</a>, <a class="el" href="classFracCell.html#a1c176fb83b6ed7df7c5a9944b0caebf8">FracCell</a>, <a class="el" href="classFunCell.html#aa6f854271f27f4a91207167f4503edcf">FunCell</a>, <a class="el" href="classIntCell.html#abac15a30289fd4ff7f1ac1088c8aa1b0">IntCell</a>, <a class="el" href="classIntervalCell.html#aa54fd737efaeae02fa8d9355ff7d8531">IntervalCell</a>, <a class="el" href="classLimitCell.html#a43b10cf7a983ab065f3371d2ecd9dc26">LimitCell</a>, <a class="el" href="classListCell.html#aa9d7fc50974f361e493fddcbbe54168f">ListCell</a>, <a class="el" href="classMatrCell.html#a5bcde3c481e5f361a61a359a097be6b0">MatrCell</a>, <a class="el" href="classParenCell.html#a9703746b5df727298c15a43b9fc49fec">ParenCell</a>, <a class="el" href="classSqrtCell.html#a261c65c34cf47675de28f9f5ec820e9c">SqrtCell</a>, <a class="el" href="classSubCell.html#a6145730af824275ddfb747bc69912dd4">SubCell</a>, <a class="el" href="classSubSupCell.html#a69c7d9e72214e441e6dc8a82279ffdd4">SubSupCell</a>, <a class="el" href="classSumCell.html#afac64a88a5902bf51b5482bad792e795">SumCell</a>, and <a class="el" href="classTextCell.html#a7b7be7a99f385b1242dee190e93bc6ca">TextCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#aa518ef8fe75c7d2f67e674439f7535e0">AbsCell</a>, <a class="el" href="classAtCell.html#ae4f377c414d8344386e2cbeafd92ca56">AtCell</a>, <a class="el" href="classAttachmentCell.html#a920346725987b8f92dc9652264ee377a">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a4eb824842351120298474925256adec3">DiffCell</a>, <a class="el" href="classExptCell.html#a93cbf3449c3177d470d89b60f26aea7b">ExptCell</a>, <a class="el" href="classFracCell.html#a1c176fb83b6ed7df7c5a9944b0caebf8">FracCell</a>, <a class="el" href="classFunCell.html#aa6f854271f27f4a91207167f4503edcf">FunCell</a>, <a class="el" href="classIntCell.html#abac15a30289fd4ff7f1ac1088c8aa1b0">IntCell</a>, <a class="el" href="classIntervalCell.html#aa54fd737efaeae02fa8d9355ff7d8531">IntervalCell</a>, <a class="el" href="classLimitCell.html#a43b10cf7a983ab065f3371d2ecd9dc26">LimitCell</a>, <a class="el" href="classListCell.html#aa9d7fc50974f361e493fddcbbe54168f">ListCell</a>, <a class="el" href="classMatrCell.html#a5bcde3c481e5f361a61a359a097be6b0">MatrCell</a>, <a class="el" href="classParenCell.html#a9703746b5df727298c15a43b9fc49fec">ParenCell</a>, <a class="el" href="classSqrtCell.html#a261c65c34cf47675de28f9f5ec820e9c">SqrtCell</a>, <a class="el" href="classSubCell.html#a6145730af824275ddfb747bc69912dd4">SubCell</a>, <a class="el" href="classSubSupCell.html#a69c7d9e72214e441e6dc8a82279ffdd4">SubSupCell</a>, <a class="el" href="classSumCell.html#afac64a88a5902bf51b5482bad792e795">SumCell</a>, and <a class="el" href="classTextCell.html#a7b7be7a99f385b1242dee190e93bc6ca">TextCell</a>.</p>
 
 </div>
 </div>
@@ -3694,7 +4117,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Returns the cell's representation as RTF. </p>
 <p>If this method returns wxEmptyString this might mean that this cell is better handled in OMML. </p>
 
-<p>Reimplemented in <a class="el" href="classCodeEditorCell.html#aadf6a7ed34a3e21300c4c54a082a2b30">CodeEditorCell</a>, <a class="el" href="classEditorCell.html#a306bdd1169df188b11f673e243a39f9d">EditorCell</a>, <a class="el" href="classGroupCell.html#a401f67e7ce23adbf2a34b9493c86e99e">GroupCell</a>, <a class="el" href="classImgCell.html#abbf7241256e13c1cf94d91718587e6f4">ImgCell</a>, <a class="el" href="classTextCell.html#adb4b7158186deabcbd80d67c28633a1d">TextCell</a>, and <a class="el" href="classImgCellBase.html#a2f2671584e775ebcf368348a194baa7c">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classCodeEditorCell.html#aadf6a7ed34a3e21300c4c54a082a2b30">CodeEditorCell</a>, <a class="el" href="classEditorCell.html#a306bdd1169df188b11f673e243a39f9d">EditorCell</a>, <a class="el" href="classGroupCell.html#a401f67e7ce23adbf2a34b9493c86e99e">GroupCell</a>, <a class="el" href="classImgCell.html#abbf7241256e13c1cf94d91718587e6f4">ImgCell</a>, <a class="el" href="classTextCell.html#adb4b7158186deabcbd80d67c28633a1d">TextCell</a>, and <a class="el" href="classImgCellBase.html#ae4c70087b8538f3dfb57287703d22c6e">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3723,7 +4146,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Returns the cell's representation as a string. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#a8914dbe0c7008dcad6da0753a452ae5e">AbsCell</a>, <a class="el" href="classAtCell.html#a53c8681ffced973efaa8757578ff4c2d">AtCell</a>, <a class="el" href="classDiffCell.html#ae28aeaa68046d0ba75282f5426d7b849">DiffCell</a>, <a class="el" href="classEditorCell.html#a3a5b9c7481505e976eee32c9bc465d76">EditorCell</a>, <a class="el" href="classExptCell.html#afd84f2799f75dbeb548125d721796bf2">ExptCell</a>, <a class="el" href="classFracCell.html#a89597abfa130d349179fb080c66674f8">FracCell</a>, <a class="el" href="classFunCell.html#aba8f0be21fd3af2fc5be8a1447c521f9">FunCell</a>, <a class="el" href="classGroupCell.html#aaca08cdbde3dbb4d6be5269ad8192856">GroupCell</a>, <a class="el" href="classImgCell.html#a00866e26ddde27b3bcb096c14facba64">ImgCell</a>, <a class="el" href="classIntCell.html#a87ca8676207d5826d324d388ec04a5ac">IntCell</a>, <a class="el" href="classIntervalCell.html#a9b178ac0e8c87f25423749b773410e73">IntervalCell</a>, <a class="el" href="classLabelCell.html#a9552b6e0e5521441d5093b239f5e9629">LabelCell</a>, <a class="el" href="classLimitCell.html#a6125333c0db29700786f877f58b97d6a">LimitCell</a>, <a class="el" href="classListCell.html#a62d2373743857e9bce60ac20bcacc97e">ListCell</a>, <a class="el" href="classMatrCell.html#a19076077cadb18e3a778ce01a11616d4">MatrCell</a>, <a class="el" href="classParenCell.html#a9bcfe8b8577a26360507f56da6ba4d7e">ParenCell</a>, <a class="el" href="classSetCell.html#aadca323d363fdf9c8f33c04a3292bc07">SetCell</a>, <a class="el" href="classSqrtCell.html#a0402eed02c85ae3143b351d62b9d9fbe">SqrtCell</a>, <a class="el" href="classSubCell.html#a934ddc4c41527d4043117bd1c4d69615">SubCell</a>, <a class="el" href="classSubSupCell.html#a8cce274776785a19187b7ff45337e883">SubSupCell</a>, <a class="el" href="classSumCell.html#a6be974c534a5e89f83993f6b02d5ff02">SumCell</a>, <a class="el" href="classTextCell.html#ae34197ddbbdece9ef6d98139d30a0766">TextCell</a>, and <a class="el" href="classImgCellBase.html#a347d469ad780f49eaea5a2aeef9e7d35">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a8914dbe0c7008dcad6da0753a452ae5e">AbsCell</a>, <a class="el" href="classAtCell.html#a53c8681ffced973efaa8757578ff4c2d">AtCell</a>, <a class="el" href="classAttachmentCell.html#a00c08229035dc4183382c21d0eb215ca">AttachmentCell</a>, <a class="el" href="classDiffCell.html#ae28aeaa68046d0ba75282f5426d7b849">DiffCell</a>, <a class="el" href="classEditorCell.html#a3a5b9c7481505e976eee32c9bc465d76">EditorCell</a>, <a class="el" href="classExptCell.html#afd84f2799f75dbeb548125d721796bf2">ExptCell</a>, <a class="el" href="classFracCell.html#a89597abfa130d349179fb080c66674f8">FracCell</a>, <a class="el" href="classFunCell.html#aba8f0be21fd3af2fc5be8a1447c521f9">FunCell</a>, <a class="el" href="classGroupCell.html#aaca08cdbde3dbb4d6be5269ad8192856">GroupCell</a>, <a class="el" href="classImgCell.html#a00866e26ddde27b3bcb096c14facba64">ImgCell</a>, <a class="el" href="classIntCell.html#a87ca8676207d5826d324d388ec04a5ac">IntCell</a>, <a class="el" href="classIntervalCell.html#a9b178ac0e8c87f25423749b773410e73">IntervalCell</a>, <a class="el" href="classLabelCell.html#a9552b6e0e5521441d5093b239f5e9629">LabelCell</a>, <a class="el" href="classLimitCell.html#a6125333c0db29700786f877f58b97d6a">LimitCell</a>, <a class="el" href="classListCell.html#a62d2373743857e9bce60ac20bcacc97e">ListCell</a>, <a class="el" href="classMatrCell.html#a19076077cadb18e3a778ce01a11616d4">MatrCell</a>, <a class="el" href="classParenCell.html#a9bcfe8b8577a26360507f56da6ba4d7e">ParenCell</a>, <a class="el" href="classSetCell.html#aadca323d363fdf9c8f33c04a3292bc07">SetCell</a>, <a class="el" href="classSqrtCell.html#a0402eed02c85ae3143b351d62b9d9fbe">SqrtCell</a>, <a class="el" href="classSubCell.html#a934ddc4c41527d4043117bd1c4d69615">SubCell</a>, <a class="el" href="classSubSupCell.html#a8cce274776785a19187b7ff45337e883">SubSupCell</a>, <a class="el" href="classSumCell.html#a6be974c534a5e89f83993f6b02d5ff02">SumCell</a>, <a class="el" href="classTextCell.html#ae34197ddbbdece9ef6d98139d30a0766">TextCell</a>, and <a class="el" href="classImgCellBase.html#a48db87e421fae229f383ec336b0ca757">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3752,7 +4175,37 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Convert this cell to its LaTeX representation. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#ab7605be56d0cb8ca5c1c182516b6e754">AbsCell</a>, <a class="el" href="classAtCell.html#ab3c8a3c2a7a7a52083092208a9222170">AtCell</a>, <a class="el" href="classDiffCell.html#ae988ca013dff9e92b3e0bde89bee7a7d">DiffCell</a>, <a class="el" href="classEditorCell.html#a6d632aeeaaa9a69dd7f82fdb693ed1a9">EditorCell</a>, <a class="el" href="classExptCell.html#a1f927cde010b4e0836d97586f646865d">ExptCell</a>, <a class="el" href="classFracCell.html#a18c4dd26a63e5154e096195b24b58fd2">FracCell</a>, <a class="el" href="classFunCell.html#a7579b53a0843d5ac87209fe2681ed2ac">FunCell</a>, <a class="el" href="classGroupCell.html#a37fb80968a90257f8dfc49877b065fd3">GroupCell</a>, <a class="el" href="classImgCell.html#a66bb4d8ccff17290686d8c28724675fc">ImgCell</a>, <a class="el" href="classIntCell.html#a8d8b553f133bc75b8446de4f54cbb3a5">IntCell</a>, <a class="el" href="classIntervalCell.html#a066f492491b2566a8bd212ff8778808d">IntervalCell</a>, <a class="el" href="classLimitCell.html#a338efbd3aa01ed66098894af4cba7a77">LimitCell</a>, <a class="el" href="classListCell.html#ac2a0e09b1e9cdf7b2d2155b804fbba23">ListCell</a>, <a class="el" href="classMatrCell.html#a91bb94f5351ad934c1c41ec21a7e22c7">MatrCell</a>, <a class="el" href="classParenCell.html#a2a954553489508481830e520bd003471">ParenCell</a>, <a class="el" href="classSetCell.html#a0b21909e3674ea9700e2d00d11a18331">SetCell</a>, <a class="el" href="classSqrtCell.html#a9d17d8d728e09afad04559f80ec52b43">SqrtCell</a>, <a class="el" href="classSubCell.html#a457fa29d2ca332a78aede2922a2e97f5">SubCell</a>, <a class="el" href="classSubSupCell.html#a36aeba51afaace17e4b4cd871a4a565e">SubSupCell</a>, <a class="el" href="classSumCell.html#a71f9db330afdfce9a6b564fb597407da">SumCell</a>, <a class="el" href="classTextCell.html#a22ee78b7d0af748e1557c2893b50cdbb">TextCell</a>, and <a class="el" href="classImgCellBase.html#ab35a1b6facf8de340cd7f82d91b44fb4">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#ab7605be56d0cb8ca5c1c182516b6e754">AbsCell</a>, <a class="el" href="classAtCell.html#ab3c8a3c2a7a7a52083092208a9222170">AtCell</a>, <a class="el" href="classAttachmentCell.html#aa908c939b5a7d05493eddf751ba73984">AttachmentCell</a>, <a class="el" href="classDiffCell.html#ae988ca013dff9e92b3e0bde89bee7a7d">DiffCell</a>, <a class="el" href="classEditorCell.html#a6d632aeeaaa9a69dd7f82fdb693ed1a9">EditorCell</a>, <a class="el" href="classExptCell.html#a1f927cde010b4e0836d97586f646865d">ExptCell</a>, <a class="el" href="classFracCell.html#a18c4dd26a63e5154e096195b24b58fd2">FracCell</a>, <a class="el" href="classFunCell.html#a7579b53a0843d5ac87209fe2681ed2ac">FunCell</a>, <a class="el" href="classGroupCell.html#a37fb80968a90257f8dfc49877b065fd3">GroupCell</a>, <a class="el" href="classImgCell.html#a66bb4d8ccff17290686d8c28724675fc">ImgCell</a>, <a class="el" href="classIntCell.html#a8d8b553f133bc75b8446de4f54cbb3a5">IntCell</a>, <a class="el" href="classIntervalCell.html#a066f492491b2566a8bd212ff8778808d">IntervalCell</a>, <a class="el" href="classLimitCell.html#a338efbd3aa01ed66098894af4cba7a77">LimitCell</a>, <a class="el" href="classListCell.html#ac2a0e09b1e9cdf7b2d2155b804fbba23">ListCell</a>, <a class="el" href="classLongNumberCell.html#a5533cb60c9724b9bf7545072b16ee70f">LongNumberCell</a>, <a class="el" href="classMatrCell.html#a91bb94f5351ad934c1c41ec21a7e22c7">MatrCell</a>, <a class="el" href="classParenCell.html#a2a954553489508481830e520bd003471">ParenCell</a>, <a class="el" href="classSetCell.html#a0b21909e3674ea9700e2d00d11a18331">SetCell</a>, <a class="el" href="classSqrtCell.html#a9d17d8d728e09afad04559f80ec52b43">SqrtCell</a>, <a class="el" href="classSubCell.html#a457fa29d2ca332a78aede2922a2e97f5">SubCell</a>, <a class="el" href="classSubSupCell.html#a36aeba51afaace17e4b4cd871a4a565e">SubSupCell</a>, <a class="el" href="classSumCell.html#a71f9db330afdfce9a6b564fb597407da">SumCell</a>, <a class="el" href="classTextCell.html#a22ee78b7d0af748e1557c2893b50cdbb">TextCell</a>, and <a class="el" href="classImgCellBase.html#ad46f444ad93f01554b7b7f4faba65e0a">ImgCellBase</a>.</p>
+
+</div>
+</div>
+<a id="a198fc5cac321c9b5d12f5e069812513a" name="a198fc5cac321c9b5d12f5e069812513a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a198fc5cac321c9b5d12f5e069812513a">&#9670;&#160;</a></span>ToTypst()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::ToTypst </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this cell to Typst maths (GH #2687) </p>
+<p>Typst needs no counterpart of <a class="el" href="classCell.html#a7c92ad0dd368c30fe13061544187b773" title="Makes a piece of LaTeX usable as the base or the argument of ^ or _.">TeXGroup()</a> or <a class="el" href="classCell.html#a8f041dd6aa0665df08a23e570b0f858c" title="Whether delimiters around this LaTeX need to grow with their contents.">TeXNeedsGrowingDelimiters()</a>: the helpers in <a class="el" href="TypstMarkup_8h.html" title="The building blocks of the Typst export (GH #2687).">TypstMarkup.h</a> group scripts and arguments, and Typst sizes matching delimiters to their contents by itself. </p>
+
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a32d4b1c371f4c0a02b80465cb5e455cb">AbsCell</a>, <a class="el" href="classAtCell.html#a9ada34bd8855231fc75a1d4e5445ed50">AtCell</a>, <a class="el" href="classAttachmentCell.html#ac55ec1927b5398ba981b76ef1346ef3f">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a31ced3f25b14119f24d247905f725143">DiffCell</a>, <a class="el" href="classEditorCell.html#aa6124bc280c47fb96cc002f7750869e9">EditorCell</a>, <a class="el" href="classExptCell.html#a3cd794695c45e5371533cd8b5fdecb1f">ExptCell</a>, <a class="el" href="classFracCell.html#a3a03dc5df33d86e159177b43208964c2">FracCell</a>, <a class="el" href="classFunCell.html#af6f9014c3c8e8e7bab0df054687616dc">FunCell</a>, <a class="el" href="classGroupCell.html#a3822104108864a99636ae2f370aa1e94">GroupCell</a>, <a class="el" href="classImgCell.html#a3788156e2e0c99a368199a1dd76299ad">ImgCell</a>, <a class="el" href="classIntCell.html#ac427230eb6b32764a355bb8df95578ee">IntCell</a>, <a class="el" href="classIntervalCell.html#ab16fcf1216d134149e7670ec5842d8b1">IntervalCell</a>, <a class="el" href="classLimitCell.html#aa7cf8ff1fc6644fe5f347ad2e480adad">LimitCell</a>, <a class="el" href="classListCell.html#a9c81c2fdef102b36e52265cb89e9c312">ListCell</a>, <a class="el" href="classMatrCell.html#a864eb58321043ebfa1e2abe182e36f05">MatrCell</a>, <a class="el" href="classParenCell.html#a663485bc1055328d6a4084bfe043c2bb">ParenCell</a>, <a class="el" href="classSetCell.html#abbff3d5e6829b45eca5e058e779e4ba6">SetCell</a>, <a class="el" href="classSqrtCell.html#a7fd1616788cfdfbaeb20f95d06b17c19">SqrtCell</a>, <a class="el" href="classSubCell.html#ad2e055f4497f529d6c92790887cd6bd6">SubCell</a>, <a class="el" href="classSubSupCell.html#ae3df9c8c0484e787ce57e2304d951af9">SubSupCell</a>, <a class="el" href="classSumCell.html#ae479b7b9b26f849b2efb5a853380de9a">SumCell</a>, and <a class="el" href="classTextCell.html#a081ad5e02663d355e55f65bcf31b648e">TextCell</a>.</p>
 
 </div>
 </div>
@@ -3781,7 +4234,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Convert this cell to a representation fit for saving in a .wxmx file. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#a0049ac878f64925ad518ee488537b899">AbsCell</a>, <a class="el" href="classAtCell.html#ae2ccba0f358bf46b4bb2cdbfccf1c3c7">AtCell</a>, <a class="el" href="classDiffCell.html#a4b9954784340ae66498f11ff17a5814d">DiffCell</a>, <a class="el" href="classEditorCell.html#a24abc47fc2fb20832d7c30f850936357">EditorCell</a>, <a class="el" href="classExptCell.html#a667c4e04026bbafb0a45623151ac98be">ExptCell</a>, <a class="el" href="classFracCell.html#a7ae1635c1036635569d86575c3645961">FracCell</a>, <a class="el" href="classFunCell.html#a3117fb992b3cff36f2aac460c26393df">FunCell</a>, <a class="el" href="classGroupCell.html#ad765c2e236d2700a658a5f9eab5e7c61">GroupCell</a>, <a class="el" href="classImgCell.html#a7e099d57695fe2ef65afbb0c6f71ce76">ImgCell</a>, <a class="el" href="classIntCell.html#a17a5fe34f8e7522b8a7434d6e73eb096">IntCell</a>, <a class="el" href="classIntervalCell.html#a5b93670fad8ee271f019485685934469">IntervalCell</a>, <a class="el" href="classLabelCell.html#a9cb9df2e0cc9a88352a039a3a08777e6">LabelCell</a>, <a class="el" href="classLimitCell.html#afa11f67c78a718330cf9b050a057fd1a">LimitCell</a>, <a class="el" href="classListCell.html#aee52af8aa73b4cc7aa531f473ac1cd0d">ListCell</a>, <a class="el" href="classMatrCell.html#a53a209a3d9fa36f1a0de78d6b97860f0">MatrCell</a>, <a class="el" href="classParenCell.html#a24316e054a728d272b77c29f072c3f4b">ParenCell</a>, <a class="el" href="classSetCell.html#aeeec9354f09e917eee2fe26852abdea0">SetCell</a>, <a class="el" href="classSqrtCell.html#ac636896ba221f065290076f8e3c0551f">SqrtCell</a>, <a class="el" href="classSubCell.html#a8ef5eff9778987b72681174c150def99">SubCell</a>, <a class="el" href="classSubSupCell.html#afecbb4806accb0a2a8c3f549bef6d034">SubSupCell</a>, <a class="el" href="classSumCell.html#a8cc80e4852e6a4ba5c2b05e9937fbe14">SumCell</a>, <a class="el" href="classTextCell.html#aabc4a7f17602c0e65c112cf1d12c3ac1">TextCell</a>, and <a class="el" href="classImgCellBase.html#a2b0d6aba37ac8853a5138ead51063255">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a0049ac878f64925ad518ee488537b899">AbsCell</a>, <a class="el" href="classAtCell.html#ae2ccba0f358bf46b4bb2cdbfccf1c3c7">AtCell</a>, <a class="el" href="classAttachmentCell.html#a8f1f227fed8da69e2bfe63a3b1c292ea">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a4b9954784340ae66498f11ff17a5814d">DiffCell</a>, <a class="el" href="classEditorCell.html#a24abc47fc2fb20832d7c30f850936357">EditorCell</a>, <a class="el" href="classExptCell.html#a667c4e04026bbafb0a45623151ac98be">ExptCell</a>, <a class="el" href="classFracCell.html#a7ae1635c1036635569d86575c3645961">FracCell</a>, <a class="el" href="classFunCell.html#a3117fb992b3cff36f2aac460c26393df">FunCell</a>, <a class="el" href="classGroupCell.html#ad765c2e236d2700a658a5f9eab5e7c61">GroupCell</a>, <a class="el" href="classImgCell.html#a7e099d57695fe2ef65afbb0c6f71ce76">ImgCell</a>, <a class="el" href="classIntCell.html#a17a5fe34f8e7522b8a7434d6e73eb096">IntCell</a>, <a class="el" href="classIntervalCell.html#a5b93670fad8ee271f019485685934469">IntervalCell</a>, <a class="el" href="classLabelCell.html#a9cb9df2e0cc9a88352a039a3a08777e6">LabelCell</a>, <a class="el" href="classLimitCell.html#afa11f67c78a718330cf9b050a057fd1a">LimitCell</a>, <a class="el" href="classListCell.html#aee52af8aa73b4cc7aa531f473ac1cd0d">ListCell</a>, <a class="el" href="classMatrCell.html#a53a209a3d9fa36f1a0de78d6b97860f0">MatrCell</a>, <a class="el" href="classParenCell.html#a24316e054a728d272b77c29f072c3f4b">ParenCell</a>, <a class="el" href="classSetCell.html#aeeec9354f09e917eee2fe26852abdea0">SetCell</a>, <a class="el" href="classSqrtCell.html#ac636896ba221f065290076f8e3c0551f">SqrtCell</a>, <a class="el" href="classSubCell.html#a8ef5eff9778987b72681174c150def99">SubCell</a>, <a class="el" href="classSubSupCell.html#afecbb4806accb0a2a8c3f549bef6d034">SubSupCell</a>, <a class="el" href="classSumCell.html#a8cc80e4852e6a4ba5c2b05e9937fbe14">SumCell</a>, <a class="el" href="classTextCell.html#aabc4a7f17602c0e65c112cf1d12c3ac1">TextCell</a>, and <a class="el" href="classImgCellBase.html#a9c978efcbf98d9cad12cc4ea62875d30">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -3812,7 +4265,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Some cells have different representations when they contain a line break. Examples for this are fractions or a set of parenthesis.</p>
 <p>This function tries to return a cell to the single-line form. </p>
 
-<p>Reimplemented in <a class="el" href="classFracCell.html#a5b8be4b0ec59b31317b7fabf0184a028">FracCell</a>, and <a class="el" href="classSumCell.html#aa519823cf1b8fe4302aef4906249cf0f">SumCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classSumCell.html#a9f437d0c464a5c345a535a3a265fa43e">SumCell</a>, and <a class="el" href="classFracCell.html#a5b8be4b0ec59b31317b7fabf0184a028">FracCell</a>.</p>
 
 </div>
 </div>
@@ -3895,7 +4348,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 </div><div class="memdoc">
 
 <p>Cache for <a class="el" href="classCell.html#ab1be3819e507454d4313f6ccbdac16c5" title="Returns the maximum distance between center and bottom of this line.">GetMaxDrop()</a>: the largest drop (height below the center) of the cells on the first display line of the list starting at this cell. </p>
-<p>Lazily filled (together with the three caches below) by UpdateListCaches() and invalidated by InvalidateListCache(). </p>
+<p>Lazily filled (together with m_cachedCenterList and m_cachedLineWidth) by UpdateListCaches() and invalidated by InvalidateListCache(). </p>
 
 </div>
 </div>
@@ -4009,6 +4462,31 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <object type="image/svg+xml" data="CellGeometry.svg" style="pointer-events: none;"></object>
 </div>
  
+</div>
+</div>
+<a id="a26dd1408ccf26fa099468b1cbe6cd3ca" name="a26dd1408ccf26fa099468b1cbe6cd3ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26dd1408ccf26fa099468b1cbe6cd3ca">&#9670;&#160;</a></span>texSoftBreak</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr wxChar Cell::texSoftBreak = 0xE000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks a line break the export's layout made, in the middle of TeX code. </p>
+<p>Only written while <a class="el" href="classConfiguration.html#a48b49319c6918c5d1b1cbe7b117ca580" title="Whether the LaTeX export follows this configuration&#39;s line breaking.">Configuration::TeXFollowsLayout()</a> is set, by <a class="el" href="classCell.html#a53e936f39dbadd77e21fc51f91d0d14c" title="Convert this list to its LaTeX representation.">ListToTeX()</a> and GroupCell::ToTeXCodeCell(). <a class="el" href="classCell.html#ae583b5e7b2ef32efd2bff12258a6c4f1" title="Replace the texSoftBreak marks of an equation by line breaks.">TeXLineBreaks()</a> turns it into a real line break or drops it, once the whole equation is known. </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>

@@ -122,6 +122,8 @@ Public Types</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="classwxMaxima.html#a95a985202220a6392975ffe21c92cafaaef18e7887e0f97881fe8b718ff2dd429">EXIT_IMAGE_LOAD_FAILED</a> = 94
 , <a class="el" href="classwxMaxima.html#a95a985202220a6392975ffe21c92cafaafb378826b0d3e1dbbd6955adea320117">EXIT_IMAGE_DECODE_FAILED</a> = 95
+, <a class="el" href="classwxMaxima.html#a95a985202220a6392975ffe21c92cafaabca9bb16ea591421e982745023c690a9">EXIT_SCREENSHOT_FAILED</a> = 96
+, <a class="el" href="classwxMaxima.html#a95a985202220a6392975ffe21c92cafaa607d40eb45ef848f0c772ce352465245">EXIT_EXPORT_FAILED</a> = 97
 <br />
  }</td></tr>
 <tr class="memdesc:a95a985202220a6392975ffe21c92cafa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dedicated exit codes for a &ndash;batch/&ndash;exit-on-error run that aborted (GH #2276): every reason used to share the same generic 1, which left an end user with no way to tell <em>why</em> a batch run failed without re-reading its log.  <a href="classwxMaxima.html#a95a985202220a6392975ffe21c92cafa">More...</a><br /></td></tr>
@@ -158,10 +160,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ExitAfterEval</b> (bo
 <tr class="memitem:ac72153620b0ab64ebcf8b73974723bdf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#ac72153620b0ab64ebcf8b73974723bdf">StripLispComments</a> (wxString &amp;s)</td></tr>
 <tr class="memdesc:ac72153620b0ab64ebcf8b73974723bdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove empty statements.  <br /></td></tr>
 <tr class="separator:ac72153620b0ab64ebcf8b73974723bdf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4a8f5301a1199dabcc023a24516ad127"><td class="memItemLeft" align="right" valign="top"><a id="a4a8f5301a1199dabcc023a24516ad127" name="a4a8f5301a1199dabcc023a24516ad127"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>LaunchHelpBrowser</b> (wxString uri)</td></tr>
-<tr class="memdesc:a4a8f5301a1199dabcc023a24516ad127"><td class="mdescLeft">&#160;</td><td class="mdescRight">Launches the help browser on the uri passed as an argument. <br /></td></tr>
-<tr class="separator:a4a8f5301a1199dabcc023a24516ad127"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fc63c0c076bbd9db82b8996be76a0be"><td class="memItemLeft" align="right" valign="top"><a id="a7fc63c0c076bbd9db82b8996be76a0be" name="a7fc63c0c076bbd9db82b8996be76a0be"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>LaunchHelpBrowser</b> (const wxString &amp;uri)</td></tr>
+<tr class="memdesc:a7fc63c0c076bbd9db82b8996be76a0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Launches the help browser on the uri passed as an argument. <br /></td></tr>
+<tr class="separator:a7fc63c0c076bbd9db82b8996be76a0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a56ae003c7565ea8f70074861fecbea72"><td class="memItemLeft" align="right" valign="top"><a id="a56ae003c7565ea8f70074861fecbea72" name="a56ae003c7565ea8f70074861fecbea72"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>DocumentSaved</b> ()</td></tr>
 <tr class="memdesc:a56ae003c7565ea8f70074861fecbea72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does this document need saving? <br /></td></tr>
@@ -170,6 +172,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>DocumentSaved</b> ()<
 void&#160;</td><td class="memItemRight" valign="bottom"><b>LoadImage</b> (const wxString &amp;file)</td></tr>
 <tr class="memdesc:a6c78de2506c518c7804f6690f27c5102"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load an image from a file into the worksheet. <br /></td></tr>
 <tr class="separator:a6c78de2506c518c7804f6690f27c5102"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae709167c0342389b6e1bf8048a9c4ae"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#aae709167c0342389b6e1bf8048a9c4ae">ExportWorksheet</a> (const wxString &amp;file)</td></tr>
+<tr class="memdesc:aae709167c0342389b6e1bf8048a9c4ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports the whole worksheet to file, the format following its extension.  <br /></td></tr>
+<tr class="separator:aae709167c0342389b6e1bf8048a9c4ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac5db54a12de1656538f2a8e9d572b9f9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#ac5db54a12de1656538f2a8e9d572b9f9">ShowToolBar</a> (bool show)</td></tr>
 <tr class="memdesc:ac5db54a12de1656538f2a8e9d572b9f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows or hides the toolbar.  <br /></td></tr>
 <tr class="separator:ac5db54a12de1656538f2a8e9d572b9f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -190,6 +195,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>PopulateRecentPackage
 <tr class="memitem:a62626062c146e5622367d84d5d29e300"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a62626062c146e5622367d84d5d29e300">ShowPane</a> (int id, bool show=true)</td></tr>
 <tr class="memdesc:a62626062c146e5622367d84d5d29e300"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show or hide a sidebar.  <br /></td></tr>
 <tr class="separator:a62626062c146e5622367d84d5d29e300"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31e164bfb41b1d2bf25ebf51581a70a7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a31e164bfb41b1d2bf25ebf51581a70a7">UpdateHelpMenuChecks</a> ()</td></tr>
+<tr class="memdesc:a31e164bfb41b1d2bf25ebf51581a70a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check the Help menu's radio items that match the configuration.  <br /></td></tr>
+<tr class="separator:a31e164bfb41b1d2bf25ebf51581a70a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27b791e6f11ec6a343b811ab82b420d3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a27b791e6f11ec6a343b811ab82b420d3">LogHelpMenuContents</a> () const</td></tr>
+<tr class="memdesc:a27b791e6f11ec6a343b811ab82b420d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs every entry of the Help menu, as wx and (on Windows) the OS see it.  <br /></td></tr>
+<tr class="separator:a27b791e6f11ec6a343b811ab82b420d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a417d6b9fde48cc771065d3d8b2c06ab5"><td class="memItemLeft" align="right" valign="top"><a id="a417d6b9fde48cc771065d3d8b2c06ab5" name="a417d6b9fde48cc771065d3d8b2c06ab5"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsXMLInspectorShown</b> ()</td></tr>
 <tr class="memdesc:a417d6b9fde48cc771065d3d8b2c06ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the XML inspector shown? <br /></td></tr>
@@ -206,10 +217,13 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ToggleXMLInspector</b
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ToggleLogPane</b> ()</td></tr>
 <tr class="memdesc:ad0ccdcc367f2a24a51c5e4ebbcab92d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Toggle the visibility of the log pane. <br /></td></tr>
 <tr class="separator:ad0ccdcc367f2a24a51c5e4ebbcab92d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacb1598bfb464a0a87062054c42ec7df"><td class="memItemLeft" align="right" valign="top"><a id="aacb1598bfb464a0a87062054c42ec7df" name="aacb1598bfb464a0a87062054c42ec7df"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWizardPane</b> (wxString title)</td></tr>
-<tr class="memdesc:aacb1598bfb464a0a87062054c42ec7df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show the pane the wizards are in. <br /></td></tr>
-<tr class="separator:aacb1598bfb464a0a87062054c42ec7df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe864afc193950c644f974b1223a7e9e"><td class="memItemLeft" align="right" valign="top"><a id="abe864afc193950c644f974b1223a7e9e" name="abe864afc193950c644f974b1223a7e9e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWizardPane</b> (const wxString &amp;title)</td></tr>
+<tr class="memdesc:abe864afc193950c644f974b1223a7e9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show the pane the wizards are in. <br /></td></tr>
+<tr class="separator:abe864afc193950c644f974b1223a7e9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f728cb1890b8834acb3c0a7783f8f13"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#a2f728cb1890b8834acb3c0a7783f8f13">FitWizardPane</a> ()</td></tr>
+<tr class="memdesc:a2f728cb1890b8834acb3c0a7783f8f13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make the wizard pane at least as large as the wizard it shows.  <br /></td></tr>
+<tr class="separator:a2f728cb1890b8834acb3c0a7783f8f13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06898227960815a673d0fd3640d4c618"><td class="memItemLeft" align="right" valign="top"><a id="a06898227960815a673d0fd3640d4c618" name="a06898227960815a673d0fd3640d4c618"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>HideWizardPane</b> ()</td></tr>
 <tr class="separator:a06898227960815a673d0fd3640d4c618"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -332,6 +346,12 @@ static const wxString&#160;</td><td class="memItemRight" valign="bottom"><b>Get_
 <tr class="memitem:ae657182535f1c39deba3e78cb5589c83"><td class="memItemLeft" align="right" valign="top"><a id="ae657182535f1c39deba3e78cb5589c83" name="ae657182535f1c39deba3e78cb5589c83"></a>
 static int&#160;</td><td class="memItemRight" valign="bottom"><b>GetExitCode</b> ()</td></tr>
 <tr class="separator:ae657182535f1c39deba3e78cb5589c83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ea04088e5eac97ae95cafddbd81bd0f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#a9ea04088e5eac97ae95cafddbd81bd0f">RequestScreenshot</a> (const wxString &amp;file, const <a class="el" href="structwxm_1_1ScreenshotScene.html">wxm::ScreenshotScene</a> &amp;scene)</td></tr>
+<tr class="memdesc:a9ea04088e5eac97ae95cafddbd81bd0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make this session's window save a screenshot and exit (&ndash;screenshot)  <br /></td></tr>
+<tr class="separator:a9ea04088e5eac97ae95cafddbd81bd0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f6968f1b4e38010e569b18d8ede7d91"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#a9f6968f1b4e38010e569b18d8ede7d91">RequestExports</a> (const std::vector&lt; wxString &gt; &amp;files)</td></tr>
+<tr class="memdesc:a9f6968f1b4e38010e569b18d8ede7d91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make this session's window export its worksheet and exit (&ndash;export)  <br /></td></tr>
+<tr class="separator:a9f6968f1b4e38010e569b18d8ede7d91"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26a749ee8a2ebb3ceb830ffddee88e2b"><td class="memItemLeft" align="right" valign="top"><a id="a26a749ee8a2ebb3ceb830ffddee88e2b" name="a26a749ee8a2ebb3ceb830ffddee88e2b"></a>
 static std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>CountWindows</b> ()</td></tr>
 <tr class="separator:a26a749ee8a2ebb3ceb830ffddee88e2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -359,14 +379,21 @@ static const wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_pr
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a5deb121b24bddcbcec77253c349980b8"><td class="memItemLeft" align="right" valign="top"><a id="a5deb121b24bddcbcec77253c349980b8" name="a5deb121b24bddcbcec77253c349980b8"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>CommandWiz</b> (const wxString &amp;title, const wxString &amp;description, const wxString &amp;description_tooltip, const wxString &amp;commandRule, wxString label1, wxString defaultval1, wxString tooltip1={}, wxString label2={}, wxString defaultval2={}, wxString tooltip2={}, wxString label3={}, wxString defaultval3={}, wxString tooltip3={}, wxString label4={}, wxString defaultval4={}, wxString tooltip4={}, wxString label5={}, wxString defaultval5={}, wxString tooltip5={}, wxString label6={}, wxString defaultval6={}, wxString tooltip6={}, wxString label7={}, wxString defaultval7={}, wxString tooltip7={}, wxString label8={}, wxString defaultval8={}, wxString tooltip8={}, wxString label9={}, wxString defaultval9={}, wxString tooltip9={}, wxString label10={}, wxString defaultval10={}, wxString tooltip10={})</td></tr>
-<tr class="memdesc:a5deb121b24bddcbcec77253c349980b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invoke our standard wizard that generates maxima commands. <br /></td></tr>
-<tr class="separator:a5deb121b24bddcbcec77253c349980b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81b0c31ba0a9502884abbef437f05bd8"><td class="memItemLeft" align="right" valign="top"><a id="a81b0c31ba0a9502884abbef437f05bd8" name="a81b0c31ba0a9502884abbef437f05bd8"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CommandWiz</b> (const wxString &amp;title, const wxString &amp;description, const wxString &amp;description_tooltip, const wxString &amp;commandRule, const wxString &amp;label1, const wxString &amp;defaultval1, const wxString &amp;tooltip1={}, const wxString &amp;label2={}, const wxString &amp;defaultval2={}, const wxString &amp;tooltip2={}, const wxString &amp;label3={}, const wxString &amp;defaultval3={}, const wxString &amp;tooltip3={}, const wxString &amp;label4={}, const wxString &amp;defaultval4={}, const wxString &amp;tooltip4={}, const wxString &amp;label5={}, const wxString &amp;defaultval5={}, const wxString &amp;tooltip5={}, const wxString &amp;label6={}, const wxString &amp;defaultval6={}, const wxString &amp;tooltip6={}, const wxString &amp;label7={}, const wxString &amp;defaultval7={}, const wxString &amp;tooltip7={}, const wxString &amp;label8={}, const wxString &amp;defaultval8={}, const wxString &amp;tooltip8={}, const wxString &amp;label9={}, const wxString &amp;defaultval9={}, const wxString &amp;tooltip9={}, const wxString &amp;label10={}, const wxString &amp;defaultval10={}, const wxString &amp;tooltip10={})</td></tr>
+<tr class="memdesc:a81b0c31ba0a9502884abbef437f05bd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invoke our standard wizard that generates maxima commands. <br /></td></tr>
+<tr class="separator:a81b0c31ba0a9502884abbef437f05bd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a478ceed7cb83bf46da25b302723524ac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#a478ceed7cb83bf46da25b302723524ac">CommandWiz</a> (const <a class="el" href="structwxm_1_1WizardSpec.html">wxm::WizardSpec</a> &amp;spec, const wxString &amp;selection)</td></tr>
+<tr class="memdesc:a478ceed7cb83bf46da25b302723524ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invoke our standard wizard as <code>spec</code> describes it.  <br /></td></tr>
+<tr class="separator:a478ceed7cb83bf46da25b302723524ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab2fa58231dc1ac2e7d87c0d7523874c6"><td class="memItemLeft" align="right" valign="top"><a id="ab2fa58231dc1ac2e7d87c0d7523874c6" name="ab2fa58231dc1ac2e7d87c0d7523874c6"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>OnFocus</b> (wxFocusEvent &amp;event)</td></tr>
 <tr class="memdesc:ab2fa58231dc1ac2e7d87c0d7523874c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when this window is focussed or defocussed. <br /></td></tr>
 <tr class="separator:ab2fa58231dc1ac2e7d87c0d7523874c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a213c572926f62e1e837c116b0c8ac5fe"><td class="memItemLeft" align="right" valign="top"><a id="a213c572926f62e1e837c116b0c8ac5fe" name="a213c572926f62e1e837c116b0c8ac5fe"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>OnActivate</b> (wxActivateEvent &amp;event)</td></tr>
+<tr class="memdesc:a213c572926f62e1e837c116b0c8ac5fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when this window is activated or deactivated. <br /></td></tr>
+<tr class="separator:a213c572926f62e1e837c116b0c8ac5fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9bf3e29204819659a1bca6219668a72b"><td class="memItemLeft" align="right" valign="top"><a id="a9bf3e29204819659a1bca6219668a72b" name="a9bf3e29204819659a1bca6219668a72b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>PassKeyboardFocus</b> ()</td></tr>
 <tr class="memdesc:a9bf3e29204819659a1bca6219668a72b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forwards the keyboard focus to a text control that might need it. <br /></td></tr>
@@ -448,12 +475,19 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>OnKeyDown</b> (wxKeyE
 <tr class="memitem:afe8cf026a2984af46883b9c8f82a5dbc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#afe8cf026a2984af46883b9c8f82a5dbc">ExportWorksheetToTex</a> (const wxString &amp;filename, const wxString &amp;documentclass, const wxString &amp;documentclassOptions, bool embedWorksheet)</td></tr>
 <tr class="memdesc:afe8cf026a2984af46883b9c8f82a5dbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the current worksheet to a LaTeX file (driven by wxworksheettotex).  <br /></td></tr>
 <tr class="separator:afe8cf026a2984af46883b9c8f82a5dbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af91b228d8ad11731df8c90416ab0ae61"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#af91b228d8ad11731df8c90416ab0ae61">ExportWorksheetToPdf</a> (const wxString &amp;filename, const <a class="el" href="structPdfExport_1_1Options.html">PdfExport::Options</a> &amp;options)</td></tr>
+<tr class="memdesc:af91b228d8ad11731df8c90416ab0ae61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the worksheet to a tagged PDF file, for wxworksheettopdf()  <br /></td></tr>
+<tr class="separator:af91b228d8ad11731df8c90416ab0ae61"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a631676fba885bf2e4ca0e85406532133"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#a631676fba885bf2e4ca0e85406532133">ReplaceSuggestion</a> (wxCommandEvent &amp;event)</td></tr>
 <tr class="memdesc:a631676fba885bf2e4ca0e85406532133"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes clicks on suggestions Make the menu item, toolbars and panes visible that should be visible right now.  <br /></td></tr>
 <tr class="separator:a631676fba885bf2e4ca0e85406532133"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4927bc31b09ccfb63d030b9d11a2e896"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#a4927bc31b09ccfb63d030b9d11a2e896">UpdateMenus</a> ()</td></tr>
-<tr class="memdesc:a4927bc31b09ccfb63d030b9d11a2e896"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables and disables the Right menu buttons.  <br /></td></tr>
+<tr class="memitem:a4927bc31b09ccfb63d030b9d11a2e896"><td class="memItemLeft" align="right" valign="top"><a id="a4927bc31b09ccfb63d030b9d11a2e896" name="a4927bc31b09ccfb63d030b9d11a2e896"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateMenus</b> ()</td></tr>
+<tr class="memdesc:a4927bc31b09ccfb63d030b9d11a2e896"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables and disables the Right menu buttons. <br /></td></tr>
 <tr class="separator:a4927bc31b09ccfb63d030b9d11a2e896"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade545781011d0991bc468ee123c7d023"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#ade545781011d0991bc468ee123c7d023">SetDocumentPageSettings</a> (const std::optional&lt; <a class="el" href="structwxm_1_1PageSettings.html">wxm::PageSettings</a> &gt; &amp;settings)</td></tr>
+<tr class="memdesc:ade545781011d0991bc468ee123c7d023"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives the document page settings of its own, or (std::nullopt) makes it use the default ones: marks the document as changed and lays the page view out anew.  <br /></td></tr>
+<tr class="separator:ade545781011d0991bc468ee123c7d023"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a767f40bdd57d4bdbce4eed73889e1303"><td class="memItemLeft" align="right" valign="top"><a id="a767f40bdd57d4bdbce4eed73889e1303" name="a767f40bdd57d4bdbce4eed73889e1303"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateToolBar</b> ()</td></tr>
 <tr class="memdesc:a767f40bdd57d4bdbce4eed73889e1303"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables and disables the Right toolbar buttons. <br /></td></tr>
@@ -529,9 +563,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>TryUpdateInspector</b
 <tr class="memitem:a6fbfd379cd8c3ca65ef440a2fb2087c0"><td class="memItemLeft" align="right" valign="top"><a id="a6fbfd379cd8c3ca65ef440a2fb2087c0" name="a6fbfd379cd8c3ca65ef440a2fb2087c0"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateDrawPane</b> ()</td></tr>
 <tr class="separator:a6fbfd379cd8c3ca65ef440a2fb2087c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aba5da0750fa36c7d0c416d7481f632dd"><td class="memItemLeft" align="right" valign="top"><a id="aba5da0750fa36c7d0c416d7481f632dd" name="aba5da0750fa36c7d0c416d7481f632dd"></a>
-wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ExtractFirstExpression</b> (const wxString &amp;entry)</td></tr>
-<tr class="separator:aba5da0750fa36c7d0c416d7481f632dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afcd5fa783c6c41c812a92b81d83ac749"><td class="memItemLeft" align="right" valign="top"><a id="afcd5fa783c6c41c812a92b81d83ac749" name="afcd5fa783c6c41c812a92b81d83ac749"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultEntry</b> ()</td></tr>
 <tr class="separator:afcd5fa783c6c41c812a92b81d83ac749"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -539,9 +570,20 @@ wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultEntry</
 void&#160;</td><td class="memItemRight" valign="bottom"><b>OnClose</b> (wxCloseEvent &amp;event)</td></tr>
 <tr class="memdesc:ac213265a89885e1fbf56dbbea647c4e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">close <a class="el" href="classwxMaxima.html">wxMaxima</a> window <br /></td></tr>
 <tr class="separator:ac213265a89885e1fbf56dbbea647c4e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7a21b166a198e37ef62ac4be7a726669"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#a7a21b166a198e37ef62ac4be7a726669">GetCommand</a> (bool params=true)</td></tr>
-<tr class="memdesc:a7a21b166a198e37ef62ac4be7a726669"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the command to start maxima  <br /></td></tr>
+<tr class="memitem:a7a21b166a198e37ef62ac4be7a726669"><td class="memItemLeft" align="right" valign="top"><a id="a7a21b166a198e37ef62ac4be7a726669" name="a7a21b166a198e37ef62ac4be7a726669"></a>
+wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetCommand</b> (bool params=true)</td></tr>
+<tr class="memdesc:a7a21b166a198e37ef62ac4be7a726669"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the command to start maxima The <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> program <a class="el" href="classwxMaxima.html#a7a21b166a198e37ef62ac4be7a726669" title="returns the command to start maxima The Maxima program GetCommand() runs, without asking the user any...">GetCommand()</a> runs, without asking the user anything if it is missing <br /></td></tr>
 <tr class="separator:a7a21b166a198e37ef62ac4be7a726669"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9de1b078a3ebe664d712d78decf1562"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaxima.html#ad9de1b078a3ebe664d712d78decf1562">MaximaExecutable</a> () const</td></tr>
+<tr class="separator:ad9de1b078a3ebe664d712d78decf1562"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9762eb75a9005f10180797e556caaad"><td class="memItemLeft" align="right" valign="top"><a id="ad9762eb75a9005f10180797e556caaad" name="ad9762eb75a9005f10180797e556caaad"></a>
+wxString&#160;</td><td class="memItemRight" valign="bottom"><b>MaximaCommandArguments</b> (bool params=true) const</td></tr>
+<tr class="memdesc:ad9762eb75a9005f10180797e556caaad"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <a class="el" href="classwxMaxima.html#a7a21b166a198e37ef62ac4be7a726669" title="returns the command to start maxima The Maxima program GetCommand() runs, without asking the user any...">GetCommand()</a> puts after the <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> program: parameters and extra arguments. <br /></td></tr>
+<tr class="separator:ad9762eb75a9005f10180797e556caaad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc5447baf31356d4dac899cbaeea85f2"><td class="memItemLeft" align="right" valign="top"><a id="adc5447baf31356d4dac899cbaeea85f2" name="adc5447baf31356d4dac899cbaeea85f2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowTroubleshootingDialog</b> ()</td></tr>
+<tr class="memdesc:adc5447baf31356d4dac899cbaeea85f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens Help &gt; Troubleshooting (GH #2559) <br /></td></tr>
+<tr class="separator:adc5447baf31356d4dac899cbaeea85f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36927fc3ea2b3d51bef96f868ea356f3"><td class="memItemLeft" align="right" valign="top"><a id="a36927fc3ea2b3d51bef96f868ea356f3" name="a36927fc3ea2b3d51bef96f868ea356f3"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ReadMaximaIPC</b> (const wxString &amp;data)</td></tr>
 <tr class="separator:a36927fc3ea2b3d51bef96f868ea356f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -622,10 +664,10 @@ wxString&#160;</td><td class="memItemRight" valign="bottom"><b>wxMaximaManualLoc
 <tr class="memitem:a2489ecdbe95560339d0c63c4fb1c4924"><td class="memItemLeft" align="right" valign="top"><a id="a2489ecdbe95560339d0c63c4fb1c4924" name="a2489ecdbe95560339d0c63c4fb1c4924"></a>
 <a class="el" href="classWorksheet.html">Worksheet</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetWorksheet</b> () const</td></tr>
 <tr class="separator:a2489ecdbe95560339d0c63c4fb1c4924"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4ae1d3b87df6c6a4bbf99548149ad950"><td class="memItemLeft" align="right" valign="top"><a id="a4ae1d3b87df6c6a4bbf99548149ad950" name="a4ae1d3b87df6c6a4bbf99548149ad950"></a>
-virtual wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>DoGetBestClientSize</b> () const</td></tr>
-<tr class="memdesc:a4ae1d3b87df6c6a4bbf99548149ad950"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default size for the window. <br /></td></tr>
-<tr class="separator:a4ae1d3b87df6c6a4bbf99548149ad950"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fa9a081a2f10df7c5914a431418f146"><td class="memItemLeft" align="right" valign="top"><a id="a5fa9a081a2f10df7c5914a431418f146" name="a5fa9a081a2f10df7c5914a431418f146"></a>
+wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>DoGetBestClientSize</b> () const override</td></tr>
+<tr class="memdesc:a5fa9a081a2f10df7c5914a431418f146"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default size for the window. <br /></td></tr>
+<tr class="separator:a5fa9a081a2f10df7c5914a431418f146"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe23ed1128e8090b933390f87d40dfdd"><td class="memItemLeft" align="right" valign="top"><a id="afe23ed1128e8090b933390f87d40dfdd" name="afe23ed1128e8090b933390f87d40dfdd"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetDemoFile</b> (wxWindowID id) const</td></tr>
 <tr class="memdesc:afe23ed1128e8090b933390f87d40dfdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Looks up which demo file belongs to a wxWindowID. <br /></td></tr>
@@ -731,6 +773,10 @@ wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_lastPrompt</b><
 <tr class="memitem:a55dc7c06e15bb819ddac7c1440021ddb"><td class="memItemLeft" align="right" valign="top"><a id="a55dc7c06e15bb819ddac7c1440021ddb" name="a55dc7c06e15bb819ddac7c1440021ddb"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_firstPromptBuffer</b></td></tr>
 <tr class="separator:a55dc7c06e15bb819ddac7c1440021ddb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92b52c9b37626eaf5d67586ce44374fd"><td class="memItemLeft" align="right" valign="top"><a id="a92b52c9b37626eaf5d67586ce44374fd" name="a92b52c9b37626eaf5d67586ce44374fd"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_startupIdleSeen</b> = false</td></tr>
+<tr class="memdesc:a92b52c9b37626eaf5d67586ce44374fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <a class="el" href="classwxMaxima.html#a0526c00a10c9ee202d52857da8dd31b4" title="The idle task that refreshes the gui (worksheet, menus, title line,...)">OnIdle()</a> has run once, for the start-up time stamps (<a class="el" href="StartupTimes_8h.html" title="Where the time goes while wxMaxima starts up.">StartupTimes.h</a>) <br /></td></tr>
+<tr class="separator:a92b52c9b37626eaf5d67586ce44374fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6700e8c3e4f7c91547449ed1c9397222"><td class="memItemLeft" align="right" valign="top"><a id="a6700e8c3e4f7c91547449ed1c9397222" name="a6700e8c3e4f7c91547449ed1c9397222"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_lastPath</b></td></tr>
 <tr class="separator:a6700e8c3e4f7c91547449ed1c9397222"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -907,6 +953,10 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_HelpMenu</b> = 
 <tr class="memitem:ae8b723ca0c3941018b32ffb7286b4d41"><td class="memItemLeft" align="right" valign="top"><a id="ae8b723ca0c3941018b32ffb7286b4d41" name="ae8b723ca0c3941018b32ffb7286b4d41"></a>
 <a class="el" href="classScrollingGenWizPanel.html">ScrollingGenWizPanel</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_wizard</b> = nullptr</td></tr>
 <tr class="separator:ae8b723ca0c3941018b32ffb7286b4d41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a0cf45937a7e17c2cd4c2f43cacae53"><td class="memItemLeft" align="right" valign="top"><a id="a1a0cf45937a7e17c2cd4c2f43cacae53" name="a1a0cf45937a7e17c2cd4c2f43cacae53"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_placeFloatingWizard</b> = false</td></tr>
+<tr class="memdesc:a1a0cf45937a7e17c2cd4c2f43cacae53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the floating wizard still needs a position: see <a class="el" href="classwxMaximaFrame.html#abe864afc193950c644f974b1223a7e9e" title="Show the pane the wizards are in.">ShowWizardPane()</a> <br /></td></tr>
+<tr class="separator:a1a0cf45937a7e17c2cd4c2f43cacae53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a580b275b4d56bb2c1c851404deeea1e0"><td class="memItemLeft" align="right" valign="top"><a id="a580b275b4d56bb2c1c851404deeea1e0" name="a580b275b4d56bb2c1c851404deeea1e0"></a>
 long&#160;</td><td class="memItemRight" valign="bottom"><b>m_drawDimensions_last</b> = -1</td></tr>
 <tr class="memdesc:a580b275b4d56bb2c1c851404deeea1e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we inside a 2d or 3d draw command? <br /></td></tr>
@@ -1090,6 +1140,10 @@ class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cla
 </td></tr>
 <tr><td class="fieldname"><a id="a95a985202220a6392975ffe21c92cafaafb378826b0d3e1dbbd6955adea320117" name="a95a985202220a6392975ffe21c92cafaafb378826b0d3e1dbbd6955adea320117"></a>EXIT_IMAGE_DECODE_FAILED&#160;</td><td class="fielddoc"><p>An embedded image failed to decode/render (GH #2178, &ndash;debug only). </p>
 </td></tr>
+<tr><td class="fieldname"><a id="a95a985202220a6392975ffe21c92cafaabca9bb16ea591421e982745023c690a9" name="a95a985202220a6392975ffe21c92cafaabca9bb16ea591421e982745023c690a9"></a>EXIT_SCREENSHOT_FAILED&#160;</td><td class="fielddoc"><p>&ndash;screenshot could not show or save what it was asked for </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a95a985202220a6392975ffe21c92cafaa607d40eb45ef848f0c772ce352465245" name="a95a985202220a6392975ffe21c92cafaa607d40eb45ef848f0c772ce352465245"></a>EXIT_EXPORT_FAILED&#160;</td><td class="fielddoc"><p>An &ndash;export file could not be written, or its format is unknown. </p>
+</td></tr>
 </table>
 
 </div>
@@ -1160,6 +1214,50 @@ class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cla
   <table class="params">
     <tr><td class="paramname">cmd</td><td>The parameter to add to the draw command </td></tr>
     <tr><td class="paramname">dimensionsOfNewDrawCommand</td><td>The number of dimensions the new draw command needs to have if we need to create one.. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a478ceed7cb83bf46da25b302723524ac" name="a478ceed7cb83bf46da25b302723524ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a478ceed7cb83bf46da25b302723524ac">&#9670;&#160;</a></span>CommandWiz()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wxMaxima::CommandWiz </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structwxm_1_1WizardSpec.html">wxm::WizardSpec</a> &amp;&#160;</td>
+          <td class="paramname"><em>spec</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>selection</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Invoke our standard wizard as <code>spec</code> describes it. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">selection</td><td>what the fields that take the selection start with </td></tr>
   </table>
   </dd>
 </dl>
@@ -1251,6 +1349,27 @@ class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cla
 
 </div>
 </div>
+<a id="aae709167c0342389b6e1bf8048a9c4ae" name="aae709167c0342389b6e1bf8048a9c4ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae709167c0342389b6e1bf8048a9c4ae">&#9670;&#160;</a></span>ExportWorksheet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool wxMaxima::ExportWorksheet </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>file</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Exports the whole worksheet to file, the format following its extension. </p>
+<p>Used by &ndash;export. Returns false, and logs why, if the extension names no format this build can export to or writing failed; telling the user is the caller's business. (File &gt; Export dispatches on its own, since it shows a message naming the format that failed.) </p>
+
+</div>
+</div>
 <a id="a777a8b68c097b50e7e9e0766b54c4b6a" name="a777a8b68c097b50e7e9e0766b54c4b6a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a777a8b68c097b50e7e9e0766b54c4b6a">&#9670;&#160;</a></span>ExportWorksheetToHtml()</h2>
 
@@ -1297,6 +1416,51 @@ class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cla
     <tr><td class="paramname">filename</td><td>The (absolute) target file. </td></tr>
     <tr><td class="paramname">flavor</td><td>The equation flavor: "mathml", "mathjax", "svg" or "bitmap". </td></tr>
     <tr><td class="paramname">embedWxmx</td><td>Whether to embed a downloadable .wxmx copy of the session. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af91b228d8ad11731df8c90416ab0ae61" name="af91b228d8ad11731df8c90416ab0ae61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af91b228d8ad11731df8c90416ab0ae61">&#9670;&#160;</a></span>ExportWorksheetToPdf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wxMaxima::ExportWorksheetToPdf </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>filename</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structPdfExport_1_1Options.html">PdfExport::Options</a> &amp;&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Export the worksheet to a tagged PDF file, for wxworksheettopdf() </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>The (absolute) target file. </td></tr>
+    <tr><td class="paramname">options</td><td>Title, language and paper, see <a class="el" href="structPdfExport_1_1Options.html" title="What goes into the PDF besides the worksheet.">PdfExport::Options</a> </td></tr>
   </table>
   </dd>
 </dl>
@@ -1361,8 +1525,8 @@ class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cla
 
 </div>
 </div>
-<a id="a7a21b166a198e37ef62ac4be7a726669" name="a7a21b166a198e37ef62ac4be7a726669"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7a21b166a198e37ef62ac4be7a726669">&#9670;&#160;</a></span>GetCommand()</h2>
+<a id="a2f728cb1890b8834acb3c0a7783f8f13" name="a2f728cb1890b8834acb3c0a7783f8f13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f728cb1890b8834acb3c0a7783f8f13">&#9670;&#160;</a></span>FitWizardPane()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1371,24 +1535,21 @@ class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cla
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString wxMaxima::GetCommand </td>
+          <td class="memname">bool wxMaximaFrame::FitWizardPane </td>
           <td>(</td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>params</em> = <code>true</code></td><td>)</td>
+          <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>returns the command to start maxima </p>
-<hr  />
- <h2><a class="anchor" id="autotoc_md1066"></a>
-Getting configuration</h2>
+<p>Make the wizard pane at least as large as the wizard it shows. </p>
+<p>Its minimum height is what keeps a docked wizard's OK button visible; a floating wizard window is enlarged instead if it is too small. Doesn't call <a class="el" href="classwxMaximaFrame.html#a91211d6dffcde03034f085f1d64abbef" title="Updates the AUI manager and re-asserts the menu bar on GTK to prevent it from disappearing.">AuiManagerUpdate()</a> itself. </p><dl class="section return"><dt>Returns</dt><dd>true, if anything had to be changed. </dd></dl>
 
 </div>
 </div>
@@ -1538,6 +1699,62 @@ Getting configuration</h2>
 
 </div>
 </div>
+<a id="a27b791e6f11ec6a343b811ab82b420d3" name="a27b791e6f11ec6a343b811ab82b420d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27b791e6f11ec6a343b811ab82b420d3">&#9670;&#160;</a></span>LogHelpMenuContents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wxMaximaFrame::LogHelpMenuContents </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Logs every entry of the Help menu, as wx and (on Windows) the OS see it. </p>
+<p>On a Windows nightly the "Show help in the sidebar" entry was missing although the Edge backend was reported usable at the very moment the entry is added. This shows whether wx never got the entry or Windows lost it. </p>
+
+</div>
+</div>
+<a id="ad9de1b078a3ebe664d712d78decf1562" name="ad9de1b078a3ebe664d712d78decf1562"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9de1b078a3ebe664d712d78decf1562">&#9670;&#160;</a></span>MaximaExecutable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString wxMaxima::MaximaExecutable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<hr  />
+ <h2><a class="anchor" id="autotoc_md1265"></a>
+Getting configuration</h2>
+
+</div>
+</div>
 <a id="a37b61eeeedd72e016910a5d71fa40134" name="a37b61eeeedd72e016910a5d71fa40134"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a37b61eeeedd72e016910a5d71fa40134">&#9670;&#160;</a></span>McpSetSidebarVisible()</h2>
 
@@ -1631,7 +1848,7 @@ Getting configuration</h2>
 
 <p>Inserts command cmd into the worksheet. </p>
 <hr  />
- <h2><a class="anchor" id="autotoc_md1069"></a>
+ <h2><a class="anchor" id="autotoc_md1268"></a>
 Menu and button events</h2>
 
 </div>
@@ -1667,7 +1884,7 @@ Menu and button events</h2>
 <p>Moving the screen update to this function, as well, makes sure that if we get events faster than we can update the screen that doesn't cause lag, but causes screen updates for old events to be dropped if we already have new ones. This normally makes programs feel way more responsive.</p>
 <p>The worksheet is additionally refreshed by a timer task in case that th computer is too busy to ever reach the idle task at all.</p>
 <hr  />
- <h2><a class="anchor" id="autotoc_md1068"></a>
+ <h2><a class="anchor" id="autotoc_md1267"></a>
 Idle event</h2>
 
 </div>
@@ -1698,6 +1915,74 @@ Idle event</h2>
 
 <p>Processes clicks on suggestions Make the menu item, toolbars and panes visible that should be visible right now. </p>
 <p>Tries to evaluate next group cell in queue. </p>
+
+</div>
+</div>
+<a id="a9f6968f1b4e38010e569b18d8ede7d91" name="a9f6968f1b4e38010e569b18d8ede7d91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f6968f1b4e38010e569b18d8ede7d91">&#9670;&#160;</a></span>RequestExports()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void wxMaxima::RequestExports </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; wxString &gt; &amp;&#160;</td>
+          <td class="paramname"><em>files</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Make this session's window export its worksheet and exit (&ndash;export) </p>
+<p>Once the document has been loaded &ndash; and, with &ndash;batch or &ndash;eval, evaluated &ndash; it is exported to each of files, the format following the extension (<a class="el" href="ExportFormat_8h.html#a2e55b47e33a4eed3303089327129e77f" title="The format the extension of file asks for, case ignored.">wxm::ExportFormatFromFileName()</a>), and the window closes. <a class="el" href="classA.html">A</a> &ndash;batch run still saves the worksheet as it always does; otherwise the window closes without saving. <a class="el" href="classA.html">A</a> failed export sets EXIT_EXPORT_FAILED. </p>
+
+</div>
+</div>
+<a id="a9ea04088e5eac97ae95cafddbd81bd0f" name="a9ea04088e5eac97ae95cafddbd81bd0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ea04088e5eac97ae95cafddbd81bd0f">&#9670;&#160;</a></span>RequestScreenshot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void wxMaxima::RequestScreenshot </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>file</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structwxm_1_1ScreenshotScene.html">wxm::ScreenshotScene</a> &amp;&#160;</td>
+          <td class="paramname"><em>scene</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Make this session's window save a screenshot and exit (&ndash;screenshot) </p>
+<p>Once the document has been evaluated and <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> is idle, the target is shown, saved as a PNG to file, and the window closes without asking whether to save the worksheet. See <a class="el" href="Screenshot_8h.html" title="Screenshots for the manual, made by wxMaxima itself (–screenshot).">Screenshot.h</a>. </p>
 
 </div>
 </div>
@@ -1802,14 +2087,46 @@ Idle event</h2>
 <p>Set the current working directory file I/O from maxima is relative to. </p>
 <p>ServerEvent is triggered when maxima connects to the socket server.</p>
 <hr  />
- <h2><a class="anchor" id="autotoc_md1063"></a>
+ <h2><a class="anchor" id="autotoc_md1262"></a>
 Socket stuff</h2>
 <hr  />
- <h2><a class="anchor" id="autotoc_md1064"></a>
+ <h2><a class="anchor" id="autotoc_md1263"></a>
 Maxima process stuff</h2>
 <hr  />
- <h2><a class="anchor" id="autotoc_md1065"></a>
+ <h2><a class="anchor" id="autotoc_md1264"></a>
 Dealing with stuff read from the socket</h2>
+
+</div>
+</div>
+<a id="ade545781011d0991bc468ee123c7d023" name="ade545781011d0991bc468ee123c7d023"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade545781011d0991bc468ee123c7d023">&#9670;&#160;</a></span>SetDocumentPageSettings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wxMaxima::SetDocumentPageSettings </td>
+          <td>(</td>
+          <td class="paramtype">const std::optional&lt; <a class="el" href="structwxm_1_1PageSettings.html">wxm::PageSettings</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>settings</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gives the document page settings of its own, or (std::nullopt) makes it use the default ones: marks the document as changed and lays the page view out anew. </p>
+<p>See <a class="el" href="classConfiguration.html#ab44f3d79aedb1d712109650f1af9976f" title="The current document&#39;s own page settings, if it has any.">Configuration::DocumentPageSettings()</a>.</p>
+<hr  />
+ <h2><a class="anchor" id="autotoc_md1269"></a>
+Menu and button events</h2>
 
 </div>
 </div>
@@ -1912,7 +2229,7 @@ Dealing with stuff read from the socket</h2>
       </table>
 </div><div class="memdoc">
 <hr  />
- <h2><a class="anchor" id="autotoc_md1067"></a>
+ <h2><a class="anchor" id="autotoc_md1266"></a>
 Tips and help</h2>
 
 </div>
@@ -2056,8 +2373,8 @@ Tips and help</h2>
 
 </div>
 </div>
-<a id="a4927bc31b09ccfb63d030b9d11a2e896" name="a4927bc31b09ccfb63d030b9d11a2e896"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4927bc31b09ccfb63d030b9d11a2e896">&#9670;&#160;</a></span>UpdateMenus()</h2>
+<a id="a31e164bfb41b1d2bf25ebf51581a70a7" name="a31e164bfb41b1d2bf25ebf51581a70a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31e164bfb41b1d2bf25ebf51581a70a7">&#9670;&#160;</a></span>UpdateHelpMenuChecks()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2066,7 +2383,7 @@ Tips and help</h2>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void wxMaxima::UpdateMenus </td>
+          <td class="memname">void wxMaximaFrame::UpdateHelpMenuChecks </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -2074,15 +2391,13 @@ Tips and help</h2>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Enables and disables the Right menu buttons. </p>
-<hr  />
- <h2><a class="anchor" id="autotoc_md1070"></a>
-Menu and button events</h2>
+<p>Check the Help menu's radio items that match the configuration. </p>
+<p>Covers where help is shown and whether <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> answers ?, ?? and describe() on the console. Called when the menu is built, after the options dialog was closed and when <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> reports a new output_format_for_help. </p>
 
 </div>
 </div>
@@ -2139,7 +2454,7 @@ Menu and button events</h2>
 
 <p>Updates the slider to show the right frame. </p>
 <hr  />
- <h2><a class="anchor" id="autotoc_md1071"></a>
+ <h2><a class="anchor" id="autotoc_md1270"></a>
 Plot Slider</h2>
 
 </div>
