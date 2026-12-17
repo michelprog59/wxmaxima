@@ -75,6 +75,7 @@ $(function() {
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pro-static-methods">Static Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a>  </div>
   <div class="headertitle"><div class="title">AnimationCell Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
@@ -116,6 +117,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab8ca0598a393ff19b96a40aacdadc2b3"><td class="memItemLeft" align="right" valign="top"><a id="ab8ca0598a393ff19b96a40aacdadc2b3" name="ab8ca0598a393ff19b96a40aacdadc2b3"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>AnimationCell</b> (<a class="el" href="classGroupCell.html">GroupCell</a> *<a class="el" href="ToolBarSections_8cpp.html#a0242027ec3331f3d5793c42d21b6f4e1">group</a>, <a class="el" href="classConfiguration.html">Configuration</a> *config, const wxString &amp;image, bool remove)</td></tr>
 <tr class="separator:ab8ca0598a393ff19b96a40aacdadc2b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0eb44fdbe3bb8e76e58e69a3c5f49887"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAnimationCell.html#a0eb44fdbe3bb8e76e58e69a3c5f49887">AnimationCell</a> (<a class="el" href="classGroupCell.html">GroupCell</a> *<a class="el" href="ToolBarSections_8cpp.html#a0242027ec3331f3d5793c42d21b6f4e1">group</a>, <a class="el" href="classConfiguration.html">Configuration</a> *config, const std::vector&lt; wxImage &gt; &amp;frames, double framerate)</td></tr>
+<tr class="memdesc:a0eb44fdbe3bb8e76e58e69a3c5f49887"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> constructor that takes the frames as images.  <br /></td></tr>
+<tr class="separator:a0eb44fdbe3bb8e76e58e69a3c5f49887"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a733d437da5b1d2a40b5cf2b4029bd6c1"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAnimationCell.html#a733d437da5b1d2a40b5cf2b4029bd6c1">Copy</a> (<a class="el" href="classGroupCell.html">GroupCell</a> *<a class="el" href="ToolBarSections_8cpp.html#a0242027ec3331f3d5793c42d21b6f4e1">group</a>) const override</td></tr>
 <tr class="memdesc:a733d437da5b1d2a40b5cf2b4029bd6c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a copy of this cell.  <br /></td></tr>
 <tr class="separator:a733d437da5b1d2a40b5cf2b4029bd6c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -189,6 +193,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDisplayedIndex</b>
 wxSize&#160;</td><td class="memItemRight" valign="bottom"><b>ToGif</b> (const wxString &amp;file)</td></tr>
 <tr class="memdesc:af49cb231c9d88997b57b1df514b26c2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports the whole animation as animated gif. <br /></td></tr>
 <tr class="separator:af49cb231c9d88997b57b1df514b26c2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a819269b756840867cdc74ec0ce4ae20d"><td class="memItemLeft" align="right" valign="top">wxSize&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAnimationCell.html#a819269b756840867cdc74ec0ce4ae20d">ToApng</a> (const wxString &amp;file)</td></tr>
+<tr class="memdesc:a819269b756840867cdc74ec0ce4ae20d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports the whole animation as animated PNG (APNG)  <br /></td></tr>
+<tr class="separator:a819269b756840867cdc74ec0ce4ae20d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a0b185116abc1e95122be992c30d849"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAnimationCell.html#a1a0b185116abc1e95122be992c30d849">CopyToClipboard</a> () const override</td></tr>
 <tr class="memdesc:a1a0b185116abc1e95122be992c30d849"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the cell to the system's clipboard.  <br /></td></tr>
 <tr class="separator:a1a0b185116abc1e95122be992c30d849"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -238,6 +245,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>CompressedGnuplotSour
 <tr class="memitem:a4a0978c286a88d6ab0199789ef7fd40b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a4a0978c286a88d6ab0199789ef7fd40b">TallyImageLoadFailures</a> (int &amp;WXUNUSED(dataUnavailable), int &amp;WXUNUSED(decodeFailed)) const</td></tr>
 <tr class="memdesc:a4a0978c286a88d6ab0199789ef7fd40b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks until this cell's own image (if any) has finished loading, then adds 1 to <em>dataUnavailable</em> or <em>decodeFailed</em> if it ended up invalid (see <a class="el" href="classImage.html#aa66fcc260d334a93ab2186636f78fc5b" title="Why the most recent load attempt left this image invalid, if it did.">Image::LoadFailureKind</a>) &ndash; neither if it loaded fine or has no image at all.  <br /></td></tr>
 <tr class="separator:a4a0978c286a88d6ab0199789ef7fd40b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30ba8e9257730f85e6c7c88e04cc746d"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classImgCellBase.html#a30ba8e9257730f85e6c7c88e04cc746d">GetFileName</a> () const</td></tr>
+<tr class="memdesc:a30ba8e9257730f85e6c7c88e04cc746d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name of the file the image was written to or loaded from, without directory.  <br /></td></tr>
+<tr class="separator:a30ba8e9257730f85e6c7c88e04cc746d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a47609f0f35aa58b174a6d137f7e082b6"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a47609f0f35aa58b174a6d137f7e082b6">Scale_Px</a> (double px) const</td></tr>
 <tr class="memdesc:a47609f0f35aa58b174a6d137f7e082b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scale font sizes and line widths according to the zoom factor.  <br /></td></tr>
 <tr class="separator:a47609f0f35aa58b174a6d137f7e082b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -440,9 +450,12 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ConfigChanged</b> () 
 <tr class="memitem:af5f5d6a9b7f719c1b901498b9b545318"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#af5f5d6a9b7f719c1b901498b9b545318">RecalculateList</a> (<a class="el" href="classAFontSize.html">AFontSize</a> fontsize) const</td></tr>
 <tr class="memdesc:af5f5d6a9b7f719c1b901498b9b545318"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recalculate both width and height of this list of cells.  <br /></td></tr>
 <tr class="separator:af5f5d6a9b7f719c1b901498b9b545318"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af5bf2c2926996b8448fac94ef16a220f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#af5bf2c2926996b8448fac94ef16a220f">RecalculateTracked</a> (<a class="el" href="classAFontSize.html">AFontSize</a> fontsize) const</td></tr>
-<tr class="memdesc:af5bf2c2926996b8448fac94ef16a220f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recalculate this cell at the font size its owner dictates.  <br /></td></tr>
-<tr class="separator:af5bf2c2926996b8448fac94ef16a220f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8516e28f56a0a24b986b922d643245f9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8516e28f56a0a24b986b922d643245f9">RecalculateTracked</a> (<a class="el" href="classAFontSize.html">AFontSize</a> fontsize, bool invalidateListCache=true) const</td></tr>
+<tr class="memdesc:a8516e28f56a0a24b986b922d643245f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recalculate this cell at the font size its owner dictates.  <br /></td></tr>
+<tr class="separator:a8516e28f56a0a24b986b922d643245f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1871e00946929e56c25c3a67ae91811c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a1871e00946929e56c25c3a67ae91811c">InvalidateListCachesThrough</a> (const <a class="el" href="classCell.html">Cell</a> *<a class="el" href="classCell.html#a67b0906e71228e806a3ff42a571fe91c">last</a>) const</td></tr>
+<tr class="memdesc:a1871e00946929e56c25c3a67ae91811c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invalidates the list caches a size change of the cells from this one to <code>last</code> (inclusive, on this list) makes stale.  <br /></td></tr>
+<tr class="separator:a1871e00946929e56c25c3a67ae91811c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a03916ccbb09d0f1626896fda3faae470"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a03916ccbb09d0f1626896fda3faae470">FontSizeMatchesExpectation</a> () const</td></tr>
 <tr class="memdesc:a03916ccbb09d0f1626896fda3faae470"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does this cell's font size match what its owner last dictated?  <br /></td></tr>
 <tr class="separator:a03916ccbb09d0f1626896fda3faae470"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -827,6 +840,9 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:a2e96373d1087101e9c1bb115e0320805"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a2e96373d1087101e9c1bb115e0320805">BreakUpAndMark</a> () const</td></tr>
 <tr class="memdesc:a2e96373d1087101e9c1bb115e0320805"><td class="mdescLeft">&#160;</td><td class="mdescRight">Break up the internal cells of this cell, and mark it as broken up.  <br /></td></tr>
 <tr class="separator:a2e96373d1087101e9c1bb115e0320805"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9dc393bdbe226af7b5dac2026ad7b552"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a9dc393bdbe226af7b5dac2026ad7b552">MakeBreakUpCells</a> () const</td></tr>
+<tr class="memdesc:a9dc393bdbe226af7b5dac2026ad7b552"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates the cells only the linear form shows ("abs(", ",", ")", ...).  <br /></td></tr>
+<tr class="separator:a9dc393bdbe226af7b5dac2026ad7b552"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad505b47f50298511e9de2da7d220c990"><td class="memItemLeft" align="right" valign="top"><a id="ad505b47f50298511e9de2da7d220c990" name="ad505b47f50298511e9de2da7d220c990"></a>
 wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><b>BitmapFromSVG</b> (wxString svgData, wxSize size)</td></tr>
 <tr class="memdesc:ad505b47f50298511e9de2da7d220c990"><td class="mdescLeft">&#160;</td><td class="mdescRight">Renders a bitmap from svgData at the requested size. <br /></td></tr>
@@ -854,6 +870,14 @@ std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt;&#160;</td>
 <tr class="memitem:a5f8ba5f1d1dcbdba6eadb60b10d24577"><td class="memItemLeft" align="right" valign="top"><a id="a5f8ba5f1d1dcbdba6eadb60b10d24577" name="a5f8ba5f1d1dcbdba6eadb60b10d24577"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>InvalidateListCache</b> () const</td></tr>
 <tr class="separator:a5f8ba5f1d1dcbdba6eadb60b10d24577"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
+Static Protected Member Functions</h2></td></tr>
+<tr class="memitem:ab7ce24d72b7d0d59232c3137e7c8e800"><td class="memTemplParams" colspan="2"><a id="ab7ce24d72b7d0d59232c3137e7c8e800" name="ab7ce24d72b7d0d59232c3137e7c8e800"></a>
+template&lt;typename T &gt; </td></tr>
+<tr class="memitem:ab7ce24d72b7d0d59232c3137e7c8e800"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>RecalculateListIfAny</b> (const std::unique_ptr&lt; T &gt; &amp;list, <a class="el" href="classAFontSize.html">AFontSize</a> fontsize)</td></tr>
+<tr class="memdesc:ab7ce24d72b7d0d59232c3137e7c8e800"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classCell.html#af5f5d6a9b7f719c1b901498b9b545318" title="Recalculate both width and height of this list of cells.">RecalculateList()</a> for a cell list that may not have been made yet. <br /></td></tr>
+<tr class="separator:ab7ce24d72b7d0d59232c3137e7c8e800"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -902,7 +926,7 @@ const wxString *&#160;</td><td class="memItemRight" valign="bottom"><b>m_toolTip
 <tr class="memdesc:a83826e248dea53b0e5aeed9510f317a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The unscaled font size. <br /></td></tr>
 <tr class="separator:a83826e248dea53b0e5aeed9510f317a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3eb2e6722da69cfc99d7a379eaee8441"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAFontSize.html">AFontSize</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a3eb2e6722da69cfc99d7a379eaee8441">m_fontSize_expected</a> = {}</td></tr>
-<tr class="memdesc:a3eb2e6722da69cfc99d7a379eaee8441"><td class="mdescLeft">&#160;</td><td class="mdescRight">The font size this cell's owner last dictated (via <a class="el" href="classCell.html#af5bf2c2926996b8448fac94ef16a220f" title="Recalculate this cell at the font size its owner dictates.">RecalculateTracked()</a>).  <br /></td></tr>
+<tr class="memdesc:a3eb2e6722da69cfc99d7a379eaee8441"><td class="mdescLeft">&#160;</td><td class="mdescRight">The font size this cell's owner last dictated (via <a class="el" href="classCell.html#a8516e28f56a0a24b986b922d643245f9" title="Recalculate this cell at the font size its owner dictates.">RecalculateTracked()</a>).  <br /></td></tr>
 <tr class="separator:a3eb2e6722da69cfc99d7a379eaee8441"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a81ed1262c5fd00767f90fc5e87f32778"><td class="memItemLeft" align="right" valign="top"><a id="a81ed1262c5fd00767f90fc5e87f32778" name="a81ed1262c5fd00767f90fc5e87f32778"></a>
 <a class="el" href="Cell_8h.html#accb32ccb3ff8f2c6736a6ebe544894fd">CellType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_type</b> = MC_TYPE_DEFAULT</td></tr>
@@ -919,7 +943,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 </table>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ac5181b74de13fef5b1a148fd512fbd25" name="ac5181b74de13fef5b1a148fd512fbd25"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac5181b74de13fef5b1a148fd512fbd25">&#9670;&#160;</a></span>AnimationCell()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5181b74de13fef5b1a148fd512fbd25">&#9670;&#160;</a></span>AnimationCell() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -963,6 +987,54 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
     <tr><td class="paramname">config</td><td><a class="el" href="classA.html">A</a> pointer to the pointer to the configuration storage of the worksheet this cell belongs to. </td></tr>
     <tr><td class="paramname">attachments</td><td>Where the images of this animation can be found: a .wxmx file, the attachments of a self-contained XML document, or empty for the file system. </td></tr>
     <tr><td class="paramname">group</td><td>The parent <a class="el" href="classGroupCell.html" title="A cell grouping input (and, if there is one, also the output) cell to a foldable item.">GroupCell</a> this cell belongs to. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0eb44fdbe3bb8e76e58e69a3c5f49887" name="a0eb44fdbe3bb8e76e58e69a3c5f49887"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0eb44fdbe3bb8e76e58e69a3c5f49887">&#9670;&#160;</a></span>AnimationCell() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AnimationCell::AnimationCell </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classGroupCell.html">GroupCell</a> *&#160;</td>
+          <td class="paramname"><em>group</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classConfiguration.html">Configuration</a> *&#160;</td>
+          <td class="paramname"><em>config</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; wxImage &gt; &amp;&#160;</td>
+          <td class="paramname"><em>frames</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>framerate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="classA.html">A</a> constructor that takes the frames as images. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">framerate</td><td>the frame rate in Hz, as the variable wxanimate_framerate would set it </td></tr>
   </table>
   </dd>
 </dl>
@@ -2224,6 +2296,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a30ba8e9257730f85e6c7c88e04cc746d" name="a30ba8e9257730f85e6c7c88e04cc746d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30ba8e9257730f85e6c7c88e04cc746d">&#9670;&#160;</a></span>GetFileName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual wxString ImgCellBase::GetFileName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The name of the file the image was written to or loaded from, without directory. </p>
+<p>Known only where the user chose that file: draw()'s file_name option, show_image(), or an image inserted from a file. Empty for a plot that gnuplot drew into one of <a class="el" href="classwxMaxima.html">wxMaxima</a>'s temporary files. </p>
+
+<p>Reimplemented in <a class="el" href="classImgCell.html#a1b22c431cdf7f7c087935772b575a675">ImgCell</a>.</p>
+
+</div>
+</div>
 <a id="ac24a98004278477922b653d8fe726f8a" name="ac24a98004278477922b653d8fe726f8a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac24a98004278477922b653d8fe726f8a">&#9670;&#160;</a></span>GetFrameRate()</h2>
 
@@ -2931,6 +3033,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a1871e00946929e56c25c3a67ae91811c" name="a1871e00946929e56c25c3a67ae91811c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1871e00946929e56c25c3a67ae91811c">&#9670;&#160;</a></span>InvalidateListCachesThrough()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::InvalidateListCachesThrough </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>last</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Invalidates the list caches a size change of the cells from this one to <code>last</code> (inclusive, on this list) makes stale. </p>
+<p>Those are the caches of these cells themselves and, as InvalidateListCache() does, those of the cells before this one on the same line. One pass, however many of these cells changed. </p>
+
+</div>
+</div>
 <a id="a2b727bd0956468c57342bd88484d9316" name="a2b727bd0956468c57342bd88484d9316"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2b727bd0956468c57342bd88484d9316">&#9670;&#160;</a></span>IsActive()</h2>
 
@@ -3307,6 +3438,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a9dc393bdbe226af7b5dac2026ad7b552" name="a9dc393bdbe226af7b5dac2026ad7b552"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dc393bdbe226af7b5dac2026ad7b552">&#9670;&#160;</a></span>MakeBreakUpCells()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Cell::MakeBreakUpCells </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates the cells only the linear form shows ("abs(", ",", ")", ...). </p>
+<p><a class="el" href="classCell.html#a2e96373d1087101e9c1bb115e0320805" title="Break up the internal cells of this cell, and mark it as broken up.">BreakUpAndMark()</a> calls it before the cell is first broken into lines; until then these cells don't exist, and <a class="el" href="classCell.html#ab6a0a6df9f321348d39583d79df078ad" title="Retrieve an inner cell with given index which must be less than GetInnerCellCount.">GetInnerCell()</a> returns nullptr for them (<a class="el" href="classCell.html#ad8f07de64449ae6a96eecbadebe576a9" title="Returns an iterable that goes over the inner cells of this cell.">OnInner()</a> skips that). Most cells are never broken into lines, and making these for every exponent, root, sum, ... cost a tenth of the time it took to build a large output. An override must do nothing if the cells already exist, and give them the style they had when they were made in the constructor. </p>
+
+</div>
+</div>
 <a id="aa0cc4910d52a26419062952d95d294bf" name="aa0cc4910d52a26419062952d95d294bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa0cc4910d52a26419062952d95d294bf">&#9670;&#160;</a></span>NeedsRecalculation()</h2>
 
@@ -3464,8 +3623,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
-<a id="af5bf2c2926996b8448fac94ef16a220f" name="af5bf2c2926996b8448fac94ef16a220f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af5bf2c2926996b8448fac94ef16a220f">&#9670;&#160;</a></span>RecalculateTracked()</h2>
+<a id="a8516e28f56a0a24b986b922d643245f9" name="a8516e28f56a0a24b986b922d643245f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8516e28f56a0a24b986b922d643245f9">&#9670;&#160;</a></span>RecalculateTracked()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3477,8 +3636,18 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
           <td class="memname">bool Cell::RecalculateTracked </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classAFontSize.html">AFontSize</a>&#160;</td>
-          <td class="paramname"><em>fontsize</em></td><td>)</td>
-          <td> const</td>
+          <td class="paramname"><em>fontsize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>invalidateListCache</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
         </tr>
       </table>
   </td>
@@ -3490,6 +3659,12 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Recalculate this cell at the font size its owner dictates. </p>
 <p>Like Recalculate(), but additionally remembers the dictated font size so debug checks can detect when a later recalculation - e.g. a lazy <a class="el" href="classCell.html#ab8c503658c4afca17cbd62784fdbdce3" title="Get the width of this cell.">GetWidth()</a> repair with a stale stored size - deviates from the size the surrounding layout was computed with. Used by <a class="el" href="classCell.html#af5f5d6a9b7f719c1b901498b9b545318" title="Recalculate both width and height of this list of cells.">RecalculateList()</a> and by the few places (<a class="el" href="classGroupCell.html" title="A cell grouping input (and, if there is one, also the output) cell to a foldable item.">GroupCell</a>) that recalculate individual cells directly.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">invalidateListCache</td><td>false = the caller invalidates the list caches itself once the whole list is done (see <a class="el" href="classCell.html#a1871e00946929e56c25c3a67ae91811c" title="Invalidates the list caches a size change of the cells from this one to last (inclusive,...">InvalidateListCachesThrough()</a>). Invalidating after each cell walks back to the start of its line every time, which made laying out a long line of n cells take n^2 steps. </td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="section return"><dt>Returns</dt><dd>true if the cell's size changed. </dd></dl>
 
 </div>
@@ -4377,6 +4552,28 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a819269b756840867cdc74ec0ce4ae20d" name="a819269b756840867cdc74ec0ce4ae20d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a819269b756840867cdc74ec0ce4ae20d">&#9670;&#160;</a></span>ToApng()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxSize AnimationCell::ToApng </td>
+          <td>(</td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>file</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Exports the whole animation as animated PNG (APNG) </p>
+<p>Unlike <a class="el" href="classAnimationCell.html#af49cb231c9d88997b57b1df514b26c2d" title="Exports the whole animation as animated gif.">ToGif()</a> this keeps every colour and partial transparency. <a class="el" href="classA.html">A</a> program that doesn't know APNG shows the frame the animation currently displays.</p>
+<dl class="section return"><dt>Returns</dt><dd>the size of that frame, or wxDefaultSize if writing failed </dd></dl>
+
+</div>
+</div>
 <a id="a690b37a6d87ec79a40b101116e7bb896" name="a690b37a6d87ec79a40b101116e7bb896"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a690b37a6d87ec79a40b101116e7bb896">&#9670;&#160;</a></span>ToImageFile()</h2>
 
@@ -4671,7 +4868,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 </table>
 </div><div class="memdoc">
 
-<p>The font size this cell's owner last dictated (via <a class="el" href="classCell.html#af5bf2c2926996b8448fac94ef16a220f" title="Recalculate this cell at the font size its owner dictates.">RecalculateTracked()</a>). </p>
+<p>The font size this cell's owner last dictated (via <a class="el" href="classCell.html#a8516e28f56a0a24b986b922d643245f9" title="Recalculate this cell at the font size its owner dictates.">RecalculateTracked()</a>). </p>
 <p>Null if the cell was never recalculated through its owner. Compared against m_fontSize in <a class="el" href="classCell.html#a03916ccbb09d0f1626896fda3faae470" title="Does this cell&#39;s font size match what its owner last dictated?">FontSizeMatchesExpectation()</a> to catch cells that were re-measured at the wrong size behind their owner's back. </p>
 
 </div>
