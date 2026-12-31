@@ -86,12 +86,15 @@ $(function() {
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;wx/wx.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="EventIDs_8h_source.html">EventIDs.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="CurrentTarget_8h_source.html">CurrentTarget.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MenuShortcuts_8h_source.html">MenuShortcuts.h</a>&quot;</code><br />
 <code>#include &lt;wx/dirctrl.h&gt;</code><br />
 <code>#include &lt;wx/filehistory.h&gt;</code><br />
 <code>#include &lt;wx/listbox.h&gt;</code><br />
 <code>#include &lt;wx/bmpbuttn.h&gt;</code><br />
 <code>#include &lt;wx/arrstr.h&gt;</code><br />
 <code>#include &lt;wx/aui/aui.h&gt;</code><br />
+<code>#include &lt;wx/aui/auibook.h&gt;</code><br />
 <code>#include &lt;wx/notifmsg.h&gt;</code><br />
 <code>#include &lt;wx/wrapsizer.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="TableOfContents_8h_source.html">sidebars/TableOfContents.h</a>&quot;</code><br />
@@ -108,10 +111,14 @@ $(function() {
 <code>#include &quot;sidebars/PerformanceSidebar.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="AttachmentsSidebar_8h_source.html">sidebars/AttachmentsSidebar.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="StatusBar_8h_source.html">StatusBar.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="SessionWindow_8h_source.html">SessionWindow.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="TrayIcon_8h_source.html">TrayIcon.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="WorksheetSession_8h_source.html">WorksheetSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="ButtonWrapSizer_8h_source.html">sidebars/ButtonWrapSizer.h</a>&quot;</code><br />
 <code>#include &quot;mcp/McpServer.h&quot;</code><br />
 <code>#include &lt;list&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for wxMaximaFrame.h:</div>
 <div class="dyncontent">
@@ -121,7 +128,7 @@ Include dependency graph for wxMaximaFrame.h:</div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="wxMaximaFrame_8h__dep__incl.svg" width="100%" height="492"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="wxMaximaFrame_8h__dep__incl.svg" width="100%" height="503"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 </div>
@@ -131,6 +138,12 @@ This graph shows which files directly or indirectly include this file:</div>
 Data Structures</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html">wxMaximaFrame</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The frame containing the menu and the sidebars.  <a href="classwxMaximaFrame.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame_1_1SessionScope.html">wxMaximaFrame::SessionScope</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes another session act for as long as it exists (GH #2883)  <a href="classwxMaximaFrame_1_1SessionScope.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structwxMaximaFrame_1_1SessionTab.html">wxMaximaFrame::SessionTab</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One tab: a worksheet's session and what it reaches the window through.  <a href="structwxMaximaFrame_1_1SessionTab.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>

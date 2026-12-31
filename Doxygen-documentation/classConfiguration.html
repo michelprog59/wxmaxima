@@ -192,6 +192,9 @@ const wxEnvVariableHashMap &amp;&#160;</td><td class="memItemRight" valign="bott
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearMaximaEnvVars</b> ()</td></tr>
 <tr class="memdesc:a4f34f58710dc56742667c9ef39326bb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forget all custom environment variables for the maxima process. <br /></td></tr>
 <tr class="separator:a4f34f58710dc56742667c9ef39326bb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76544289dea7e7a774fbe70ca520f144"><td class="memItemLeft" align="right" valign="top">wxEnvVariableHashMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a76544289dea7e7a774fbe70ca520f144">MaximaEnvironment</a> () const</td></tr>
+<tr class="memdesc:a76544289dea7e7a774fbe70ca520f144"><td class="mdescLeft">&#160;</td><td class="mdescRight">The environment to start <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> with.  <br /></td></tr>
+<tr class="separator:a76544289dea7e7a774fbe70ca520f144"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:addef313b5b2ae2c2fe275aa1f6ee6248"><td class="memItemLeft" align="right" valign="top"><a id="addef313b5b2ae2c2fe275aa1f6ee6248" name="addef313b5b2ae2c2fe275aa1f6ee6248"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMaximaEnvVar</b> (const wxString &amp;name, const wxString &amp;value)</td></tr>
 <tr class="memdesc:addef313b5b2ae2c2fe275aa1f6ee6248"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a custom environment variable for the maxima process. <br /></td></tr>
@@ -532,7 +535,7 @@ long&#160;</td><td class="memItemRight" valign="bottom"><b>GetLineWidth</b> () c
 <tr class="separator:aab8b2c0eadfec6687bf7f473d182788e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10787a27dea1d6a386eebdc6d9db23a2"><td class="memItemLeft" align="right" valign="top"><a id="a10787a27dea1d6a386eebdc6d9db23a2" name="a10787a27dea1d6a386eebdc6d9db23a2"></a>
 long&#160;</td><td class="memItemRight" valign="bottom"><b>GetAsciiArtColumns</b> () const</td></tr>
-<tr class="memdesc:a10787a27dea1d6a386eebdc6d9db23a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many columns of the ASCII-art monospace font (TS_ASCIIMATHS) fit into <a class="el" href="classConfiguration.html#aab8b2c0eadfec6687bf7f473d182788e" title="Returns the maximum sensible width for a text line [in characters]:">GetLineWidth()</a>? Used to tell <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s own ASCII-art 2D/1D printer ($linel) how wide the worksheet actually is, see <a class="el" href="classwxMaxima.html#af2f5e80d2d27151a20ffc5efd641bc4e" title="Is called on start and whenever the configuration changes.">wxMaxima::ConfigChanged()</a>. <br /></td></tr>
+<tr class="memdesc:a10787a27dea1d6a386eebdc6d9db23a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many columns of the ASCII-art monospace font (TS_ASCIIMATHS) fit into <a class="el" href="classConfiguration.html#aab8b2c0eadfec6687bf7f473d182788e" title="Returns the maximum sensible width for a text line [in characters]:">GetLineWidth()</a>? Used to tell <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s own ASCII-art 2D/1D printer ($linel) how wide the worksheet actually is, see <a class="el" href="classwxMaxima.html#a4bf556f475c0baf62a30f39eff29d1df" title="Is called on start and whenever the configuration changes.">wxMaxima::ConfigChanged()</a>. <br /></td></tr>
 <tr class="separator:a10787a27dea1d6a386eebdc6d9db23a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeda7c4f861df9f919da89f9954f82ffa"><td class="memItemLeft" align="right" valign="top"><a id="aeda7c4f861df9f919da89f9954f82ffa" name="aeda7c4f861df9f919da89f9954f82ffa"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>SaveUntitled</b> () const</td></tr>
@@ -722,6 +725,12 @@ wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ShortcutForSymbol
 <tr class="memitem:ae94c9dbc1ea4b0b7afbfe323f3c307a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ae94c9dbc1ea4b0b7afbfe323f3c307a1">WriteSymbolShortcuts</a> () const</td></tr>
 <tr class="memdesc:ae94c9dbc1ea4b0b7afbfe323f3c307a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the symbol shortcuts to the config file right away.  <br /></td></tr>
 <tr class="separator:ae94c9dbc1ea4b0b7afbfe323f3c307a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6316271a97e14840b39cecf1efb978f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structwxm_1_1MenuShortcut.html">wxm::MenuShortcut</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ad6316271a97e14840b39cecf1efb978f">MenuShortcuts</a> () const</td></tr>
+<tr class="memdesc:ad6316271a97e14840b39cecf1efb978f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The keyboard shortcuts the user gave menu entries (GH #490).  <br /></td></tr>
+<tr class="separator:ad6316271a97e14840b39cecf1efb978f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb0e671ea8e83fa3ce8c9c58ff45852c"><td class="memItemLeft" align="right" valign="top"><a id="afb0e671ea8e83fa3ce8c9c58ff45852c" name="afb0e671ea8e83fa3ce8c9c58ff45852c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MenuShortcuts</b> (const std::vector&lt; <a class="el" href="structwxm_1_1MenuShortcut.html">wxm::MenuShortcut</a> &gt; &amp;shortcuts)</td></tr>
+<tr class="separator:afb0e671ea8e83fa3ce8c9c58ff45852c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a35914468c50b5421c93c802f72b5ce9e"><td class="memItemLeft" align="right" valign="top"><a id="a35914468c50b5421c93c802f72b5ce9e" name="a35914468c50b5421c93c802f72b5ce9e"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyIfIdle</b> () const</td></tr>
 <tr class="memdesc:a35914468c50b5421c93c802f72b5ce9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify the user if maxima is idle? <br /></td></tr>
@@ -979,6 +988,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateBackgroundBrush
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>UseDarkMode</b> () const</td></tr>
 <tr class="memdesc:a5159a693ed3f4400443a33ffc482f59d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the dark style set is currently active. <br /></td></tr>
 <tr class="separator:a5159a693ed3f4400443a33ffc482f59d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a644fa001089e93fbcd57a163c1aee5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a4a644fa001089e93fbcd57a163c1aee5">FollowSystemAppearance</a> (bool systemIsDark)</td></tr>
+<tr class="memdesc:a4a644fa001089e93fbcd57a163c1aee5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Follow a change of the OS appearance (GH #2826).  <br /></td></tr>
+<tr class="separator:a4a644fa001089e93fbcd57a163c1aee5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa85610428d30d093571398bf7cde017d"><td class="memItemLeft" align="right" valign="top"><a id="aa85610428d30d093571398bf7cde017d" name="aa85610428d30d093571398bf7cde017d"></a>
 long&#160;</td><td class="memItemRight" valign="bottom"><b>RecentItems</b> ()</td></tr>
 <tr class="separator:aa85610428d30d093571398bf7cde017d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1131,6 +1143,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>TocShowsSectionNumber
 <tr class="memitem:aeee8184a17f2960a431b8fc3d767ef27"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classStyle.html">Style</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#aeee8184a17f2960a431b8fc3d767ef27">GetStyle</a> (<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> textStyle) const</td></tr>
 <tr class="memdesc:aeee8184a17f2960a431b8fc3d767ef27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the text <a class="el" href="classStyle.html" title="Text Style Definition.">Style</a> for a given text style identifier.  <br /></td></tr>
 <tr class="separator:aeee8184a17f2960a431b8fc3d767ef27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94d5274deba2c70253348c60925f594d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classStyle.html">Style</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a94d5274deba2c70253348c60925f594d">GetLightStyle</a> (<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> textStyle) const</td></tr>
+<tr class="memdesc:a94d5274deba2c70253348c60925f594d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <a class="el" href="classConfiguration.html#aeee8184a17f2960a431b8fc3d767ef27" title="Get the text Style for a given text style identifier.">GetStyle()</a>, but always from the light set, even in dark mode.  <br /></td></tr>
+<tr class="separator:a94d5274deba2c70253348c60925f594d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a52eae5b3d909fc63a406c1a6c3c9a59b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStyle.html">Style</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a52eae5b3d909fc63a406c1a6c3c9a59b">GetWritableStyle</a> (<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> textStyle)</td></tr>
 <tr class="memdesc:a52eae5b3d909fc63a406c1a6c3c9a59b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the text <a class="el" href="classStyle.html" title="Text Style Definition.">Style</a> for a given text style identifier.  <br /></td></tr>
 <tr class="separator:a52eae5b3d909fc63a406c1a6c3c9a59b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1191,9 +1206,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetAbortOnError</b> (
 <tr class="memitem:a85ed0864a8677aa584f6ca4711e48560"><td class="memItemLeft" align="right" valign="top"><a id="a85ed0864a8677aa584f6ca4711e48560" name="a85ed0864a8677aa584f6ca4711e48560"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLanguage</b> (long language)</td></tr>
 <tr class="separator:a85ed0864a8677aa584f6ca4711e48560"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a851d5425e6fbad1780479b4bb29ed535"><td class="memItemLeft" align="right" valign="top"><a id="a851d5425e6fbad1780479b4bb29ed535" name="a851d5425e6fbad1780479b4bb29ed535"></a>
-long&#160;</td><td class="memItemRight" valign="bottom"><b>MaxGnuplotMegabytes</b> () const</td></tr>
-<tr class="memdesc:a851d5425e6fbad1780479b4bb29ed535"><td class="mdescLeft">&#160;</td><td class="mdescRight">The maximum number of Megabytes of gnuplot sources we should store. <br /></td></tr>
+<tr class="memitem:a851d5425e6fbad1780479b4bb29ed535"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a851d5425e6fbad1780479b4bb29ed535">MaxGnuplotMegabytes</a> () const</td></tr>
+<tr class="memdesc:a851d5425e6fbad1780479b4bb29ed535"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most Megabytes of gnuplot source + data a plot keeps a copy of.  <br /></td></tr>
 <tr class="separator:a851d5425e6fbad1780479b4bb29ed535"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad615abcff40cf68f99064a249cc26375"><td class="memItemLeft" align="right" valign="top"><a id="ad615abcff40cf68f99064a249cc26375" name="ad615abcff40cf68f99064a249cc26375"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>MaxGnuplotMegabytes</b> (long megaBytes)</td></tr>
@@ -1397,8 +1411,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ExportContainsWXMX</b
 <tr class="memitem:a366c01b392e653aa1fa390877f1233ec"><td class="memItemLeft" align="right" valign="top"><a id="a366c01b392e653aa1fa390877f1233ec" name="a366c01b392e653aa1fa390877f1233ec"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ExportContainsWXMX</b> () const</td></tr>
 <tr class="separator:a366c01b392e653aa1fa390877f1233ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a09614451291eeb82685331e594616a99"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a09614451291eeb82685331e594616a99">HTMLExportSelfContained</a> () const</td></tr>
-<tr class="memdesc:a09614451291eeb82685331e594616a99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the HTML export produce one self-contained file?  <br /></td></tr>
+<tr class="memitem:a190acc551b3af7e4d285ab420eb0d959"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a190acc551b3af7e4d285ab420eb0d959">TabbedWorksheets</a> () const</td></tr>
+<tr class="memdesc:a190acc551b3af7e4d285ab420eb0d959"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the HTML export produce one self-contained file?  <br /></td></tr>
+<tr class="separator:a190acc551b3af7e4d285ab420eb0d959"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87cc1787db8ba5f88a0d5cf58bb5f550"><td class="memItemLeft" align="right" valign="top"><a id="a87cc1787db8ba5f88a0d5cf58bb5f550" name="a87cc1787db8ba5f88a0d5cf58bb5f550"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>TabbedWorksheets</b> (bool tabs)</td></tr>
+<tr class="separator:a87cc1787db8ba5f88a0d5cf58bb5f550"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09614451291eeb82685331e594616a99"><td class="memItemLeft" align="right" valign="top"><a id="a09614451291eeb82685331e594616a99" name="a09614451291eeb82685331e594616a99"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HTMLExportSelfContained</b> () const</td></tr>
 <tr class="separator:a09614451291eeb82685331e594616a99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3cb59c04e5161d7adee559e95920d710"><td class="memItemLeft" align="right" valign="top"><a id="a3cb59c04e5161d7adee559e95920d710" name="a3cb59c04e5161d7adee559e95920d710"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>HTMLExportSelfContained</b> (bool selfContained)</td></tr>
@@ -2085,6 +2105,34 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 
 </div>
 </div>
+<a id="a4a644fa001089e93fbcd57a163c1aee5" name="a4a644fa001089e93fbcd57a163c1aee5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a644fa001089e93fbcd57a163c1aee5">&#9670;&#160;</a></span>FollowSystemAppearance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Configuration::FollowSystemAppearance </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>systemIsDark</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Follow a change of the OS appearance (GH #2826). </p>
+<p>The active style set is chosen when the configuration is read or the appearance setting changes; nothing re-asks the OS later. wxWidgets re-themes the native controls on wxEVT_SYS_COLOUR_CHANGED, but the worksheet is drawn by <a class="el" href="classwxMaxima.html">wxMaxima</a> in its own style set's colours, so the frame passes that event on to here.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">systemIsDark</td><td>What the OS reports now (normally <a class="el" href="classConfiguration.html#a2514c55628afd01670a63f6205a5db1c" title="Whether the OS reports a dark appearance (false where wx cannot tell).">SystemIsDark()</a>; a parameter so that tests need no dark desktop). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true if the active style set switched, i.e. the worksheet has to be laid out and drawn again. Always false unless the appearance is "follow system". </dd></dl>
+
+</div>
+</div>
 <a id="a5c78b30ebecc2927fad25177767f6b71" name="a5c78b30ebecc2927fad25177767f6b71"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5c78b30ebecc2927fad25177767f6b71">&#9670;&#160;</a></span>GetConfiguredLanguage()</h2>
 
@@ -2221,7 +2269,7 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 </div><div class="memdoc">
 
 <p>Get the width of worksheet labels [in unscaled pixels]. </p>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000009">Todo:</a></b></dt><dd>Should the font size be regarded here? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000008">Todo:</a></b></dt><dd>Should the font size be regarded here? </dd></dl>
 
 </div>
 </div>
@@ -2270,6 +2318,35 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 
 <p>The room the layout has for one thing, as <a class="el" href="classConfiguration.html#a5e7326216b7fd2fbd4adec92c13c4e6a" title="Reads the size of the current worksheet&#39;s visible window. See SetCanvasSize.">GetCanvasSize()</a>, but in the page view as tall as a page rather than as the window. </p>
 <p>What decides how a matrix is fit onto paper or how big an image may get is the height of a page; the window's height still decides how far Page Up scrolls, which is why <a class="el" href="classConfiguration.html#a5e7326216b7fd2fbd4adec92c13c4e6a" title="Reads the size of the current worksheet&#39;s visible window. See SetCanvasSize.">GetCanvasSize()</a> isn't changed instead. </p>
+
+</div>
+</div>
+<a id="a94d5274deba2c70253348c60925f594d" name="a94d5274deba2c70253348c60925f594d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94d5274deba2c70253348c60925f594d">&#9670;&#160;</a></span>GetLightStyle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classStyle.html">Style</a> &amp; Configuration::GetLightStyle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a>&#160;</td>
+          <td class="paramname"><em>textStyle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Like <a class="el" href="classConfiguration.html#aeee8184a17f2960a431b8fc3d767ef27" title="Get the text Style for a given text style identifier.">GetStyle()</a>, but always from the light set, even in dark mode. </p>
+<p>For output that ends up on a light background, like the HTML export. </p>
 
 </div>
 </div>
@@ -2560,34 +2637,6 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 
 </div>
 </div>
-<a id="a09614451291eeb82685331e594616a99" name="a09614451291eeb82685331e594616a99"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09614451291eeb82685331e594616a99">&#9670;&#160;</a></span>HTMLExportSelfContained()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Configuration::HTMLExportSelfContained </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Does the HTML export produce one self-contained file? </p>
-<p>If true, the stylesheet, every image and (if ExportContainsWXMX()) the .wxmx source are embedded into the .html file as data: URIs, so it can be mailed or uploaded on its own. If false, images and the .wxmx go into a separate &lt;name&gt;_htmlimg directory next to it. </p>
-
-</div>
-</div>
 <a id="abd68586c893e5e2d640d01624e7f9065" name="abd68586c893e5e2d640d01624e7f9065"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abd68586c893e5e2d640d01624e7f9065">&#9670;&#160;</a></span>MakeTemporary()</h2>
 
@@ -2616,6 +2665,54 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 
 </div>
 </div>
+<a id="a851d5425e6fbad1780479b4bb29ed535" name="a851d5425e6fbad1780479b4bb29ed535"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a851d5425e6fbad1780479b4bb29ed535">&#9670;&#160;</a></span>MaxGnuplotMegabytes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">long Configuration::MaxGnuplotMegabytes </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The most Megabytes of gnuplot source + data a plot keeps a copy of. </p>
+<p>Saved as maxGnuplotMegabytesPerPlot: the old key, maxGnuplotMegabytes, holds the old default of 12 in nearly every config, since every setting is written back on exit, and the limit was not applied from 2023 to 2026. </p>
+
+</div>
+</div>
+<a id="a76544289dea7e7a774fbe70ca520f144" name="a76544289dea7e7a774fbe70ca520f144"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76544289dea7e7a774fbe70ca520f144">&#9670;&#160;</a></span>MaximaEnvironment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxEnvVariableHashMap Configuration::MaximaEnvironment </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The environment to start <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> with. </p>
+<p><a class="el" href="classwxMaxima.html">wxMaxima</a>'s own one, with the language <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> shall use and, on top of both, the variables the user has set in the configuration dialog. </p>
+
+</div>
+</div>
 <a id="a5497ef2526321007e377279fe173a773" name="a5497ef2526321007e377279fe173a773"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5497ef2526321007e377279fe173a773">&#9670;&#160;</a></span>MaximaHelpFormatCommand()</h2>
 
@@ -2632,7 +2729,7 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 </div><div class="memdoc">
 
 <p>The command that sets <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s output_format_for_help accordingly. </p>
-<p><a class="el" href="classA.html">A</a> :lisp-quiet one, as everything in wxMaxima::m_configCommands has to be: a plain <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> statement would answer with a prompt of its own. </p>
+<p><a class="el" href="classA.html">A</a> :lisp-quiet one, as everything in WorksheetSession::m_configCommands has to be: a plain <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> statement would answer with a prompt of its own. </p>
 
 </div>
 </div>
@@ -2689,6 +2786,34 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 
 <p>Run the MCP (Model Context Protocol) server, exposing the current worksheet's contents (cells, table of contents, watched variables) as read-only context an external AI tool can query over a local HTTP connection? Off by default &ndash; this is an opt-in feature, and the server only ever answers requests, it can never make <a class="el" href="classwxMaxima.html">wxMaxima</a> insert, edit or evaluate anything itself. </p>
 <p>See <a class="el" href="McpServer_8h_source.html">src/mcp/McpServer.h</a>. </p>
+
+</div>
+</div>
+<a id="ad6316271a97e14840b39cecf1efb978f" name="ad6316271a97e14840b39cecf1efb978f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6316271a97e14840b39cecf1efb978f">&#9670;&#160;</a></span>MenuShortcuts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structwxm_1_1MenuShortcut.html">wxm::MenuShortcut</a> &gt; Configuration::MenuShortcuts </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The keyboard shortcuts the user gave menu entries (GH #490). </p>
+<p>Stored as one string ("command&lt;TAB&gt;shortcut" per line, see <a class="el" href="MenuShortcuts_8cpp.html#af83b7bf2cdc0f95b2c655a3df366b379" title="The inverse of ParseMenuShortcuts()">wxm::SerializeMenuShortcuts()</a>), like <a class="el" href="classConfiguration.html#ad9b9bc8868fcdba1670332c3fd576e52" title="The keyboard shortcuts that type a symbol into the worksheet (GH #2578).">SymbolShortcuts()</a>. </p>
 
 </div>
 </div>
@@ -3521,6 +3646,36 @@ static constexpr long&#160;</td><td class="memItemRight" valign="bottom"><b>Digi
 
 <p>The keyboard shortcuts that type a symbol into the worksheet (GH #2578). </p>
 <p>Stored as one string ("symbol&lt;TAB&gt;shortcut" per line, see <a class="el" href="SymbolShortcuts_8cpp.html#ab4a60c36205e1a86106c55b3c56534e0" title="The inverse of ParseSymbolShortcuts().">wxm::SerializeSymbolShortcuts()</a>), so it travels through the same settings table as every other string. </p>
+
+</div>
+</div>
+<a id="a190acc551b3af7e4d285ab420eb0d959" name="a190acc551b3af7e4d285ab420eb0d959"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a190acc551b3af7e4d285ab420eb0d959">&#9670;&#160;</a></span>TabbedWorksheets()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Configuration::TabbedWorksheets </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does the HTML export produce one self-contained file? </p>
+<p>If true, the stylesheet, every image and (if ExportContainsWXMX()) the .wxmx source are embedded into the .html file as data: URIs, so it can be mailed or uploaded on its own. If false, images and the .wxmx go into a separate &lt;name&gt;_htmlimg directory next to it.</p>
+<p>Whether New and Open put a worksheet into a tab (true) or a window (GH #2883)</p>
+<p>With windows, <a class="el" href="classwxMaxima.html">wxMaxima</a> behaves as before it had tabs: File &gt; New opens a new window (on Linux and Windows a new process), and opening a file replaces an untouched empty worksheet or else opens a new window. Either way a window that already holds several tabs keeps them. </p>
 
 </div>
 </div>

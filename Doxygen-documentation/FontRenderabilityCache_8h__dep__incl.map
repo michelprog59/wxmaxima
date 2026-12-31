@@ -1,52 +1,52 @@
 <map id="src/FontRenderabilityCache.h" name="src/FontRenderabilityCache.h">
-<area shape="rect" id="node1" title="Declares FontRenderabilityCache: which chars can each font render?" alt="" coords="2917,5,3129,31"/>
-<area shape="rect" id="node2" href="$Configuration_8h_source.html" title=" " alt="" coords="2742,86,2886,111"/>
-<area shape="rect" id="node49" href="$FontRenderabilityCache_8cpp.html" title="Implements FontRenderabilityCache: which chars can each font render?" alt="" coords="2910,86,3137,111"/>
-<area shape="rect" id="node50" href="$test__FontRenderabilityCache_8cpp.html" title="Tests FontRenderabilityCache and its GlyphProbe, which decide which buttons the Greek and symbols sid..." alt="" coords="3161,79,3371,119"/>
-<area shape="rect" id="node3" href="$Autocomplete_8h.html" title="This file declares the class AutoComplete." alt="" coords="5,174,153,199"/>
-<area shape="rect" id="node4" href="$test__Autocomplete_8cpp.html" title="The directory&#45;scanning half of the bash&#45;like file&#45;name completion: file arguments of openr()/read_mat..." alt="" coords="33,255,179,295"/>
-<area shape="rect" id="node5" href="$BTextCtrl_8h_source.html" title=" " alt="" coords="675,174,791,199"/>
-<area shape="rect" id="node6" href="$RegexCtrl_8h_source.html" title=" " alt="" coords="280,262,460,287"/>
-<area shape="rect" id="node7" href="$TableOfContents_8h.html" title="This file contains the definition of the class TableOfContents that handles the table of contents pan..." alt="" coords="207,350,429,375"/>
-<area shape="rect" id="node8" href="$CsvWiz_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="536,262,695,287"/>
-<area shape="rect" id="node9" href="$wxMaxima_8cpp.html" title="This file defines the contents of the class wxMaxima that contains most of the program&#39;s logic." alt="" coords="1863,350,2007,375"/>
-<area shape="rect" id="node10" href="$test__CsvWiz_8cpp.html" title="Regression test: the CSV import and export wizards remember the field separator the user chose last t..." alt="" coords="478,343,622,383"/>
-<area shape="rect" id="node11" href="$DrawWiz_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="771,262,940,287"/>
-<area shape="rect" id="node12" href="$Configuration_8cpp.html" title="This file defines the class Configuration which serves as a fast configuration storage." alt="" coords="2796,262,2955,287"/>
-<area shape="rect" id="node13" href="$EventIDs_8cpp.html" title="This file defines the class EventIDs that contains unique IDs for many events wxMaxima needs." alt="" coords="1306,174,1437,199"/>
-<area shape="rect" id="node14" href="$Image_8h.html" title="This file declares the class Image." alt="" coords="1747,174,1846,199"/>
-<area shape="rect" id="node15" href="$PlotViewer_8cpp.html" title="The viewer a double&#45;click on a plot or image opens." alt="" coords="1654,262,1846,287"/>
-<area shape="rect" id="node16" href="$MarkDown_8h.html" title="This file contains the code for MarkDownParser." alt="" coords="2140,174,2267,199"/>
-<area shape="rect" id="node17" href="$WorksheetExport_8cpp.html" title="The document serializers declared in WorksheetExport.h." alt="" coords="2076,262,2331,287"/>
-<area shape="rect" id="node18" href="$Maxima_8h.html" title="Declares the interface to the Maxima process." alt="" coords="4741,262,4852,287"/>
-<area shape="rect" id="node19" href="$MaximaManual_8h.html" title="This file declares the class MaximaManual." alt="" coords="2676,174,2835,199"/>
-<area shape="rect" id="node20" href="$HelpBrowser_8h.html" title="This file declares the class HelpBrowser." alt="" coords="2573,262,2772,287"/>
-<area shape="rect" id="node21" href="$MaximaTokenizer_8h.html" title="This file declares the class Maximatokenizer." alt="" coords="3355,174,3526,199"/>
-<area shape="rect" id="node22" href="$test__AnonymizeCodeCells_8cpp.html" title="Pins Worksheet::AnonymizeCodeCells() (GH #1339): replacing every non&#45;builtin variable/function name i..." alt="" coords="4154,255,4349,295"/>
-<area shape="rect" id="node23" href="$WXMXformat_8h_source.html" title=" " alt="" coords="1971,174,2115,199"/>
-<area shape="rect" id="node24" href="$wxMaxima_8h.html" title="This file declares the class wxMaxima that contains most of the program&#39;s logic." alt="" coords="1871,262,2000,287"/>
-<area shape="rect" id="node25" href="$test__Attachments_8cpp.html" title="Files attached to a worksheet (AttachmentCell, GC_TYPE_ATTACHMENT)." alt="" coords="2355,255,2499,295"/>
-<area shape="rect" id="node26" href="$Cell_8h.html" title="The definition of the base class of all cells the worksheet consists of." alt="" coords="3063,174,3179,199"/>
-<area shape="rect" id="node27" href="$PDFout_8cpp.html" title="Defines Pdfout, which renders cells as a one&#45;page PDF for the clipboard." alt="" coords="2979,262,3180,287"/>
-<area shape="rect" id="node28" href="$History_8cpp.html" title="This file defines the class History." alt="" coords="3205,262,3381,287"/>
-<area shape="rect" id="node29" href="$test__BreakUpCells_8cpp.html" title="The cells only the linear form of a cell shows (&quot;sqrt(&quot;, &quot;,&quot;, &quot;)&quot;, ...) are made by Cell::MakeBreakUp..." alt="" coords="3405,255,3549,295"/>
-<area shape="rect" id="node30" href="$test__BrokenCellsToTeX_8cpp.html" title="Pins that LaTeX export ignores how the worksheet happened to break a wide expression into lines (GH #..." alt="" coords="3573,255,3743,295"/>
-<area shape="rect" id="node31" href="$test__CellBuilding_8cpp.html" title="What building cells from Maxima&#39;s XML has to keep doing after it was made faster: MathParser::ParseCo..." alt="" coords="3767,255,3911,295"/>
-<area shape="rect" id="node32" href="$test__CellSize_8cpp.html" title="Keeps the per&#45;cell memory footprint from creeping back up (GH #804)." alt="" coords="3935,255,4079,295"/>
-<area shape="rect" id="node33" href="$AboutDialog_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="964,262,1152,287"/>
-<area shape="rect" id="node34" href="$BinaryNameCtrl_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="1461,174,1673,199"/>
-<area shape="rect" id="node35" href="$ConfigDialogue_8h.html" title="The configuration dialog." alt="" coords="1176,262,1383,287"/>
-<area shape="rect" id="node36" href="$MaximaNotStartingDialog_8h_source.html" title=" " alt="" coords="1407,255,1629,295"/>
-<area shape="rect" id="node37" href="$MatrixViewer_8cpp.html" title="The viewer a double&#45;click on a partially shown matrix opens (GH #2344)." alt="" coords="3752,174,3961,199"/>
-<area shape="rect" id="node38" href="$SymbolShortcutsPanel_8cpp.html" title="The configuration dialogue&#39;s list of extra symbols and symbol shortcuts." alt="" coords="3985,167,4192,207"/>
-<area shape="rect" id="node39" href="$OutCommon_8h.html" title="This is the header for common code used by various file output modules that render cells to files." alt="" coords="4216,174,4439,199"/>
-<area shape="rect" id="node40" href="$SVGout_8cpp.html" title="This file defines the class Svgout that renders math as scalable vector graphics." alt="" coords="4463,174,4666,199"/>
-<area shape="rect" id="node41" href="$CharButton_8h.html" title="This file contains the definition of the class Charbutton that allows to select arbitrary unicode sym..." alt="" coords="4791,174,4981,199"/>
-<area shape="rect" id="node42" href="$test__Accessibility_8cpp.html" title="Logic&#45;level regression tests for wxMaxima&#39;s custom wxAccessible classes." alt="" coords="5053,255,5197,295"/>
-<area shape="rect" id="node43" href="$PlotFormatWiz_8h_source.html" title=" " alt="" coords="2393,174,2600,199"/>
-<area shape="rect" id="node44" href="$WorksheetLayout_8cpp.html" title="Implementation of WorksheetLayout, the worksheet&#39;s layout engine." alt="" coords="5005,174,5263,199"/>
-<area shape="rect" id="node45" href="$wxMathml_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="3601,174,3728,199"/>
-<area shape="rect" id="node46" href="$test__AsciiArtLinel_8cpp.html" title="Tests for Configuration::GetAsciiArtColumns(), which tells Maxima&#39;s own ASCII&#45;art 2D/1D printer ($lin..." alt="" coords="5338,167,5482,207"/>
-<area shape="rect" id="node47" href="$test__AttachmentsSidebar_8cpp.html" title="The &quot;Attachments and Plots&quot; sidebar." alt="" coords="5506,167,5693,207"/>
-<area shape="rect" id="node48" href="$test__ConfigRoundtrip_8cpp.html" title="Round&#45;trip regression test for the mechanical scalar configuration settings." alt="" coords="5717,167,5877,207"/>
+<area shape="rect" id="node1" title="Declares FontRenderabilityCache: which chars can each font render?" alt="" coords="3115,5,3327,31"/>
+<area shape="rect" id="node2" href="$Configuration_8h_source.html" title=" " alt="" coords="2940,86,3084,111"/>
+<area shape="rect" id="node49" href="$FontRenderabilityCache_8cpp.html" title="Implements FontRenderabilityCache: which chars can each font render?" alt="" coords="3108,86,3335,111"/>
+<area shape="rect" id="node50" href="$test__FontRenderabilityCache_8cpp.html" title="Tests FontRenderabilityCache and its GlyphProbe, which decide which buttons the Greek and symbols sid..." alt="" coords="3359,79,3569,119"/>
+<area shape="rect" id="node3" href="$Autocomplete_8h.html" title="This file declares the class AutoComplete." alt="" coords="61,174,209,199"/>
+<area shape="rect" id="node4" href="$test__Autocomplete_8cpp.html" title="The directory&#45;scanning half of the bash&#45;like file&#45;name completion: file arguments of openr()/read_mat..." alt="" coords="5,255,152,295"/>
+<area shape="rect" id="node5" href="$BTextCtrl_8h_source.html" title=" " alt="" coords="638,174,754,199"/>
+<area shape="rect" id="node6" href="$RegexCtrl_8h_source.html" title=" " alt="" coords="285,262,465,287"/>
+<area shape="rect" id="node7" href="$TableOfContents_8h.html" title="This file contains the definition of the class TableOfContents that handles the table of contents pan..." alt="" coords="199,343,422,368"/>
+<area shape="rect" id="node8" href="$CsvWiz_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="734,262,893,287"/>
+<area shape="rect" id="node9" href="$wxMaxima_8cpp.html" title="This file defines the contents of the class wxMaxima that contains most of the program&#39;s logic." alt="" coords="1547,343,1691,368"/>
+<area shape="rect" id="node10" href="$DrawWiz_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="489,262,658,287"/>
+<area shape="rect" id="node11" href="$Configuration_8cpp.html" title="This file defines the class Configuration which serves as a fast configuration storage." alt="" coords="3126,262,3285,287"/>
+<area shape="rect" id="node12" href="$EventIDs_8cpp.html" title="This file defines the class EventIDs that contains unique IDs for many events wxMaxima needs." alt="" coords="3444,174,3575,199"/>
+<area shape="rect" id="node13" href="$Image_8h.html" title="This file declares the class Image." alt="" coords="3649,174,3748,199"/>
+<area shape="rect" id="node14" href="$PlotViewer_8cpp.html" title="The viewer a double&#45;click on a plot or image opens." alt="" coords="4097,262,4289,287"/>
+<area shape="rect" id="node15" href="$AttachmentsSidebar_8cpp.html" title="The &quot;Attachments and Plots&quot; sidebar." alt="" coords="4313,255,4500,295"/>
+<area shape="rect" id="node16" href="$MarkDown_8h.html" title="This file contains the code for MarkDownParser." alt="" coords="2898,174,3025,199"/>
+<area shape="rect" id="node17" href="$WorksheetExport_8cpp.html" title="The document serializers declared in WorksheetExport.h." alt="" coords="2847,262,3102,287"/>
+<area shape="rect" id="node18" href="$Maxima_8h.html" title="Declares the interface to the Maxima process." alt="" coords="1697,174,1807,199"/>
+<area shape="rect" id="node19" href="$WorksheetSession_8cpp.html" title="The state of one worksheet&#39;s session; see WorksheetSession.h." alt="" coords="1657,262,1847,287"/>
+<area shape="rect" id="node20" href="$MaximaManual_8h.html" title="This file declares the class MaximaManual." alt="" coords="3874,174,4033,199"/>
+<area shape="rect" id="node21" href="$HelpBrowser_8h.html" title="This file declares the class HelpBrowser." alt="" coords="4525,262,4723,287"/>
+<area shape="rect" id="node22" href="$MaximaTokenizer_8h.html" title="This file declares the class Maximatokenizer." alt="" coords="2129,174,2300,199"/>
+<area shape="rect" id="node23" href="$test__AnonymizeCodeCells_8cpp.html" title="Pins Worksheet::AnonymizeCodeCells() (GH #1339): replacing every non&#45;builtin variable/function name i..." alt="" coords="2153,255,2348,295"/>
+<area shape="rect" id="node24" href="$SessionWindow_8h.html" title="What a worksheet session may ask of the window it is shown in." alt="" coords="4057,174,4215,199"/>
+<area shape="rect" id="node25" href="$WXMXformat_8h_source.html" title=" " alt="" coords="2577,174,2721,199"/>
+<area shape="rect" id="node26" href="$wxMaxima_8h.html" title="This file declares the class wxMaxima that contains most of the program&#39;s logic." alt="" coords="2423,262,2553,287"/>
+<area shape="rect" id="node27" href="$test__Attachments_8cpp.html" title="Files attached to a worksheet (AttachmentCell, GC_TYPE_ATTACHMENT)." alt="" coords="2628,255,2772,295"/>
+<area shape="rect" id="node28" href="$Cell_8h.html" title="The definition of the base class of all cells the worksheet consists of." alt="" coords="3202,174,3318,199"/>
+<area shape="rect" id="node29" href="$PDFout_8cpp.html" title="Defines Pdfout, which renders cells as a one&#45;page PDF for the clipboard." alt="" coords="3309,262,3510,287"/>
+<area shape="rect" id="node30" href="$History_8cpp.html" title="This file defines the class History." alt="" coords="3535,262,3711,287"/>
+<area shape="rect" id="node31" href="$test__BreakUpCells_8cpp.html" title="The cells only the linear form of a cell shows (&quot;sqrt(&quot;, &quot;,&quot;, &quot;)&quot;, ...) are made by Cell::MakeBreakUp..." alt="" coords="3735,255,3879,295"/>
+<area shape="rect" id="node32" href="$test__BrokenCellsToTeX_8cpp.html" title="Pins that LaTeX export ignores how the worksheet happened to break a wide expression into lines (GH #..." alt="" coords="3903,255,4073,295"/>
+<area shape="rect" id="node33" href="$AboutDialog_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="917,262,1105,287"/>
+<area shape="rect" id="node34" href="$BinaryNameCtrl_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="1365,174,1577,199"/>
+<area shape="rect" id="node35" href="$ConfigDialogue_8h.html" title="The configuration dialog." alt="" coords="1129,262,1335,287"/>
+<area shape="rect" id="node36" href="$MaximaNotStartingDialog_8h_source.html" title=" " alt="" coords="1359,255,1582,295"/>
+<area shape="rect" id="node37" href="$MatrixViewer_8cpp.html" title="The viewer a double&#45;click on a partially shown matrix opens (GH #2344)." alt="" coords="4239,174,4449,199"/>
+<area shape="rect" id="node38" href="$MenuShortcutsPanel_8cpp.html" title="The configuration dialogue&#39;s &quot;Keyboard shortcuts&quot; tab (GH #490)." alt="" coords="4473,167,4666,207"/>
+<area shape="rect" id="node39" href="$SymbolShortcutsPanel_8cpp.html" title="The configuration dialogue&#39;s list of extra symbols and symbol shortcuts." alt="" coords="4690,167,4897,207"/>
+<area shape="rect" id="node40" href="$OutCommon_8h.html" title="This is the header for common code used by various file output modules that render cells to files." alt="" coords="4921,174,5143,199"/>
+<area shape="rect" id="node41" href="$SVGout_8cpp.html" title="This file defines the class Svgout that renders math as scalable vector graphics." alt="" coords="5168,174,5371,199"/>
+<area shape="rect" id="node42" href="$CharButton_8h.html" title="This file contains the definition of the class Charbutton that allows to select arbitrary unicode sym..." alt="" coords="5445,174,5635,199"/>
+<area shape="rect" id="node43" href="$test__Accessibility_8cpp.html" title="Logic&#45;level regression tests for wxMaxima&#39;s custom wxAccessible classes." alt="" coords="5403,255,5547,295"/>
+<area shape="rect" id="node44" href="$PlotFormatWiz_8h_source.html" title=" " alt="" coords="1871,262,2078,287"/>
+<area shape="rect" id="node45" href="$WorksheetLayout_8cpp.html" title="Implementation of WorksheetLayout, the worksheet&#39;s layout engine." alt="" coords="5659,174,5917,199"/>
+<area shape="rect" id="node46" href="$wxMathml_8h.html" title="This file declares all the wizards the draw sidepane needs." alt="" coords="2375,174,2502,199"/>
+<area shape="rect" id="node47" href="$test__AsciiArtLinel_8cpp.html" title="Tests for Configuration::GetAsciiArtColumns(), which tells Maxima&#39;s own ASCII&#45;art 2D/1D printer ($lin..." alt="" coords="5941,167,6085,207"/>
+<area shape="rect" id="node48" href="$test__AttachmentsSidebar_8cpp.html" title="The &quot;Attachments and Plots&quot; sidebar." alt="" coords="6109,167,6296,207"/>
 </map>

@@ -84,6 +84,7 @@ $(function() {
 <p>Safety net for the export/serialization cluster of <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a>.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;wx/app.h&gt;</code><br />
+<code>#include &lt;wx/arrstr.h&gt;</code><br />
 <code>#include &lt;wx/bitmap.h&gt;</code><br />
 <code>#include &lt;wx/dcmemory.h&gt;</code><br />
 <code>#include &lt;wx/dir.h&gt;</code><br />
@@ -99,6 +100,7 @@ $(function() {
 <code>#include &lt;wx/xml/xml.h&gt;</code><br />
 <code>#include &lt;wx/zipstrm.h&gt;</code><br />
 <code>#include &lt;wx/zstream.h&gt;</code><br />
+<code>#include &quot;cells/LabelCell.h&quot;</code><br />
 <code>#include &quot;Configuration.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="Image_8h_source.html">Image.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MathParser_8h_source.html">MathParser.h</a>&quot;</code><br />
@@ -107,6 +109,7 @@ $(function() {
 <code>#include &quot;<a class="el" href="AttachmentSource_8h_source.html">AttachmentSource.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Worksheet_8h_source.html">worksheet/Worksheet.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="WorksheetExport_8h_source.html">worksheet/WorksheetExport.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="PDFout_8h_source.html">graphical_io/PDFout.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="GroupCell_8h_source.html">cells/GroupCell.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="AnimationCell_8h_source.html">cells/AnimationCell.h</a>&quot;</code><br />
 <code>#include &lt;wx/base64.h&gt;</code><br />
@@ -143,6 +146,15 @@ Functions</h2></td></tr>
 <tr class="memitem:a337cd085b4fcf080981997f4aca8ee56"><td class="memItemLeft" align="right" valign="top"><a id="a337cd085b4fcf080981997f4aca8ee56" name="a337cd085b4fcf080981997f4aca8ee56"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;HTML export succeeds, is deterministic and contains the document&quot;)</td></tr>
 <tr class="separator:a337cd085b4fcf080981997f4aca8ee56"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd36a4ec7547a1b67aa830e38807d166"><td class="memItemLeft" align="right" valign="top"><a id="afd36a4ec7547a1b67aa830e38807d166" name="afd36a4ec7547a1b67aa830e38807d166"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Nothing in a worksheet becomes HTML code when it is exported&quot;)</td></tr>
+<tr class="separator:afd36a4ec7547a1b67aa830e38807d166"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58513a129f3551115eff80006033f94d"><td class="memItemLeft" align="right" valign="top"><a id="a58513a129f3551115eff80006033f94d" name="a58513a129f3551115eff80006033f94d"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;The exported page uses the worksheet's fonts and colors (GH #2840)&quot;)</td></tr>
+<tr class="separator:a58513a129f3551115eff80006033f94d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55de927736d9a372f7970725079bbf77"><td class="memItemLeft" align="right" valign="top"><a id="a55de927736d9a372f7970725079bbf77" name="a55de927736d9a372f7970725079bbf77"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;The exported page is a light one even if the worksheet is dark&quot;)</td></tr>
+<tr class="separator:a55de927736d9a372f7970725079bbf77"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af7175b46426adf5fef0d5acf432d7ac0"><td class="memItemLeft" align="right" valign="top"><a id="af7175b46426adf5fef0d5acf432d7ac0" name="af7175b46426adf5fef0d5acf432d7ac0"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A self-contained HTML export is a single file (GH #2266)&quot;)</td></tr>
 <tr class="separator:af7175b46426adf5fef0d5acf432d7ac0"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -161,6 +173,15 @@ Functions</h2></td></tr>
 <tr class="memitem:a752e90111deb5b955b93d59f7b1162da"><td class="memItemLeft" align="right" valign="top"><a id="a752e90111deb5b955b93d59f7b1162da" name="a752e90111deb5b955b93d59f7b1162da"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;Per-cell output export writes one image file per selected output&quot;)</td></tr>
 <tr class="separator:a752e90111deb5b955b93d59f7b1162da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ca4ac2feee5bc5f1277f74bdeb5a676"><td class="memItemLeft" align="right" valign="top"><a id="a8ca4ac2feee5bc5f1277f74bdeb5a676" name="a8ca4ac2feee5bc5f1277f74bdeb5a676"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;wxoutputtofile() picks the format by the file's extension&quot;)</td></tr>
+<tr class="separator:a8ca4ac2feee5bc5f1277f74bdeb5a676"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41fde347c01f4f1b2e2cf7ff5a2c585e"><td class="memItemLeft" align="right" valign="top"><a id="a41fde347c01f4f1b2e2cf7ff5a2c585e" name="a41fde347c01f4f1b2e2cf7ff5a2c585e"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;wxoutputtofile() writes a cell's output into a file&quot;)</td></tr>
+<tr class="separator:a41fde347c01f4f1b2e2cf7ff5a2c585e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23c864a3b11f7ebb145502a06e13eecc"><td class="memItemLeft" align="right" valign="top"><a id="a23c864a3b11f7ebb145502a06e13eecc" name="a23c864a3b11f7ebb145502a06e13eecc"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;wxoutputtofile() writes the text formats of the Copy as menu&quot;)</td></tr>
+<tr class="separator:a23c864a3b11f7ebb145502a06e13eecc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af8e398dc244a317bd79a22c710ceb132"><td class="memItemLeft" align="right" valign="top"><a id="af8e398dc244a317bd79a22c710ceb132" name="af8e398dc244a317bd79a22c710ceb132"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;An animation exports to LaTeX as \\animategraphics and compiles&quot;)</td></tr>
 <tr class="separator:af8e398dc244a317bd79a22c710ceb132"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -179,6 +200,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ac623a1467aded6df81bc876e6463220c"><td class="memItemLeft" align="right" valign="top"><a id="ac623a1467aded6df81bc876e6463220c" name="ac623a1467aded6df81bc876e6463220c"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;A worksheet's gnuplot file names are never used as paths&quot;)</td></tr>
 <tr class="separator:ac623a1467aded6df81bc876e6463220c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ab21d3b9270cbe865d244937b3b6174"><td class="memItemLeft" align="right" valign="top"><a id="a5ab21d3b9270cbe865d244937b3b6174" name="a5ab21d3b9270cbe865d244937b3b6174"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;The LaTeX export runs a worksheet's gnuplot commands only if allowed&quot;)</td></tr>
+<tr class="separator:a5ab21d3b9270cbe865d244937b3b6174"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a348e02fdc7dc9b195701a7f4497ca817"><td class="memItemLeft" align="right" valign="top"><a id="a348e02fdc7dc9b195701a7f4497ca817" name="a348e02fdc7dc9b195701a7f4497ca817"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>SCENARIO</b> (&quot;File names in gnuplot strings are quoted&quot;)</td></tr>
 <tr class="separator:a348e02fdc7dc9b195701a7f4497ca817"><td class="memSeparator" colspan="2">&#160;</td></tr>

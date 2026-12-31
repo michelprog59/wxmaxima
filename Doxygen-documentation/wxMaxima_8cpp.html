@@ -90,6 +90,7 @@ $(function() {
 <code>#include &quot;BTextCtrl.h&quot;</code><br />
 <code>#include &lt;wx/notifmsg.h&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -146,8 +147,12 @@ $(function() {
 <code>#include &quot;WXMXformat.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMathml_8h_source.html">wxMathml.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="wxMaxima_8h_source.html">wxMaxima.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="TabDragPayload_8h_source.html">TabDragPayload.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="StderrReport_8h_source.html">StderrReport.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="LastWindowExit_8h_source.html">LastWindowExit.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ProcStat_8h_source.html">ProcStat.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="SvgBitmap_8h_source.html">SvgBitmap.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="TabCloseRequest_8h_source.html">TabCloseRequest.h</a>&quot;</code><br />
 <code>#include &lt;wx/app.h&gt;</code><br />
 <code>#include &lt;wx/apptrait.h&gt;</code><br />
 <code>#include &lt;wx/stdpaths.h&gt;</code><br />
@@ -167,6 +172,7 @@ $(function() {
 <code>#include &lt;wx/msgdlg.h&gt;</code><br />
 <code>#include &lt;wx/mstream.h&gt;</code><br />
 <code>#include &lt;wx/textfile.h&gt;</code><br />
+<code>#include &lt;wx/thread.h&gt;</code><br />
 <code>#include &lt;wx/tokenzr.h&gt;</code><br />
 <code>#include &lt;wx/uri.h&gt;</code><br />
 <code>#include &lt;wx/utils.h&gt;</code><br />
@@ -229,7 +235,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Apply the chosen light/dark appearance to the native application chrome (menus, toolbars, sidebars, dialogs) via wxApp::SetAppearance(). This call itself is never deferred &ndash; only whether it logs its result immediately is (see logImmediately below); the appearance change has to happen synchronously, before the first top-level window is created. </p>
-<p>No-op before wxWidgets 3.3. On Windows the native chrome only picks up the appearance when this is called during startup, before the first top-level window is created &ndash; so it must run early in <a class="el" href="classMyApp.html#a307eda60ebf119f9b25e9dd07a8ce513">MyApp::OnInit()</a> and not only from <a class="el" href="classwxMaxima.html#af2f5e80d2d27151a20ffc5efd641bc4e" title="Is called on start and whenever the configuration changes.">wxMaxima::ConfigChanged()</a> at runtime.</p>
+<p>No-op before wxWidgets 3.3. On Windows the native chrome only picks up the appearance when this is called during startup, before the first top-level window is created &ndash; so it must run early in <a class="el" href="classMyApp.html#a307eda60ebf119f9b25e9dd07a8ce513">MyApp::OnInit()</a> and not only from <a class="el" href="classwxMaxima.html#a4bf556f475c0baf62a30f39eff29d1df" title="Is called on start and whenever the configuration changes.">wxMaxima::ConfigChanged()</a> at runtime.</p>
 <p>Returns a plain description of the result, suitable for wxLogMessage(), or an empty string if there's nothing to report. If logImmediately is true (the default), also logs it via wxLogMessage() before returning &ndash; pass false when called before any custom log target has been installed yet (as <a class="el" href="classMyApp.html#a307eda60ebf119f9b25e9dd07a8ce513">MyApp::OnInit()</a> must, since it runs before m_logWindow exists), since wxLogMessage() with no custom target falls back to wx's own wxLogGui, which pops up a modal dialog for every message. The caller is then responsible for logging the returned message itself, once a real log target exists. </p>
 
 </div>

@@ -380,14 +380,22 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetBrush</b> (wxDC *d
 <tr class="memitem:a2e49885d5ac867573f7487823cf01254"><td class="memItemLeft" align="right" valign="top"><a id="a2e49885d5ac867573f7487823cf01254" name="a2e49885d5ac867573f7487823cf01254"></a>
 wxColour&#160;</td><td class="memItemRight" valign="bottom"><b>GetForegroundColor</b> () const</td></tr>
 <tr class="separator:a2e49885d5ac867573f7487823cf01254"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a70c5319baaa2d9708429040a8eaf1c97"><td class="memItemLeft" align="right" valign="top"><a id="a70c5319baaa2d9708429040a8eaf1c97" name="a70c5319baaa2d9708429040a8eaf1c97"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>SetHighlight</b> (bool highlight)</td></tr>
-<tr class="memdesc:a70c5319baaa2d9708429040a8eaf1c97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark this cell as highlighted (e.G. being in a maxima box) <br /></td></tr>
+<tr class="memitem:a70c5319baaa2d9708429040a8eaf1c97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a70c5319baaa2d9708429040a8eaf1c97">SetHighlight</a> (bool highlight)</td></tr>
+<tr class="memdesc:a70c5319baaa2d9708429040a8eaf1c97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark this cell as highlighted (e.G.  <br /></td></tr>
 <tr class="separator:a70c5319baaa2d9708429040a8eaf1c97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53fcdb4994275d2f9e496d4f46c6026b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a53fcdb4994275d2f9e496d4f46c6026b">SetHighlight</a> (bool highlight, const wxString &amp;<a class="el" href="TextFormat_8cpp.html#a5d19687da6289573255d60466cf59072">color</a>)</td></tr>
+<tr class="memdesc:a53fcdb4994275d2f9e496d4f46c6026b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark this cell as highlighted in a given colour (wxcolor(expr, color))  <br /></td></tr>
+<tr class="separator:a53fcdb4994275d2f9e496d4f46c6026b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e2065edfe492d029d139788a80c6bdd"><td class="memItemLeft" align="right" valign="top"><a id="a6e2065edfe492d029d139788a80c6bdd" name="a6e2065edfe492d029d139788a80c6bdd"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetHighlight</b> () const</td></tr>
 <tr class="memdesc:a6e2065edfe492d029d139788a80c6bdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this cell highlighted (e.G. inside a maxima box) <br /></td></tr>
 <tr class="separator:a6e2065edfe492d029d139788a80c6bdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a884d286a930c505b3b6fcd299c503628"><td class="memItemLeft" align="right" valign="top">wxColour&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a884d286a930c505b3b6fcd299c503628">GetHighlightColor</a> () const</td></tr>
+<tr class="memdesc:a884d286a930c505b3b6fcd299c503628"><td class="mdescLeft">&#160;</td><td class="mdescRight">The colour wxcolor() gave this cell, or an invalid colour.  <br /></td></tr>
+<tr class="separator:a884d286a930c505b3b6fcd299c503628"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a744d5403292ace634eb3ba68c2ef262a"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a744d5403292ace634eb3ba68c2ef262a">GetHighlightColorString</a> () const</td></tr>
+<tr class="memdesc:a744d5403292ace634eb3ba68c2ef262a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The highlight colour as written into the XML ("#rrggbb")  <br /></td></tr>
+<tr class="separator:a744d5403292ace634eb3ba68c2ef262a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6cb012023c40ba183294299e8d20b531"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a6cb012023c40ba183294299e8d20b531">SetIsExponent</a> ()</td></tr>
 <tr class="memdesc:a6cb012023c40ba183294299e8d20b531"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tell this cell to be an exponent.  <br /></td></tr>
 <tr class="separator:a6cb012023c40ba183294299e8d20b531"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -436,6 +444,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsCompound</b> () con
 <a class="el" href="classGroupCell.html">GroupCell</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetGroup</b> () const</td></tr>
 <tr class="memdesc:a29b028fb1ac4c588579202164ed65c8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the group cell this cell belongs to. <br /></td></tr>
 <tr class="separator:a29b028fb1ac4c588579202164ed65c8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af13e5b971847419e85e67cb2fe2eef7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#af13e5b971847419e85e67cb2fe2eef7f">SetGroupList</a> (<a class="el" href="classGroupCell.html">GroupCell</a> *group)</td></tr>
+<tr class="memdesc:af13e5b971847419e85e67cb2fe2eef7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes this cell, the cells after it and their inner cells belong to group.  <br /></td></tr>
+<tr class="separator:af13e5b971847419e85e67cb2fe2eef7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e94a614cedb0f1ad744b71ced439fd3"><td class="memItemLeft" align="right" valign="top"><a id="a2e94a614cedb0f1ad744b71ced439fd3" name="a2e94a614cedb0f1ad744b71ced439fd3"></a>
 virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToString</b> () const</td></tr>
 <tr class="memdesc:a2e94a614cedb0f1ad744b71ced439fd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns this cell list's representation as a string. <br /></td></tr>
@@ -443,10 +454,12 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToStr
 <tr class="memitem:a9d61622f3855c073c4ce74c3b755a639"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a9d61622f3855c073c4ce74c3b755a639">VariablesAndFunctionsList</a> () const</td></tr>
 <tr class="memdesc:a9d61622f3855c073c4ce74c3b755a639"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns all variable and function names used inside this list of cells.  <br /></td></tr>
 <tr class="separator:a9d61622f3855c073c4ce74c3b755a639"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27378319b42099034a597a4ac135bbd7"><td class="memItemLeft" align="right" valign="top"><a id="a27378319b42099034a597a4ac135bbd7" name="a27378319b42099034a597a4ac135bbd7"></a>
-virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToMatlab</b> () const</td></tr>
-<tr class="memdesc:a27378319b42099034a597a4ac135bbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to its LaTeX representation. <br /></td></tr>
+<tr class="memitem:a27378319b42099034a597a4ac135bbd7"><td class="memItemLeft" align="right" valign="top">virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a27378319b42099034a597a4ac135bbd7">ListToMatlab</a> () const</td></tr>
+<tr class="memdesc:a27378319b42099034a597a4ac135bbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to Octave/Matlab code.  <br /></td></tr>
 <tr class="separator:a27378319b42099034a597a4ac135bbd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5409040e8b4f578df247d70498a7c9bd"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a5409040e8b4f578df247d70498a7c9bd">MatlabLineBreakBefore</a> () const</td></tr>
+<tr class="memdesc:a5409040e8b4f578df247d70498a7c9bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">What goes in front of this cell in Octave/Matlab code, if it isn't the first.  <br /></td></tr>
+<tr class="separator:a5409040e8b4f578df247d70498a7c9bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53e936f39dbadd77e21fc51f91d0d14c"><td class="memItemLeft" align="right" valign="top"><a id="a53e936f39dbadd77e21fc51f91d0d14c" name="a53e936f39dbadd77e21fc51f91d0d14c"></a>
 virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToTeX</b> () const</td></tr>
 <tr class="memdesc:a53e936f39dbadd77e21fc51f91d0d14c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this list to its LaTeX representation. <br /></td></tr>
@@ -519,6 +532,12 @@ virtual wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ListToRTF
 <tr class="memitem:a45b3235bcd1ac8d2de798292b715a99b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classCell.html">Cell</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a45b3235bcd1ac8d2de798292b715a99b">GetBrokenCell</a> (size_t index) const</td></tr>
 <tr class="memdesc:a45b3235bcd1ac8d2de798292b715a99b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a piece of this cell's broken (linear/1D) display; see <a class="el" href="classCell.html#a73d23619875f8b6c48df6244db97e3d3" title="The number of pieces this cell is displayed as once it IsBrokenIntoLines(), and in what order – see G...">GetBrokenCellCount()</a>.  <br /></td></tr>
 <tr class="separator:a45b3235bcd1ac8d2de798292b715a99b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af849f2b95eb27b52433b9b8d575b3809"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classCell.html">Cell</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#af849f2b95eb27b52433b9b8d575b3809">GetDrawListRoot</a> () const</td></tr>
+<tr class="memdesc:af849f2b95eb27b52433b9b8d575b3809"><td class="mdescLeft">&#160;</td><td class="mdescRight">The first cell of the list whose draw list this cell is drawn in.  <br /></td></tr>
+<tr class="separator:af849f2b95eb27b52433b9b8d575b3809"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeba3a76c98fa6f046ea3afbc81330a36"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classCell.html">Cell</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#aeba3a76c98fa6f046ea3afbc81330a36">GetLastDrawnPart</a> () const</td></tr>
+<tr class="memdesc:aeba3a76c98fa6f046ea3afbc81330a36"><td class="mdescLeft">&#160;</td><td class="mdescRight">The last cell the draw list visits for this cell.  <br /></td></tr>
+<tr class="separator:aeba3a76c98fa6f046ea3afbc81330a36"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acd452bb5f74e9b11692b91c3c7a18dc7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#acd452bb5f74e9b11692b91c3c7a18dc7">IsComment</a> () const</td></tr>
 <tr class="memdesc:acd452bb5f74e9b11692b91c3c7a18dc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if this cell contains text that isn't code.  <br /></td></tr>
 <tr class="separator:acd452bb5f74e9b11692b91c3c7a18dc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -608,9 +627,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsMath</b> () const</
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><b>GetImageBorderWidth</b> () const</td></tr>
 <tr class="memdesc:a1695dd1bbb180fb1646b15c19720210b"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 for ordinary cells, 1 for slide shows and diagrams displayed with a 1-pixel border <br /></td></tr>
 <tr class="separator:a1695dd1bbb180fb1646b15c19720210b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1000de14046d3e71b58d412b8ceadb1b"><td class="memItemLeft" align="right" valign="top"><a id="a1000de14046d3e71b58d412b8ceadb1b" name="a1000de14046d3e71b58d412b8ceadb1b"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyCommonData</b> (const <a class="el" href="classCell.html">Cell</a> &amp;cell)</td></tr>
-<tr class="memdesc:a1000de14046d3e71b58d412b8ceadb1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy common data (used when copying a cell) <br /></td></tr>
+<tr class="memitem:a1000de14046d3e71b58d412b8ceadb1b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a1000de14046d3e71b58d412b8ceadb1b">CopyCommonData</a> (const <a class="el" href="classCell.html">Cell</a> &amp;cell)</td></tr>
+<tr class="memdesc:a1000de14046d3e71b58d412b8ceadb1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy common data (used when copying a cell)  <br /></td></tr>
 <tr class="separator:a1000de14046d3e71b58d412b8ceadb1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad755e6ec9498e5cfaa60b820cf63c44a"><td class="memItemLeft" align="right" valign="top"><a id="ad755e6ec9498e5cfaa60b820cf63c44a" name="ad755e6ec9498e5cfaa60b820cf63c44a"></a>
 std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CopyList</b> (<a class="el" href="classGroupCell.html">GroupCell</a> *group) const</td></tr>
@@ -757,14 +775,18 @@ wxBitmap&#160;</td><td class="memItemRight" valign="bottom"><b>BitmapFromSVG</b>
 <tr class="memitem:a006341264b9c3aa5b3d3d7afbfce4b64"><td class="memItemLeft" align="right" valign="top"><a id="a006341264b9c3aa5b3d3d7afbfce4b64" name="a006341264b9c3aa5b3d3d7afbfce4b64"></a>
 std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>MakeVisiblyInvalidCell</b> () const</td></tr>
 <tr class="separator:a006341264b9c3aa5b3d3d7afbfce4b64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a6d17961dc4fd65a2deba29cada05f5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8a6d17961dc4fd65a2deba29cada05f5">HighlightInnerCells</a> () const</td></tr>
+<tr class="memdesc:a8a6d17961dc4fd65a2deba29cada05f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Give this cell's highlight to the inner cells that have none yet.  <br /></td></tr>
+<tr class="separator:a8a6d17961dc4fd65a2deba29cada05f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1546dfa78b57d64b5d9e994803a02226"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a1546dfa78b57d64b5d9e994803a02226">GetInnerCellCount</a> () const</td></tr>
 <tr class="memdesc:a1546dfa78b57d64b5d9e994803a02226"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of inner cells - for use by the iterators.  <br /></td></tr>
 <tr class="separator:a1546dfa78b57d64b5d9e994803a02226"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab6a0a6df9f321348d39583d79df078ad"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classCell.html">Cell</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#ab6a0a6df9f321348d39583d79df078ad">GetInnerCell</a> (size_t index) const</td></tr>
 <tr class="memdesc:ab6a0a6df9f321348d39583d79df078ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve an inner cell with given index which must be less than GetInnerCellCount.  <br /></td></tr>
 <tr class="separator:ab6a0a6df9f321348d39583d79df078ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3674fadbc6fb3ac58bd603b386015b8c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a3674fadbc6fb3ac58bd603b386015b8c">FontsChanged</a> () const</td></tr>
-<tr class="memdesc:a3674fadbc6fb3ac58bd603b386015b8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">To be called if the font has changed.  <br /></td></tr>
+<tr class="memitem:a3674fadbc6fb3ac58bd603b386015b8c"><td class="memItemLeft" align="right" valign="top"><a id="a3674fadbc6fb3ac58bd603b386015b8c" name="a3674fadbc6fb3ac58bd603b386015b8c"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>FontsChanged</b> () const</td></tr>
+<tr class="memdesc:a3674fadbc6fb3ac58bd603b386015b8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">To be called if the font has changed. <br /></td></tr>
 <tr class="separator:a3674fadbc6fb3ac58bd603b386015b8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abfd4eba944bfbeb0c57eaf35c61160ab"><td class="memItemLeft" align="right" valign="top"><a id="abfd4eba944bfbeb0c57eaf35c61160ab" name="abfd4eba944bfbeb0c57eaf35c61160ab"></a>
 <a class="el" href="classDocumentCellPointers.html">DocumentCellPointers</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetDocumentCellPointers</b> () const</td></tr>
@@ -835,6 +857,9 @@ const wxString *&#160;</td><td class="memItemRight" valign="bottom"><b>m_toolTip
 <tr class="memitem:a3eb2e6722da69cfc99d7a379eaee8441"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAFontSize.html">AFontSize</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a3eb2e6722da69cfc99d7a379eaee8441">m_fontSize_expected</a> = {}</td></tr>
 <tr class="memdesc:a3eb2e6722da69cfc99d7a379eaee8441"><td class="mdescLeft">&#160;</td><td class="mdescRight">The font size this cell's owner last dictated (via <a class="el" href="classCell.html#a8516e28f56a0a24b986b922d643245f9" title="Recalculate this cell at the font size its owner dictates.">RecalculateTracked()</a>).  <br /></td></tr>
 <tr class="separator:a3eb2e6722da69cfc99d7a379eaee8441"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ba9a977899c75dd72a60f7c829d68c5"><td class="memItemLeft" align="right" valign="top">std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCell.html#a8ba9a977899c75dd72a60f7c829d68c5">m_highlightRGBA</a> = 0</td></tr>
+<tr class="memdesc:a8ba9a977899c75dd72a60f7c829d68c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The colour wxcolor() asked for, as wxColour::GetRGBA() (0xAABBGGRR).  <br /></td></tr>
+<tr class="separator:a8ba9a977899c75dd72a60f7c829d68c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a81ed1262c5fd00767f90fc5e87f32778"><td class="memItemLeft" align="right" valign="top"><a id="a81ed1262c5fd00767f90fc5e87f32778" name="a81ed1262c5fd00767f90fc5e87f32778"></a>
 <a class="el" href="Cell_8h.html#accb32ccb3ff8f2c6736a6ebe544894fd">CellType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_type</b> = MC_TYPE_DEFAULT</td></tr>
 <tr class="separator:a81ed1262c5fd00767f90fc5e87f32778"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1351,6 +1376,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a1000de14046d3e71b58d412b8ceadb1b" name="a1000de14046d3e71b58d412b8ceadb1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1000de14046d3e71b58d412b8ceadb1b">&#9670;&#160;</a></span>CopyCommonData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::CopyCommonData </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classCell.html">Cell</a> &amp;&#160;</td>
+          <td class="paramname"><em>cell</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy common data (used when copying a cell) </p>
+<p>If the original is broken into lines, this breaks the copy up, too. So a copy constructor calls it after everything that sets up the copy's own broken-up form: called first, <a class="el" href="classFracCell.html">FracCell</a>'s copy of (a+b)/c lost the parentheses <a class="el" href="classCell.html#ad3bba95038366ea5bccefa8f76e1571e" title="Try to split this command into lines to make it fit on the screen.">BreakUp()</a> had put around a+b, as setting up the copy reset the numerator to its unbroken form. </p>
+
+</div>
+</div>
 <a id="af23b387ce2aba1688b2c540a9c4bcb31" name="af23b387ce2aba1688b2c540a9c4bcb31"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af23b387ce2aba1688b2c540a9c4bcb31">&#9670;&#160;</a></span>CopyToClipboard()</h2>
 
@@ -1658,35 +1712,6 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
-<a id="a3674fadbc6fb3ac58bd603b386015b8c" name="a3674fadbc6fb3ac58bd603b386015b8c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3674fadbc6fb3ac58bd603b386015b8c">&#9670;&#160;</a></span>FontsChanged()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual void Cell::FontsChanged </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>To be called if the font has changed. </p>
-
-<p>Reimplemented in <a class="el" href="classTextCell.html#ad9f5566f915963fd9c1814d6467d2659">TextCell</a>.</p>
-
-</div>
-</div>
 <a id="a03916ccbb09d0f1626896fda3faae470" name="a03916ccbb09d0f1626896fda3faae470"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a03916ccbb09d0f1626896fda3faae470">&#9670;&#160;</a></span>FontSizeMatchesExpectation()</h2>
 
@@ -1808,7 +1833,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Retrieve a piece of this cell's broken (linear/1D) display; see <a class="el" href="classCell.html#a73d23619875f8b6c48df6244db97e3d3" title="The number of pieces this cell is displayed as once it IsBrokenIntoLines(), and in what order – see G...">GetBrokenCellCount()</a>. </p>
 
-<p>Reimplemented in <a class="el" href="classIntCell.html#a120aa0fdbabab7195ac9ba686a0d067a">IntCell</a>, <a class="el" href="classIntervalCell.html#a9619415ba340ebf72d87c1b1f31975da">IntervalCell</a>, <a class="el" href="classLimitCell.html#aff428942ce9fdb027cb5ceb3e7e292a5">LimitCell</a>, and <a class="el" href="classSumCell.html#a7e2ecd1117e355c8661ccefd6e2873a2">SumCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classDiffCell.html#aa2e4dcbdb9662f55bb23a6c8fec0954a">DiffCell</a>, <a class="el" href="classIntCell.html#a120aa0fdbabab7195ac9ba686a0d067a">IntCell</a>, <a class="el" href="classIntervalCell.html#a9619415ba340ebf72d87c1b1f31975da">IntervalCell</a>, <a class="el" href="classLimitCell.html#aff428942ce9fdb027cb5ceb3e7e292a5">LimitCell</a>, and <a class="el" href="classSumCell.html#a7e2ecd1117e355c8661ccefd6e2873a2">SumCell</a>.</p>
 
 </div>
 </div>
@@ -1839,7 +1864,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Defaults to <a class="el" href="classCell.html#a1546dfa78b57d64b5d9e994803a02226" title="The number of inner cells - for use by the iterators.">GetInnerCellCount()</a>/GetInnerCell(), which is correct for every compound cell whose broken (linear/1D) form shows exactly its structural inner cells, in the same order, unconditionally (e.g. <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a>: "(", contents, ")"). <a class="el" href="classA.html">A</a> handful of cells (<a class="el" href="classIntCell.html" title="This class represents an integral.">IntCell</a>, <a class="el" href="classSumCell.html">SumCell</a>, <a class="el" href="classIntervalCell.html" title="The class that represents parenthesis that are wrapped around text.">IntervalCell</a>, <a class="el" href="classLimitCell.html">LimitCell</a>) show a runtime-conditional subset or a different substitute object (e.g. <a class="el" href="classIntCell.html" title="This class represents an integral.">IntCell</a> omits the limits unless HasLimits(); <a class="el" href="classSumCell.html">SumCell</a> displays Base() instead of the <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a> wrapper) and override both this and <a class="el" href="classCell.html#a45b3235bcd1ac8d2de798292b715a99b" title="Retrieve a piece of this cell&#39;s broken (linear/1D) display; see GetBrokenCellCount().">GetBrokenCell()</a> to match their <a class="el" href="classCell.html#ad3bba95038366ea5bccefa8f76e1571e" title="Try to split this command into lines to make it fit on the screen.">BreakUp()</a> logic exactly.</p>
 <p>ORDER IS LOAD-BEARING: this pair is the sole source of the on-screen, left-to-right sequence the draw list (<a class="el" href="classCellDrawListIterator.html" title="Walks the &quot;draw list&quot;: the flattened sequence of cells that make up one displayed line,...">CellDrawListIterator</a>, i.e. <a class="el" href="Cell_8h.html#a9e6fa20089cf63259f71743f096ccd08" title="Returns an iterable that goes over the cell draw list, starting with given, possibly null,...">OnDrawList()</a>) expands a broken cell into &ndash; <a class="el" href="classCell.html#ab68d11529549439a5e2e1e2aca1a9d30" title="Pass 3 (Paint): Renders the cell using pre-calculated coordinates.">Draw()</a>, the width/height/line caches (UpdateListCaches() and friends) and hit-testing/selection (GetCellsInOutputRect() and friends) all walk it. There is no longer a separate, hand-threaded pointer chain to cross-check it against, so getting the index-to-piece mapping (or which indices exist, for the classes that override this) wrong directly produces wrong rendering, not just a wrong tree-shape for an unrelated recursive walk. </p>
 
-<p>Reimplemented in <a class="el" href="classExptCell.html#abf682db5396ff3210a7f7a2451bdbaf4">ExptCell</a>, <a class="el" href="classIntCell.html#a1ad6f1e444ddbcd42ab844d4733739ea">IntCell</a>, <a class="el" href="classIntervalCell.html#aae3f72b75698199398788524d3e76346">IntervalCell</a>, <a class="el" href="classLimitCell.html#a62be41088fb1345a5404c3e81fdcd518">LimitCell</a>, and <a class="el" href="classSumCell.html#a5e046c0e60bce31763789a7461f86d95">SumCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classDiffCell.html#af71d356434d2f4c09cbd8c64168d90c6">DiffCell</a>, <a class="el" href="classExptCell.html#abf682db5396ff3210a7f7a2451bdbaf4">ExptCell</a>, <a class="el" href="classIntCell.html#a1ad6f1e444ddbcd42ab844d4733739ea">IntCell</a>, <a class="el" href="classIntervalCell.html#aae3f72b75698199398788524d3e76346">IntervalCell</a>, <a class="el" href="classLimitCell.html#a62be41088fb1345a5404c3e81fdcd518">LimitCell</a>, and <a class="el" href="classSumCell.html#a5e046c0e60bce31763789a7461f86d95">SumCell</a>.</p>
 
 </div>
 </div>
@@ -1990,6 +2015,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="af849f2b95eb27b52433b9b8d575b3809" name="af849f2b95eb27b52433b9b8d575b3809"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af849f2b95eb27b52433b9b8d575b3809">&#9670;&#160;</a></span>GetDrawListRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classCell.html">Cell</a> * Cell::GetDrawListRoot </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The first cell of the list whose draw list this cell is drawn in. </p>
+<p>That is the first cell of its group's output, which is where a walk that reaches every cell drawn after this one has to start: a cell in a piece of a cell that is broken into lines can't tell what is drawn after that piece. <a class="el" href="classA.html">A</a> whole cell of the worksheet, a cell not in an output and one that belongs to no group are their own root. See <a class="el" href="Cell_8h.html#a95d5657824e9752b3715fedfe0790d62" title="An iterable over the draw list from is drawn in, starting at from.">OnDrawListFrom()</a>. </p>
+
+</div>
+</div>
 <a id="ae178639e3a07cafe420855d48f4b9a27" name="ae178639e3a07cafe420855d48f4b9a27"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae178639e3a07cafe420855d48f4b9a27">&#9670;&#160;</a></span>GetDrop()</h2>
 
@@ -2080,6 +2133,62 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Returns <a class="el" href="classCell.html#a3b385281e2cb77ffa5dfd902802ac692" title="Returns the maximum distance between top and center of this line.">GetCenterList()</a>+<a class="el" href="classCell.html#ab1be3819e507454d4313f6ccbdac16c5" title="Returns the maximum distance between center and bottom of this line.">GetMaxDrop()</a> </p>
 
 <p>Reimplemented in <a class="el" href="classImgCell.html#a7a3f4a7f99c960f5f4b9cf6306828338">ImgCell</a>, and <a class="el" href="classImgCellBase.html#a3b20b51503f4ad3929e3545f838da347">ImgCellBase</a>.</p>
+
+</div>
+</div>
+<a id="a884d286a930c505b3b6fcd299c503628" name="a884d286a930c505b3b6fcd299c503628"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a884d286a930c505b3b6fcd299c503628">&#9670;&#160;</a></span>GetHighlightColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxColour Cell::GetHighlightColor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The colour wxcolor() gave this cell, or an invalid colour. </p>
+<p>Invalid if the cell isn't highlighted or is highlighted in the default highlight colour (TS_HIGHLIGHT). </p>
+
+</div>
+</div>
+<a id="a744d5403292ace634eb3ba68c2ef262a" name="a744d5403292ace634eb3ba68c2ef262a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a744d5403292ace634eb3ba68c2ef262a">&#9670;&#160;</a></span>GetHighlightColorString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::GetHighlightColorString </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The highlight colour as written into the XML ("#rrggbb") </p>
+<p>Empty if the cell uses the default highlight colour. </p>
 
 </div>
 </div>
@@ -2198,6 +2307,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <p>Select the cells inside this cell described by the rectangle rect. </p>
 
 <p>Reimplemented in <a class="el" href="classGroupCell.html#a575aa61b2b63e493f032759f15f09101">GroupCell</a>, and <a class="el" href="classMatrCell.html#aa221c5700f6e29abd0abc6248386ef8c">MatrCell</a>.</p>
+
+</div>
+</div>
+<a id="aeba3a76c98fa6f046ea3afbc81330a36" name="aeba3a76c98fa6f046ea3afbc81330a36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeba3a76c98fa6f046ea3afbc81330a36">&#9670;&#160;</a></span>GetLastDrawnPart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classCell.html">Cell</a> * Cell::GetLastDrawnPart </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The last cell the draw list visits for this cell. </p>
+<p>That is this cell, unless it is broken into lines: then its pieces are drawn after it, and the last of them may be broken into lines, too. <a class="el" href="classA.html">A</a> walk that is to end with this cell ends with this one. </p>
 
 </div>
 </div>
@@ -2630,6 +2767,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a8a6d17961dc4fd65a2deba29cada05f5" name="a8a6d17961dc4fd65a2deba29cada05f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a6d17961dc4fd65a2deba29cada05f5">&#9670;&#160;</a></span>HighlightInnerCells()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::HighlightInnerCells </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Give this cell's highlight to the inner cells that have none yet. </p>
+<p><a class="el" href="classA.html">A</a> composite cell makes some cells of its own: the "(" and ")" glyphs of a <a class="el" href="classParenCell.html" title="The class that represents parenthesis that are wrapped around text.">ParenCell</a>, the brackets of a list, the "sqrt(" of a linear square root, and so on. The parser never sees those, so without this wxcolor(sin(x)) would draw the parentheses in the default colour while everything around them is coloured. Inner cells that are highlighted already keep their colour: an inner wxcolor() wins over an outer one. Does nothing if this cell isn't highlighted. </p>
+
+</div>
+</div>
 <a id="a1871e00946929e56c25c3a67ae91811c" name="a1871e00946929e56c25c3a67ae91811c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1871e00946929e56c25c3a67ae91811c">&#9670;&#160;</a></span>InvalidateListCachesThrough()</h2>
 
@@ -3007,6 +3172,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="a27378319b42099034a597a4ac135bbd7" name="a27378319b42099034a597a4ac135bbd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27378319b42099034a597a4ac135bbd7">&#9670;&#160;</a></span>ListToMatlab()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::ListToMatlab </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this list to Octave/Matlab code. </p>
+<p>Its line breaks are <a class="el" href="classCell.html#a5409040e8b4f578df247d70498a7c9bd" title="What goes in front of this cell in Octave/Matlab code, if it isn&#39;t the first.">MatlabLineBreakBefore()</a>'s. </p>
+
+</div>
+</div>
 <a id="a722cc013eb1426022b7dd61034012366" name="a722cc013eb1426022b7dd61034012366"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a722cc013eb1426022b7dd61034012366">&#9670;&#160;</a></span>ListToTypst()</h2>
 
@@ -3060,6 +3253,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Creates the cells only the linear form shows ("abs(", ",", ")", ...). </p>
 <p><a class="el" href="classCell.html#a2e96373d1087101e9c1bb115e0320805" title="Break up the internal cells of this cell, and mark it as broken up.">BreakUpAndMark()</a> calls it before the cell is first broken into lines; until then these cells don't exist, and <a class="el" href="classCell.html#ab6a0a6df9f321348d39583d79df078ad" title="Retrieve an inner cell with given index which must be less than GetInnerCellCount.">GetInnerCell()</a> returns nullptr for them (<a class="el" href="classCell.html#ad8f07de64449ae6a96eecbadebe576a9" title="Returns an iterable that goes over the inner cells of this cell.">OnInner()</a> skips that). Most cells are never broken into lines, and making these for every exponent, root, sum, ... cost a tenth of the time it took to build a large output. An override must do nothing if the cells already exist, and give them the style they had when they were made in the constructor. </p>
+
+</div>
+</div>
+<a id="a5409040e8b4f578df247d70498a7c9bd" name="a5409040e8b4f578df247d70498a7c9bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5409040e8b4f578df247d70498a7c9bd">&#9670;&#160;</a></span>MatlabLineBreakBefore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString Cell::MatlabLineBreakBefore </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What goes in front of this cell in Octave/Matlab code, if it isn't the first. </p>
+<p><a class="el" href="classA.html">A</a> new line of output starts a new line of code. <a class="el" href="classA.html">A</a> line break the window put in only wraps a long line: a newline would end the statement there, and the rest of the line would be a statement of its own &ndash; one starting with "+a" even a valid one, which silently computes the wrong thing. So there the code goes on in the next line, with Octave's and Matlab's "...". Text that continues the text of the cell before it (see <a class="el" href="classCell.html#aa0d3df506e5cf07153fdf94fbedb1d4a" title="Does this cell continue the line of text the cell before it holds?">IsTextContinuation()</a>) is only wrapped, and goes on in the same line. </p>
 
 </div>
 </div>
@@ -3675,6 +3896,104 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 </div>
 </div>
+<a id="af13e5b971847419e85e67cb2fe2eef7f" name="af13e5b971847419e85e67cb2fe2eef7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af13e5b971847419e85e67cb2fe2eef7f">&#9670;&#160;</a></span>SetGroupList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::SetGroupList </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classGroupCell.html">GroupCell</a> *&#160;</td>
+          <td class="paramname"><em>group</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Makes this cell, the cells after it and their inner cells belong to group. </p>
+<p>For a list of cells that is handed to a <a class="el" href="classGroupCell.html" title="A cell grouping input (and, if there is one, also the output) cell to a foldable item.">GroupCell</a> other than the one it was created for. Much relies on a cell knowing its own <a class="el" href="classGroupCell.html" title="A cell grouping input (and, if there is one, also the output) cell to a foldable item.">GroupCell</a>: the worksheet, for example, draws a selection's highlight while drawing the selection's group &ndash; which isn't drawn when it is scrolled out of view &ndash; and a cell whose size changes tells its group to lay itself out again. </p>
+
+</div>
+</div>
+<a id="a70c5319baaa2d9708429040a8eaf1c97" name="a70c5319baaa2d9708429040a8eaf1c97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70c5319baaa2d9708429040a8eaf1c97">&#9670;&#160;</a></span>SetHighlight() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::SetHighlight </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>highlight</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Mark this cell as highlighted (e.G. </p>
+<p>being in a maxima box)</p>
+<p>Highlighting also reaches the cells this one draws as part of itself (see <a class="el" href="classCell.html#a8a6d17961dc4fd65a2deba29cada05f5" title="Give this cell&#39;s highlight to the inner cells that have none yet.">HighlightInnerCells()</a>). </p>
+
+</div>
+</div>
+<a id="a53fcdb4994275d2f9e496d4f46c6026b" name="a53fcdb4994275d2f9e496d4f46c6026b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53fcdb4994275d2f9e496d4f46c6026b">&#9670;&#160;</a></span>SetHighlight() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Cell::SetHighlight </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>highlight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>color</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Mark this cell as highlighted in a given colour (wxcolor(expr, color)) </p>
+<p>An empty or unparseable colour means the "Highlight" style's colour, as for box(expr, highlight) and a plain wxcolor(expr). </p>
+
+</div>
+</div>
 <a id="a6cb012023c40ba183294299e8d20b531" name="a6cb012023c40ba183294299e8d20b531"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6cb012023c40ba183294299e8d20b531">&#9670;&#160;</a></span>SetIsExponent()</h2>
 
@@ -3789,7 +4108,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Sets the text style according to the type. </p>
 
-<p>Reimplemented in <a class="el" href="classEditorCell.html#afd28fdade8b3de7cdb36ddabfb34706a">EditorCell</a>, and <a class="el" href="classTextCell.html#a606182b055a0974cb0b4462c36877ad7">TextCell</a>.</p>
+<p>Reimplemented in <a class="el" href="classEditorCell.html#afd28fdade8b3de7cdb36ddabfb34706a">EditorCell</a>.</p>
 
 </div>
 </div>
@@ -4141,7 +4460,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Convert this cell to its Matlab representation. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#af808dfc6d2102080a15f728b0becbbb1">AbsCell</a>, <a class="el" href="classAtCell.html#aa1436a06604cf9f40078e44b25961d6a">AtCell</a>, <a class="el" href="classAttachmentCell.html#a3bb6992f85092db7ee1c4b4155553fd2">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a388028ff728ff0072296ce2f14f1c134">DiffCell</a>, <a class="el" href="classEditorCell.html#abcc90bbc517bd418ee853a609118f73d">EditorCell</a>, <a class="el" href="classExptCell.html#a16815177b9b6ff6d1f3db01f4a4d1073">ExptCell</a>, <a class="el" href="classFracCell.html#a3a2db0ee52b7140972be307f91f10dd7">FracCell</a>, <a class="el" href="classFunCell.html#a56249ecc708d81343fcdb0e74f9a3184">FunCell</a>, <a class="el" href="classImgCell.html#ae19d22786d13162f9f589e7bc0a01fb6">ImgCell</a>, <a class="el" href="classIntCell.html#a2800f21f3504c2eab1100326e2e60f7d">IntCell</a>, <a class="el" href="classIntervalCell.html#a3707755c8f56eda2a528a124cda2453d">IntervalCell</a>, <a class="el" href="classLimitCell.html#a9154004c52cd71d06375b01149fbc880">LimitCell</a>, <a class="el" href="classListCell.html#ad9bb1fb8acfc3eff195c21e406b45c4e">ListCell</a>, <a class="el" href="classMatrCell.html#ae06c4cb971ff43fe55e998d16fb9728c">MatrCell</a>, <a class="el" href="classParenCell.html#a5f8b5c56336063d24947206df0ec7939">ParenCell</a>, <a class="el" href="classSetCell.html#ae96413e4e2a9019c95356d919269f88f">SetCell</a>, <a class="el" href="classSqrtCell.html#a9cf94ea870ce156151173bf3dd88a580">SqrtCell</a>, <a class="el" href="classSubCell.html#a62045eea19d5e97524ed787f5811a3b9">SubCell</a>, <a class="el" href="classSubSupCell.html#a9122f8b8cd180f7751d80f39f8ea4cfc">SubSupCell</a>, <a class="el" href="classSumCell.html#a1671d2660ddca08350f43817b06d8da5">SumCell</a>, <a class="el" href="classTextCell.html#a6265f7475591b3ec4e18295b5c789446">TextCell</a>, and <a class="el" href="classImgCellBase.html#ad2703334677bb5aa864c6078ff155e01">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#af808dfc6d2102080a15f728b0becbbb1">AbsCell</a>, <a class="el" href="classAtCell.html#aa1436a06604cf9f40078e44b25961d6a">AtCell</a>, <a class="el" href="classAttachmentCell.html#a3bb6992f85092db7ee1c4b4155553fd2">AttachmentCell</a>, <a class="el" href="classDiffCell.html#a388028ff728ff0072296ce2f14f1c134">DiffCell</a>, <a class="el" href="classEditorCell.html#abcc90bbc517bd418ee853a609118f73d">EditorCell</a>, <a class="el" href="classExptCell.html#a16815177b9b6ff6d1f3db01f4a4d1073">ExptCell</a>, <a class="el" href="classFracCell.html#a3a2db0ee52b7140972be307f91f10dd7">FracCell</a>, <a class="el" href="classFunCell.html#a56249ecc708d81343fcdb0e74f9a3184">FunCell</a>, <a class="el" href="classImgCell.html#ae19d22786d13162f9f589e7bc0a01fb6">ImgCell</a>, <a class="el" href="classIntCell.html#a2800f21f3504c2eab1100326e2e60f7d">IntCell</a>, <a class="el" href="classIntervalCell.html#a3707755c8f56eda2a528a124cda2453d">IntervalCell</a>, <a class="el" href="classLimitCell.html#a9154004c52cd71d06375b01149fbc880">LimitCell</a>, <a class="el" href="classListCell.html#ad9bb1fb8acfc3eff195c21e406b45c4e">ListCell</a>, <a class="el" href="classLongNumberCell.html#a7d2f69aa4e27cb8ecbd00fb84adb32d1">LongNumberCell</a>, <a class="el" href="classMatrCell.html#ae06c4cb971ff43fe55e998d16fb9728c">MatrCell</a>, <a class="el" href="classParenCell.html#a5f8b5c56336063d24947206df0ec7939">ParenCell</a>, <a class="el" href="classSetCell.html#ae96413e4e2a9019c95356d919269f88f">SetCell</a>, <a class="el" href="classSqrtCell.html#a9cf94ea870ce156151173bf3dd88a580">SqrtCell</a>, <a class="el" href="classSubCell.html#a62045eea19d5e97524ed787f5811a3b9">SubCell</a>, <a class="el" href="classSubSupCell.html#a9122f8b8cd180f7751d80f39f8ea4cfc">SubSupCell</a>, <a class="el" href="classSumCell.html#a1671d2660ddca08350f43817b06d8da5">SumCell</a>, <a class="el" href="classTextCell.html#a6265f7475591b3ec4e18295b5c789446">TextCell</a>, and <a class="el" href="classImgCellBase.html#ad2703334677bb5aa864c6078ff155e01">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -4231,7 +4550,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 
 <p>Returns the cell's representation as a string. </p>
 
-<p>Reimplemented in <a class="el" href="classAbsCell.html#a8914dbe0c7008dcad6da0753a452ae5e">AbsCell</a>, <a class="el" href="classAtCell.html#a53c8681ffced973efaa8757578ff4c2d">AtCell</a>, <a class="el" href="classAttachmentCell.html#a00c08229035dc4183382c21d0eb215ca">AttachmentCell</a>, <a class="el" href="classDiffCell.html#ae28aeaa68046d0ba75282f5426d7b849">DiffCell</a>, <a class="el" href="classEditorCell.html#a3a5b9c7481505e976eee32c9bc465d76">EditorCell</a>, <a class="el" href="classExptCell.html#afd84f2799f75dbeb548125d721796bf2">ExptCell</a>, <a class="el" href="classFracCell.html#a89597abfa130d349179fb080c66674f8">FracCell</a>, <a class="el" href="classFunCell.html#aba8f0be21fd3af2fc5be8a1447c521f9">FunCell</a>, <a class="el" href="classGroupCell.html#aaca08cdbde3dbb4d6be5269ad8192856">GroupCell</a>, <a class="el" href="classImgCell.html#a00866e26ddde27b3bcb096c14facba64">ImgCell</a>, <a class="el" href="classIntCell.html#a87ca8676207d5826d324d388ec04a5ac">IntCell</a>, <a class="el" href="classIntervalCell.html#a9b178ac0e8c87f25423749b773410e73">IntervalCell</a>, <a class="el" href="classLabelCell.html#a9552b6e0e5521441d5093b239f5e9629">LabelCell</a>, <a class="el" href="classLimitCell.html#a6125333c0db29700786f877f58b97d6a">LimitCell</a>, <a class="el" href="classListCell.html#a62d2373743857e9bce60ac20bcacc97e">ListCell</a>, <a class="el" href="classMatrCell.html#a19076077cadb18e3a778ce01a11616d4">MatrCell</a>, <a class="el" href="classParenCell.html#a9bcfe8b8577a26360507f56da6ba4d7e">ParenCell</a>, <a class="el" href="classSetCell.html#aadca323d363fdf9c8f33c04a3292bc07">SetCell</a>, <a class="el" href="classSqrtCell.html#a0402eed02c85ae3143b351d62b9d9fbe">SqrtCell</a>, <a class="el" href="classSubCell.html#a934ddc4c41527d4043117bd1c4d69615">SubCell</a>, <a class="el" href="classSubSupCell.html#a8cce274776785a19187b7ff45337e883">SubSupCell</a>, <a class="el" href="classSumCell.html#a6be974c534a5e89f83993f6b02d5ff02">SumCell</a>, <a class="el" href="classTextCell.html#ae34197ddbbdece9ef6d98139d30a0766">TextCell</a>, and <a class="el" href="classImgCellBase.html#a48db87e421fae229f383ec336b0ca757">ImgCellBase</a>.</p>
+<p>Reimplemented in <a class="el" href="classAbsCell.html#a8914dbe0c7008dcad6da0753a452ae5e">AbsCell</a>, <a class="el" href="classAtCell.html#a53c8681ffced973efaa8757578ff4c2d">AtCell</a>, <a class="el" href="classAttachmentCell.html#a00c08229035dc4183382c21d0eb215ca">AttachmentCell</a>, <a class="el" href="classDiffCell.html#ae28aeaa68046d0ba75282f5426d7b849">DiffCell</a>, <a class="el" href="classEditorCell.html#a3a5b9c7481505e976eee32c9bc465d76">EditorCell</a>, <a class="el" href="classExptCell.html#afd84f2799f75dbeb548125d721796bf2">ExptCell</a>, <a class="el" href="classFracCell.html#a89597abfa130d349179fb080c66674f8">FracCell</a>, <a class="el" href="classFunCell.html#aba8f0be21fd3af2fc5be8a1447c521f9">FunCell</a>, <a class="el" href="classGroupCell.html#aaca08cdbde3dbb4d6be5269ad8192856">GroupCell</a>, <a class="el" href="classImgCell.html#a00866e26ddde27b3bcb096c14facba64">ImgCell</a>, <a class="el" href="classIntCell.html#a87ca8676207d5826d324d388ec04a5ac">IntCell</a>, <a class="el" href="classIntervalCell.html#a9b178ac0e8c87f25423749b773410e73">IntervalCell</a>, <a class="el" href="classLabelCell.html#a9552b6e0e5521441d5093b239f5e9629">LabelCell</a>, <a class="el" href="classLimitCell.html#a6125333c0db29700786f877f58b97d6a">LimitCell</a>, <a class="el" href="classListCell.html#a62d2373743857e9bce60ac20bcacc97e">ListCell</a>, <a class="el" href="classLongNumberCell.html#a6f7d5af5e044ba9e7d935a7c10f3cc4f">LongNumberCell</a>, <a class="el" href="classMatrCell.html#a19076077cadb18e3a778ce01a11616d4">MatrCell</a>, <a class="el" href="classParenCell.html#a9bcfe8b8577a26360507f56da6ba4d7e">ParenCell</a>, <a class="el" href="classSetCell.html#aadca323d363fdf9c8f33c04a3292bc07">SetCell</a>, <a class="el" href="classSqrtCell.html#a0402eed02c85ae3143b351d62b9d9fbe">SqrtCell</a>, <a class="el" href="classSubCell.html#a934ddc4c41527d4043117bd1c4d69615">SubCell</a>, <a class="el" href="classSubSupCell.html#a8cce274776785a19187b7ff45337e883">SubSupCell</a>, <a class="el" href="classSumCell.html#a6be974c534a5e89f83993f6b02d5ff02">SumCell</a>, <a class="el" href="classTextCell.html#ae34197ddbbdece9ef6d98139d30a0766">TextCell</a>, and <a class="el" href="classImgCellBase.html#a48db87e421fae229f383ec336b0ca757">ImgCellBase</a>.</p>
 
 </div>
 </div>
@@ -4547,6 +4866,31 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_highlight</b>: 1 = 
 <object type="image/svg+xml" data="CellGeometry.svg" style="pointer-events: none;"></object>
 </div>
  
+</div>
+</div>
+<a id="a8ba9a977899c75dd72a60f7c829d68c5" name="a8ba9a977899c75dd72a60f7c829d68c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ba9a977899c75dd72a60f7c829d68c5">&#9670;&#160;</a></span>m_highlightRGBA</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t Cell::m_highlightRGBA = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The colour wxcolor() asked for, as wxColour::GetRGBA() (0xAABBGGRR). </p>
+<p>0 (transparent black) means "none": the cell is drawn in the "Highlight" style's colour if m_highlight is set. <a class="el" href="classA.html">A</a> packed integer rather than a wxColour, which would add 16 bytes to every cell (see test_CellSize). </p>
+
 </div>
 </div>
 <a id="a26dd1408ccf26fa099468b1cbe6cd3ca" name="a26dd1408ccf26fa099468b1cbe6cd3ca"></a>
